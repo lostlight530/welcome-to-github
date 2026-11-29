@@ -104,3 +104,18 @@ Dated documentary review at [inspected main](https://github.com/lostlight530/wel
 Native evidence: Horizon H1/H2 [#1056](https://github.com/lostlight530/welcome-to-github/pull/1056)/[#1057](https://github.com/lostlight530/welcome-to-github/pull/1057); Parallax [#1054](https://github.com/lostlight530/welcome-to-github/pull/1054). Bounded producer evidence is not SDK/checker or remote-effect execution.
 
 D7/D10/D14 retain their separate original identities; D14 is an as-of partial observation, not a full-day closure. D30 is not due at this observation. November remains open. Cloud delivery, numeric acceptance, dependency and retention are confirmed at the inspected revision; source-row custody does not by itself establish full semantic validity or a new runtime execution. Existing archive aliases are navigation only, not additional evidence or task credit.
+
+
+## 2026-11-29 archive identity accounting — forward clarification
+
+At [inspected main](https://github.com/lostlight530/welcome-to-github/commit/0bbac8e5f91539e9088f85b3732bfa773cb395b1), the original [A1 #1081](https://github.com/lostlight530/welcome-to-github/pull/1081) and [A2 #1083](https://github.com/lostlight530/welcome-to-github/pull/1083) retain their original path-custody rows. A direct count of the path / first-blob-SHA rows in the two retained records distinguishes path coverage from distinct content identity:
+
+| Record and scope | Path rows | Distinct listed blob SHAs |
+| --- | ---: | ---: |
+| [A1 cutoff custody](2026-11/2026-11-29-a1-source-content-review.md) (Nov 1–28) | 214 | 213 |
+| [A2 whole-month research relation ledger](2026-11/2026-11-29-a2-month-relations.md) (Nov 1–29) | 220 | 219 |
+| A2 separate host delta, excluded from research denominator | 8 | 8 |
+
+The duplicate in the research/maintenance scope is the Nov 8–9 acceptance reconciliation, blob `c309a1b71d99a6ca2eda42ab31e35a02af45adaf`, independently read at both retained paths on the inspected revision. Follow the existing preferred entry in [maintenance and reconciliation](05-maintenance-and-reconciliation/2026-11-09--nov08-nov09-ten-repo-strict-acceptance--reconciliation.md); the [closure-ledger path](04-evidence-and-closure-ledgers/2026-11-09-nov08-nov09-ten-repo-strict-acceptance-reconciliation.md) remains a navigation alias, not a second evidence record. Retain both paths and original custody rows; neither the row counts nor distinct blob counts measure independent external sources, producer runs, or scientific findings.
+
+For subsequent A1/A2 inheritance, preserve each path identity where required for coverage and identify the preferred record plus retained alias when interpreting evidence totals. No original additions, original dispositions, historical acceptance outcome, or canonical task identity are revised. The original PRs are merged with +249 and +269 respectively; this clarification has no original A1/A2, Native, or periodic task credit. This check used remote GitHub PR metadata, exact revision file reads and row/identity counting; local checkers, scientific reproduction and independent human review were not executed by this maintenance check.
