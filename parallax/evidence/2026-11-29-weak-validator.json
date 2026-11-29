@@ -1,0 +1,75 @@
+{
+  "run": "PX-20261129-WEAK-VALIDATOR-01",
+  "start": "2026-11-29T02:42:16.215752+00:00",
+  "end": "2026-11-29T02:42:16.721386+00:00",
+  "elapsed_ms": 505.64,
+  "python": "3.13.5",
+  "rows": [
+    {
+      "name": "initial",
+      "phase": 0,
+      "lang": "en",
+      "request_tag": null,
+      "status": 200,
+      "etag": "W/\"en-1\"",
+      "vary": "Accept-Language",
+      "bytes": 11,
+      "sha256": "48208f9428d64634bd8e28ff345bf0eab60d53c18fa2fbdb0b9bc1e84df2b5f6",
+      "semantic": {
+        "value": 1
+      }
+    },
+    {
+      "name": "conditional_same_variant",
+      "phase": 1,
+      "lang": "en",
+      "request_tag": "W/\"en-1\"",
+      "status": 304,
+      "etag": "W/\"en-1\"",
+      "vary": "Accept-Language",
+      "bytes": 0,
+      "sha256": null,
+      "semantic": null
+    },
+    {
+      "name": "unconditional_same_variant",
+      "phase": 1,
+      "lang": "en",
+      "request_tag": null,
+      "status": 200,
+      "etag": "W/\"en-1\"",
+      "vary": "Accept-Language",
+      "bytes": 14,
+      "sha256": "d803f81fafb8d801b0fdde3d9fee5111f22421418d6901cd0f60d8895070c1b2",
+      "semantic": {
+        "value": 1
+      }
+    },
+    {
+      "name": "different_variant_control",
+      "phase": 1,
+      "lang": "zh",
+      "request_tag": "W/\"en-1\"",
+      "status": 200,
+      "etag": "W/\"zh-1\"",
+      "vary": "Accept-Language",
+      "bytes": 11,
+      "sha256": "49c987621f206f09e5fbe23b516b55a36f838cb14867961f1d84a554d3a35b6b",
+      "semantic": {
+        "value": 2
+      }
+    },
+    {
+      "name": "different_variant_matching",
+      "phase": 1,
+      "lang": "zh",
+      "request_tag": "W/\"zh-1\"",
+      "status": 304,
+      "etag": "W/\"zh-1\"",
+      "vary": "Accept-Language",
+      "bytes": 0,
+      "sha256": null,
+      "semantic": null
+    }
+  ]
+}
