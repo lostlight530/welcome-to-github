@@ -33,6 +33,10 @@ Use:
 
 `SQLITE_WRITE_SUCCESS != JSONL_LEDGER_SYNC_VERIFIED`.
 
+Current host `Cortex._log_to_jsonl` propagates append failures to the caller. SQLite may already have committed; an append error requires state reconciliation, not an assumed rollback. Do not blindly retry non-idempotent operations or treat console output as synchronization proof.
+
+当前宿主传播 JSONL 追加失败，但这不回滚已提交的 SQLite，必须区分部分写入与完整同步
+
 and:
 
 `REBUILDABLE_JSONL_SURFACE != PROOF_OF_CONTINUOUS_DB_LEDGER_EQUIVALENCE`.

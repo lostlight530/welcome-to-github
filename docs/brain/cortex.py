@@ -84,6 +84,9 @@ class Cortex:
                 f.write(json.dumps(data, ensure_ascii=False) + "\n")
         except Exception as e:
             print(f"⚠️ [Cortex Error | 皮质层错误] Failed to write text memory / 写入文本记忆失败: {e}")
+            # SQLite may already be committed; callers must see ledger failure
+            # rather than mistake a partial dual-write for synchronized success.
+            raise
 
     def search(self, query: str, limit: int = 10) -> List[Dict]:
         """Synaptic Search: Combines Full-Text + 1-Hop Graph Association"""
