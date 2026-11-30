@@ -79,3 +79,22 @@ This is a present-day derived inventory review, not a backdated formal Audit. Da
 | 2026-W48 | Nov 23–27 | 5/5 elapsed, 5/7 calendar | OPEN; Nov 28–29 NOT_DUE |
 
 58/58 distinct scoped Daily paths; no missing assigned date. Both retained formal audit bodies reread for required headings, exact original record-ID references and zero-credit metadata. See [pinned Daily custody](../2026-11-27-quantity-coverage.md), [October](../records/2026-10.md) and [November](../records/2026-11.md). No historical formal audit was fabricated; no additional research batch, Trial, execution window or finding. Native checker and historical execution replay NOT_EXECUTED.
+
+## 2026-11-30 forward weekly coverage reconciliation
+
+This is a current derived inventory review, not an original historical formal audit; W43/W44 keep their actual AS_OF identities; no additional cycle Audit, batch, Trial, window or finding
+
+| ISO week | Scoped assigned dates | Daily coverage | Formal audit / interval state |
+| --- | --- | ---: | --- |
+| 2026-W40 | Oct 1–4 | 4/4 | Closed scoped intersection; no original formal audit |
+| 2026-W41 | Oct 5–11 | 7/7 | Closed; optional audit absent |
+| 2026-W42 | Oct 12–18 | 7/7 | Closed; optional audit absent |
+| 2026-W43 | Oct 19–25 | 7/7 | Original Sunday AS_OF [W43](2026-W43.md), not reissued |
+| 2026-W44 | Oct 26–Nov 1 | 7/7 | Original Friday 5/7 [W44](2026-W44.md), not retroactively sealed |
+| 2026-W45 | Nov 2–8 | 7/7 | Closed; optional audit absent |
+| 2026-W46 | Nov 9–15 | 7/7 | Closed; optional audit absent |
+| 2026-W47 | Nov 16–22 | 7/7 | Closed; optional audit absent |
+| 2026-W48 | Nov 23–29 | 7/7 | Closed; optional audit absent |
+| 2026-W49 | Nov 30 | 1/1 scoped, 1/7 calendar | OPEN; Dec 1–6 outside scope and NOT_DUE |
+
+Pre-production pinned main had 60/60 arrived Daily paths through November 29 and no November 30 path; current ref adds the single [November 30 Daily](../records/2026-11/2026-11-30.md), yielding 61/61 scoped dates; 58 prior SHA pairs match both pinned trees and November 28/29 metadata were directly read; historical execution replay and native checker NOT_EXECUTED; formal Audit inventory remains nine
