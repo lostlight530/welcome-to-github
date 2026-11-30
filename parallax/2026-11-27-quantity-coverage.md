@@ -122,3 +122,15 @@ The zero-Special rows above describe the pinned main before this follow-on resea
 ## Half-year Special inventory target — successor reconciliation
 
 The owner extended the target to 30 Specials in each repository across the elapsed part of 2026 H2. Current proposal Parallax inventory is 30 (17 original + 13 retrospective), distributed July 6 / August 9 / September 6 / October 5 / November 4. All 13 added records were verified 2026-11-27. The intermediate 22-Special count above refers to an earlier head. Current 128 Daily + 30 Special = 158 research batches; global unique execution dates 123; Audits 9. Event-month cohorts July 17 batches/10 dates, August 40/30, September 34/29, October 36/32, November 31/27. The same actual date appears in multiple cohorts and is deduplicated globally. Zero new Trial, CASE or NOTES credit. December is not yet due. See [Special index](specials/README.md).
+
+## 2026-11-30 forward custody and maintenance continuation
+
+Observation at main d76fcac392f5ee781245126f886d454f5c833d23, root tree 8d1ecf32daabe25118e242c5663dc1dab28d3f54: the 58 original rows match both the original pinned tree and current tree exactly, no historical source-byte replacement; 60 scoped Daily paths and 9 scoped Specials at pre-production cut, with November 28/29 direct metadata reads below
+
+| Assigned date | Record ID | Pinned blob SHA | Declared actual/window | Trial headings |
+| --- | --- | --- | --- | ---: |
+| [2026-11-28](records/2026-11/2026-11-28.md) | PX-20261128-SPECIAL-WINDOW-IDENTITY | 7ab285debcb41e1f0199c1f51d1aae8fcd582c59 | 2026-11-28 | 1 |
+| [2026-11-29](records/2026-11/2026-11-29.md) | PX-20261129-WEAK-VALIDATOR | 302d5caa7c4aa51509487dbc11fe2e56b607f908 | 2026-11-29 | 1 |
+| [2026-11-30](records/2026-11/2026-11-30.md) | PX-20261130-CUSTODY-COHORT-BOUNDARY | same-ref new record, no self-referential SHA | 2026-11-30 | 1 |
+
+Current ref: 61 scoped Daily research units, 9 event-date Specials, 70 research batches, 61 distinct declared scoped execution dates (all nine Special verifications declared November 27), 118 raw Daily Trial headings (79 October + 39 November); nine global formal Audits unchanged; October closed calendar, November OPEN until December 1 Shanghai midnight; no derived research credit; full historical scientific validation and exact native checker NOT_EXECUTED
