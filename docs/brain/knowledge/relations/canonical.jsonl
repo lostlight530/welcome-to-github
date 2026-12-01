@@ -1403,6 +1403,8 @@
 {"desc":"","dst":"func_test_jsonl_maintenance_recurses_and_deduplicates","relation":"defines","src":"file_tests_test_harvester_readability_py"}
 {"desc":"","dst":"func_test_snapshot_is_human_readable_and_traceable","relation":"defines","src":"file_tests_test_harvester_readability_py"}
 {"desc":"","dst":"func_test_truncated_tree_is_a_hard_failure","relation":"defines","src":"file_tests_test_harvester_readability_py"}
+{"desc":"","dst":"file_tests_test_ledger_write_contract_py__class_LedgerWriteContractTests","relation":"defines","src":"file_tests_test_ledger_write_contract_py"}
+{"desc":"","dst":"file_tests_test_ledger_write_contract_py__func_test_unwritable_ledger_is_not_silently_successful","relation":"defines","src":"file_tests_test_ledger_write_contract_py"}
 {"desc":"","dst":"file_tests_test_lifecycle_guard_py__class_LifecycleGuardTests","relation":"defines","src":"file_tests_test_lifecycle_guard_py"}
 {"desc":"","dst":"file_tests_test_lifecycle_guard_py__func_test_manifest_is_deterministic_for_the_same_inputs","relation":"defines","src":"file_tests_test_lifecycle_guard_py"}
 {"desc":"","dst":"file_tests_test_lifecycle_guard_py__func_test_receipt_combines_human_essentials_with_expandable_panorama","relation":"defines","src":"file_tests_test_lifecycle_guard_py"}
