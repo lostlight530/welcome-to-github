@@ -29,6 +29,7 @@ Boundary Violation: NO
 - Original H1 [PR #1103](https://github.com/lostlight530/welcome-to-github/pull/1103) merged at 2026-12-02T04:55:31Z; merge commit 19beacd402a6caba12002a3f8a6c80d192a2afee.
 - Fresh main 19beacd402a6caba12002a3f8a6c80d192a2afee retains the full input at blob 3b4ed58449b940476d491b37569b181059e56739, read back after merge.
 - Input author-time LOCAL_CANDIDATE wording describes its earlier authoring state, not current delivery.
+- Input file: [2026-12-02-H1-signal-observe.md](2026-12-02-H1-signal-observe.md).
 - Horizon is not NEXUS or Parallax.
 
 ## SIGNAL_CLASSIFICATION
@@ -74,3 +75,4 @@ Maintain separate source provenance, actual execution and later delivery states.
 ## BOUNDARY_CHECK
 Only this new Horizon record is proposed.
 No host code, SQLite/JSONL/hash chain, formal data, historical archive, frontend, Actions, dependency or scheduler change.
+
