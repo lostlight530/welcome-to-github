@@ -1,5 +1,7 @@
 # Independent A2 preview — welcome-to-github December month-to-date relations
 
+> Reader clarification — 2026-12-03: the preview/pending wording below describes original authoring time. The same original [A2 PR #1102](https://github.com/lostlight530/welcome-to-github/pull/1102) subsequently merged at 2026-12-01T05:19:17Z, merge `92adc361e2fb2648237da77377463527b8e8a85a`. Its retained post-A1 reconciliation governs the later dependency state; merge is not scientific reproduction or independent Human Review. Filename, original text and earlier execution limits are retained.
+
 - Repository: lostlight530/welcome-to-github
 - Logical and actual review date: 2026-12-01 Asia/Shanghai
 - Author: Codex, maintainer-requested Independent review; not a Native producer replay
