@@ -80,3 +80,21 @@ W49 and December remain OPEN. No weekly/monthly FINAL, D-series or Independent t
 
 ## BOUNDARY_CHECK
 Only this new orientation record; no host runtime, archives, dependencies, Actions, permissions or frontend change.
+
+## Same-day cloud source refinement / 2026-12-05
+
+Producer of this supplement: ChatGPT cloud reviewer; original H2 author, cutoff, run identity and status above remain unchanged. This is not another H2 run or host adoption.
+
+The [resume-input patch](https://github.com/google/adk-python/commit/b207369167d22d59c8c4e4f5b355335959e1fbf6) has two distinct predicates in the added insertion-index helper. The duplicate-input guard checks exact node path, user content without function responses, scope and branch. Its invocation condition accepts an absent current or event invocation ID; the later anchor selection filters differing invocation IDs when the current ID is present. Do not collapse these into a strict universal invocation-equality guarantee. The anchor search also admits descendant paths; branch/scope checks in the duplicate guard alone do not prove all anchors have equal branch/scope.
+
+| Candidate control | Required observation before host promotion |
+| --- | --- |
+| Same text, different populated invocation IDs | No cross-invocation restoration |
+| Existing user input with absent invocation ID | Distinguish compatibility skip from authenticated ownership |
+| Descendant anchor with differing branch/scope | Inspect actual insertion position and subsequent context visibility |
+| Pending confirmation/function response | Preserve response order and avoid duplicate synthetic input |
+| No eligible active node anchor | Observe skip, not invented input |
+
+The [copy-policy patch](https://github.com/google/adk-python/commit/b454d287d4695307b3584bbc8361eb686f157241) separately preserves item policy and explicit-field membership; copying with an explicitly supplied override is a different operation from a policy-preserving copy. Record the effective outer flag, item flag, field membership and actual replay trace separately. The [response-shape patch](https://github.com/openai/openai-agents-python/commit/2f8a270dc9f580098a5eac33d0755655ef2467c4) preserves a local diagnostic and removes a local response reference; it cannot prove absence of a remote effect.
+
+Status: SOURCE_PREDICATE_REFINED / RETEST_NOT_EXECUTED / NO_HOST_PROMOTION. These are selected primary-source diff observations and proposed counterexamples, not upstream test execution or a measured production failure. Source publisher count and original research credit unchanged.
