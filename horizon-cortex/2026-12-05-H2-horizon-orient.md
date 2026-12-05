@@ -98,3 +98,19 @@ The [resume-input patch](https://github.com/google/adk-python/commit/b207369167d
 The [copy-policy patch](https://github.com/google/adk-python/commit/b454d287d4695307b3584bbc8361eb686f157241) separately preserves item policy and explicit-field membership; copying with an explicitly supplied override is a different operation from a policy-preserving copy. Record the effective outer flag, item flag, field membership and actual replay trace separately. The [response-shape patch](https://github.com/openai/openai-agents-python/commit/2f8a270dc9f580098a5eac33d0755655ef2467c4) preserves a local diagnostic and removes a local response reference; it cannot prove absence of a remote effect.
 
 Status: SOURCE_PREDICATE_REFINED / RETEST_NOT_EXECUTED / NO_HOST_PROMOTION. These are selected primary-source diff observations and proposed counterexamples, not upstream test execution or a measured production failure. Source publisher count and original research credit unchanged.
+
+### December 1–5 continuity — recovery eligibility is conjunctive
+
+Cloud continuation, 2026-12-05; earlier observations and their cutoffs are not replaced. Read the five H1/H2 owners, including the Dec02 identity-header correction in #1113 and Dec04 documentary refinement #1119.
+
+| Prior owning observation | Independent obligation carried into today's orientation | Discriminating failure |
+| --- | --- | --- |
+| [Dec01 H2](2026-12-01-H2-horizon-orient.md) | raw response/event identity versus usable continuation and provider acceptance | placeholder identity survives serialization but cannot be used for continuation |
+| [Dec02 H2](2026-12-02-H2-horizon-orient.md) | exact decision and default provenance | explicit denial disappears when later default changes |
+| [Dec03 H2](2026-12-03-H2-horizon-orient.md) | resource incarnation, bound before allocation, terminal write status | same logical name denotes replacement resource; sent bytes do not establish completion |
+| [Dec04 H2](2026-12-04-H2-horizon-orient.md) | authenticated principal, effect identity and authoritative outcome | lost reply after commit; same credential under multiple labels |
+| Dec05 H2 | active invocation/branch/scope and explicit item policy | same text or copied outer flag changes eligibility or replay |
+
+Candidate recovery eligibility is a conjunction of relevant identity, decision, resource, authority and policy predicates; an unknown required predicate yields unresolved eligibility, not a silent allow. Effect settlement is a separate question, even if recovery eligibility passes. Negative control: a saved exact denial and a valid historical receipt can coexist with a changed resource generation; neither receipt nor successful restore grants a fresh effect.
+
+The five dates are different source observations (some share SDK lineage), not a five-run host experiment. Prior #1113/#1119 changes clarified metadata and evidence relations; they did not install any runtime. NO_HOST_PROMOTION / external retest NOT_EXECUTED; no new H2, source or periodic credit.
