@@ -65,3 +65,7 @@ W49 action remains linked to its own merged decision. W50 and December are OPEN;
 
 ## BOUNDARY_CHECK
 Only research records; no host code, runtime, workflow, permissions, data, dependency, sealed history or frontend changes.
+
+## Same-day structural clarification — actual 2026-12-07
+Input: [original same-day H1](2026-12-07-H1-signal-observe.md).
+This adds explicit contract routing fields; original merged dependency, source claims and execution limits above are unchanged.
