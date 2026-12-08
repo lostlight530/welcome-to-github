@@ -18,7 +18,7 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 - [12 月月度事实源](records/2026-12.md#2026-12-07-retained-evidence-index)：12/01–07 七份既有 Daily，月份仍 OPEN
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
-当前指向只表示回读基线中留存，与原文执行和结论分开。其他依据见以下保留的历史入口与计数快照
+当前指向只表示回读基线中留存，与原文执行和结论分开.其他依据见以下保留的历史入口与计数快照
 
 ## 历史入口与计数快照
 
@@ -27,16 +27,16 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 历史基线: 2026-10-30 PR #864 生产时 main `209c84c17730df5d721da3da6705f15f1501c445` 为 Daily 99 / Special 17 / batches 116 / windows 94 / Audits 8, PR #864 合并后为 100 / 17 / 117 / 95 / 9, 2026-10-31 PR #871 已合并, 2026-11-01 本轮冷启动 main `7499b690e182c6f4188fe16fcc1a6bc2f60011b1` 为 101 / 17 / 118 / 96 / 9, 2026-11-02 本轮冷启动 main `d93f2f468326f29e23bfcde0a49f1b5002d1de39` 已含 2026-11-01 原生 Daily 102 / 17 / 119 / 97 / 9, 2026-11-03 冷启动 main `35f76aeb8ea0aad6710fcdc0842065a592ca71ba` 已含 2026-11-02 原生 Daily 103 / 17 / 120 / 98 / 9, 下列当前数值对应包含 2026-12-01 原生 Daily 的 Git ref 文件快照, 其是否已合并到 main 以 GitHub 的 PR 和提交关系实时核验, 不以本段历史说明代替交付事实
 
 
-- 最新每日归属日期: 2026-12-05
+- 最新每日归属日期: 2026-12-08
 - 最新每日研究: [逐项策略与显式字段来源](records/2026-12/2026-12-05.md), execution verified; merge state separately verified
-- 每日专题: 136
+- 每日专题: 139
 - 特殊专题: 30
-- 当前专题研究批次: 166
-- 当前专题独立执行日期窗口: 131
+- 当前专题研究批次: 169
+- 当前专题独立执行日期窗口: 133
 - 当前观察案例: 0
 - 当前候选案例: 0
 - 当前长期结论: 5
-- 周期审计: 9
+- 周期审计: 10
 - 最新周期审计: [2026-W44 Friday 5/7 as-of](audits/2026-W44.md)
 - 当前月度事实源: [2026-12 AS_OF_2026-12-05, OPEN](records/2026-12.md)
 - 当前方法: [METHOD.md](METHOD.md)
@@ -458,3 +458,7 @@ SCHEDULED_EXPIRES_AT != OBSERVED_DELETION_EVENT != PROVEN_DELETION_CAUSE
 原生结构检查命令为 `python parallax/tools/check.py`, checker PASS 仅表示结构合同部分成立, 不证明外部事实、publisher independence 或 runtime correctness
 
 当前 native checker 是否执行须以具体 Daily 和 PR 验证记录为准, 不能从 GitHub CodeQL success 推断
+
+## 2026-12-08 current routing and validation scope
+
+[Dec08 Daily](records/2026-12/2026-12-08.md) and [December view](records/2026-12.md) carry the bounded callback/effect study. Counts above enumerate retained artifacts and parseable date buckets, not verified independent experiments or valid audit receipts. Full-tree structural validation still reports original Dec06/07 and W49 metadata gaps; current navigation does not repair those sealed fields.
