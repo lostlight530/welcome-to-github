@@ -98,3 +98,7 @@ This is a current derived inventory review, not an original historical formal au
 | 2026-W49 | Nov 30 | 1/1 scoped, 1/7 calendar | OPEN; Dec 1–6 outside scope and NOT_DUE |
 
 Pre-production pinned main had 60/60 arrived Daily paths through November 29 and no November 30 path; current ref adds the single [November 30 Daily](../records/2026-11/2026-11-30.md), yielding 61/61 scoped dates; 58 prior SHA pairs match both pinned trees and November 28/29 metadata were directly read; historical execution replay and native checker NOT_EXECUTED; formal Audit inventory remains nine
+
+## 2026-12-09 existing audit navigation correction
+
+[PA-2026-W49](2026-W49.md) is the existing Dec07 derived review of Nov30–Dec06. Added missing navigation only; no new audit, batch, Trial, window or finding.

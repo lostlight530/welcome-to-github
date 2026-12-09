@@ -32,7 +32,7 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 - 每日专题: 140
 - 特殊专题: 30
 - 当前专题研究批次: 170
-- 当前专题独立执行日期窗口: 134
+- 当前专题独立执行日期窗口: 135
 - 当前观察案例: 0
 - 当前候选案例: 0
 - 当前长期结论: 5
@@ -466,3 +466,7 @@ SCHEDULED_EXPIRES_AT != OBSERVED_DELETION_EVENT != PROVEN_DELETION_CAUSE
 
 ## 2026-12-09 current routing
 Nine December dated artifacts after acceptance; parser-readable windows and scientific independence are separate. Dec07 invalid window and legacy W49 metadata remain unchanged. No CASE/NOTES promotion or month-final claim.
+
+## 2026-12-09 existing-record structural correction
+
+The current structural window total recognizes the already-recorded Dec07 date after date-only metadata normalization: 135 rather than 134. No new execution, independent experiment, CASE or NOTES finding is created. See [correction ledger](corrections/2026-12-09-structural-contract-round1.md).
