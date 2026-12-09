@@ -18,7 +18,7 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 - [12 月月度事实源](records/2026-12.md)：12/01–09 九份日期化 Daily，月份 OPEN，独立窗口另行核验
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
-当前指向只表示回读基线中留存，与原文执行和结论分开.其他依据见以下保留的历史入口与计数快照
+当前指向只表示回读基线中留存，与原文执行和结论分开；其他依据见以下保留的历史入口与计数快照
 
 ## 历史入口与计数快照
 
@@ -37,8 +37,8 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 - 当前候选案例: 0
 - 当前长期结论: 5
 - 周期审计: 10
-- 最新周期审计: [2026-W44 Friday 5/7 as-of](audits/2026-W44.md)
-- 当前月度事实源: [2026-12 AS_OF_2026-12-05, OPEN](records/2026-12.md)
+- 最新周期审计: [2026-W49 · 2026-11-30 至 2026-12-06](audits/2026-W49.md)；W44 的历史 as-of 仍见[周期审计索引](audits/README.md)
+- 当前月度事实源: [2026-12，12/01–09 日期化记录，月份 OPEN](records/2026-12.md)
 - 当前方法: [METHOD.md](METHOD.md)
 - 控制案例: [CASES.md](CASES.md)
 - 长期发现: [NOTES.md](NOTES.md)
@@ -464,8 +464,8 @@ SCHEDULED_EXPIRES_AT != OBSERVED_DELETION_EVENT != PROVEN_DELETION_CAUSE
 [Dec08 Daily](records/2026-12/2026-12-08.md) and [December view](records/2026-12.md) carry the bounded callback/effect study. Counts above enumerate retained artifacts and parseable date buckets, not verified independent experiments or valid audit receipts. Full-tree structural validation still reports original Dec06/07 and W49 metadata gaps; current navigation does not repair those sealed fields.
 
 
-## 2026-12-09 current routing
-Nine December dated artifacts after acceptance; parser-readable windows and scientific independence are separate. Dec07 invalid window and legacy W49 metadata remain unchanged. No CASE/NOTES promotion or month-final claim.
+## 2026-12-09 routing before the structural correction
+Nine December dated artifacts after acceptance; parser-readable windows and scientific independence are separate. At this earlier cut the Dec07 window and W49 metadata remained uncorrected; see the later structural correction below. No CASE/NOTES promotion or month-final claim.
 
 ## 2026-12-09 existing-record structural correction
 
