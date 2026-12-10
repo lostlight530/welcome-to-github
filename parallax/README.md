@@ -47,7 +47,7 @@ These are structural artifact/date counts, not independent scientific replicatio
 - 当前长期结论: 5
 - 周期审计: 10
 - 最新周期审计: [2026-W49 · 2026-11-30 至 2026-12-06](audits/2026-W49.md)；W44 的历史 as-of 仍见[周期审计索引](audits/README.md)
-- 当前月度事实源: [2026-12，12/01–09 日期化记录，月份 OPEN](records/2026-12.md)
+- 历史保留快照 / 月度事实源（截至 2026-12-09）: [2026-12，12/01–09 日期化记录，月份 OPEN](https://github.com/lostlight530/welcome-to-github/blob/e136274094220bb0a88f6e810f05ae1595186695/parallax/records/2026-12.md)
 - 当前方法: [METHOD.md](METHOD.md)
 - 控制案例: [CASES.md](CASES.md)
 - 长期发现: [NOTES.md](NOTES.md)
