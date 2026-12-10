@@ -198,6 +198,9 @@ Complete when this record produces a reusable artifact or reports a rerun; other
 - Object and resolved revision:
 - Archival anchor, when available: software-family concept DOI and exact version DOI recorded separately
 - Input and environment references:
+- Review basis: name any documentary inspection or bounded rerun; mark planned but unperformed checks `NOT_EXECUTED`. Independently of that evidence class, give the exact reviewed revision, reviewer relationship and result source when applicable. A different reviewer is not necessarily an independent replicator.
+- Source and projection: Pin the reviewed Git revision and the source publication/retrieval dates; distinguish the dated Horizon/Parallax observation from a current-state portal projection. A checked projection is not an independent repeat of the observation.
+- 固定审阅的 Git 修订以及来源的发布日期和实际查阅日；区分 Horizon／Parallax 的有日期观测与门户对当前状态的展示。核对展示并不等于独立复验该次观测。
 - Procedure or command actually executed:
 - Comparison criterion and expected observable:
 - Produced artifact references and byte hashes, where applicable:

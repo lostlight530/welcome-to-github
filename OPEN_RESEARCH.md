@@ -207,6 +207,10 @@ Research contributions should identify the owning surface, preserve exact eviden
 
 Use `RESEARCH_TEMPLATE.md` for new bounded research records. Do not retrofit historical records merely to match the current template.
 
+For a material review, identify the exact reviewed revision and the evidence class; if a later head changes the evidence-bearing diff, say what must be rechecked rather than transferring the earlier result. Pin the reviewed Git revision and the source publication/retrieval dates; distinguish the dated Horizon/Parallax observation from a current-state portal projection. A checked projection is not an independent repeat of the observation.
+
+对重要审阅注明实际审过的修订及证据类别；若后续 head 改动了事关证据的差异，说明需重新核对的范围，不沿用旧结果。固定审阅的 Git 修订以及来源的发布日期和实际查阅日；区分 Horizon／Parallax 的有日期观测与门户对当前状态的展示。核对展示并不等于独立复验该次观测。
+
 ## 12. Permanent boundary
 
 ```text
