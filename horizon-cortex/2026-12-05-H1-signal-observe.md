@@ -39,7 +39,7 @@ First-party source and declared regression cases were read at fixed commits.
 Upstream check-run metadata for the two ADK commits lists successful checks; no exact upstream test total is inherited.
 No external SDK, provider, credentials, production service or paid API was invoked.
 
-## SOURCE_OBSERVATIONS
+## RAW_SIGNAL_LOG
 1. ADK restores the transient single-turn node input before its first active event during resume, keeping trailing function responses last.
 2. Resume matching separates node path/descendants, invocation identity, isolation scope and branch rather than using one shared root message.
 3. Already present input and absence of an eligible prior node event are skip conditions; rewound events are filtered by active-event selection.

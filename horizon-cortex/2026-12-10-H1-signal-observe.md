@@ -48,6 +48,8 @@ Both were read on Dec10 at fixed commit identities. Source/test inspection only;
 6. Source tests distinguish a conflict before any body and reuse after a completed first call; the same later error does not determine prior effects.
 
 ## FAILURE_AND_COUNTEREVIDENCE
+Horizon signal scope: the observer refines what can be inferred about a pending invocation; the tracing change refines what error survives a conflict. They are distinct source observations from one release lineage, not two independent demonstrations of reliable recovery
+
 External Risk: treating an internal execution marker or trace error as an authoritative receiver receipt.
 External Evidence: the pinned source objects, not a measured vendor runtime.
 Local Incident: NOT_ESTABLISHED.
