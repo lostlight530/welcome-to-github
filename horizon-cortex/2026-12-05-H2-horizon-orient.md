@@ -27,6 +27,7 @@ Host Repository Change: NO
 Boundary Violation: NO
 
 ## INPUT_RECORD
+Same-day source record: [2026-12-05-H1-signal-observe.md](2026-12-05-H1-signal-observe.md)
 Original same-day observation: [#1121](https://github.com/lostlight530/welcome-to-github/pull/1121).
 Final head: 08e1504fca78b400dfde1785d11eb58a9410bf18.
 Actual merge: ac4a89289d744d510d8fd863fe9a6b9d83898fda.

@@ -28,6 +28,7 @@ Host Repository Change: NO
 Boundary Violation: NO
 
 ## INPUT_RECORD
+Same-day source record: [2026-12-10-H1-signal-observe.md](2026-12-10-H1-signal-observe.md)
 Same-day original H1: PR #1154; head `68cde7605b21c394d6f25d0f8f5ed4fc3a550a98`; merge `3cdef25f739b2ca18eb4d5b165636813cb52d4f2`.
 Exact original upstream artifact was read back from main after merge. This orientation is not Independent A2, Parallax/Ballast production, or independent publisher corroboration.
 

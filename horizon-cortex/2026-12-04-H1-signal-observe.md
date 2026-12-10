@@ -43,7 +43,7 @@ A handoff can change an agent label without changing the credential seen by the 
 - Source dates are Shanghai December4; the documented mechanisms need not have originated today.
 - Evidence class: PRIMARY_DOCUMENTATION_PATCH; implementation and SDK runtime NOT_EXECUTED.
 
-## SOURCE_OBSERVATIONS
+## RAW_SIGNAL_LOG
 
 1. A shared MCPServerStreamableHttp object with a fixed Authorization header sends the same credential across a handoff.
 2. Separate instances may use the same URL while supplying separately verifiable credentials.
