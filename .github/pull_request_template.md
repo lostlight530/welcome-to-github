@@ -25,6 +25,8 @@ For research/evidence changes, identify the relevant source, version/date, suppo
 
 List the exact commands, checks, source inspections, or review steps actually performed and their observed results.
 
+For material evidence or implementation review, identify the exact PR head SHA and the revision observed by each check if different. Note whether each result is documentary inspection, a bounded rerun, or separate review, and provide a run or source link when available. For Horizon/Parallax evidence or portal changes, distinguish the source record at its cutoff from the current projection; mark what was only inspected rather than rerun.
+
 ## Known limits / verification not performed
 
 List material checks not run, unavailable environments, unresolved evidence, or assumptions that remain unverified.
