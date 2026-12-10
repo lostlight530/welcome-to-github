@@ -14,11 +14,20 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 
 ## 当前入口
 
-- 最新保留 Daily：[2026-12-09｜本轮拒绝与跨轮历史](records/2026-12/2026-12-09.md)
-- [12 月月度事实源](records/2026-12.md)：12/01–09 九份日期化 Daily，月份 OPEN，独立窗口另行核验
+- 最新保留 Daily：[2026-12-10｜作用域与执行标记](records/2026-12/2026-12-10.md)
+- [12 月月度事实源](records/2026-12.md)：12/01–10 十份日期化 Daily，月份 OPEN，独立窗口另行核验
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
 当前指向只表示回读基线中留存，与原文执行和结论分开；其他依据见以下保留的历史入口与计数快照
+
+## 2026-12-10 current structural counts
+
+- 最新每日归属日期: 2026-12-10
+- 每日专题: 141
+- 当前专题研究批次: 171
+- 当前专题独立执行日期窗口: 136
+
+These are structural artifact/date counts, not independent scientific replications.
 
 ## 历史入口与计数快照
 
@@ -27,12 +36,12 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 历史基线: 2026-10-30 PR #864 生产时 main `209c84c17730df5d721da3da6705f15f1501c445` 为 Daily 99 / Special 17 / batches 116 / windows 94 / Audits 8, PR #864 合并后为 100 / 17 / 117 / 95 / 9, 2026-10-31 PR #871 已合并, 2026-11-01 本轮冷启动 main `7499b690e182c6f4188fe16fcc1a6bc2f60011b1` 为 101 / 17 / 118 / 96 / 9, 2026-11-02 本轮冷启动 main `d93f2f468326f29e23bfcde0a49f1b5002d1de39` 已含 2026-11-01 原生 Daily 102 / 17 / 119 / 97 / 9, 2026-11-03 冷启动 main `35f76aeb8ea0aad6710fcdc0842065a592ca71ba` 已含 2026-11-02 原生 Daily 103 / 17 / 120 / 98 / 9, 下列当前数值对应包含 2026-12-01 原生 Daily 的 Git ref 文件快照, 其是否已合并到 main 以 GitHub 的 PR 和提交关系实时核验, 不以本段历史说明代替交付事实
 
 
-- 最新每日归属日期: 2026-12-09
+- 历史保留快照 / 最新每日归属日期: 2026-12-09
 - 最新每日研究: [本轮拒绝与跨轮历史](records/2026-12/2026-12-09.md), authored model only; delivery separately verified
-- 每日专题: 140
+- 历史保留快照 / 每日专题: 140
 - 特殊专题: 30
-- 当前专题研究批次: 170
-- 当前专题独立执行日期窗口: 135
+- 历史保留快照 / 当前专题研究批次: 170
+- 历史保留快照 / 当前专题独立执行日期窗口: 135
 - 当前观察案例: 0
 - 当前候选案例: 0
 - 当前长期结论: 5
@@ -470,3 +479,7 @@ Nine December dated artifacts after acceptance; parser-readable windows and scie
 ## 2026-12-09 existing-record structural correction
 
 The current structural window total recognizes the already-recorded Dec07 date after date-only metadata normalization: 135 rather than 134. No new execution, independent experiment, CASE or NOTES finding is created. See [correction ledger](corrections/2026-12-09-structural-contract-round1.md).
+
+
+## 2026-12-10 current continuation
+[Daily](records/2026-12/2026-12-10.md) studies scoped ownership and marker/effect separation with actual local SQLite controls. Current December dates: ten. Earlier counts retain their own cuts. No finding or month-final promotion.
