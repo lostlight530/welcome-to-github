@@ -14,18 +14,18 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 
 ## 当前入口
 
-- 最新保留 Daily：[2026-12-10｜作用域与执行标记](records/2026-12/2026-12-10.md)
-- [12 月月度事实源](records/2026-12.md)：12/01–10 十份日期化 Daily，月份 OPEN，独立窗口另行核验
+- 最新保留 Daily：[2026-12-11｜取消与清理](records/2026-12/2026-12-11.md)
+- [12 月月度事实源](records/2026-12.md)：12/01–11 十一份日期化 Daily，月份 OPEN，独立窗口另行核验
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
 当前指向只表示回读基线中留存，与原文执行和结论分开；其他依据见以下保留的历史入口与计数快照
 
-## 2026-12-10 current structural counts
+## 2026-12-11 current structural counts
 
-- 最新每日归属日期: 2026-12-10
-- 每日专题: 141
-- 当前专题研究批次: 171
-- 当前专题独立执行日期窗口: 136
+- 最新每日归属日期: 2026-12-11
+- 每日专题: 142
+- 当前专题研究批次: 172
+- 当前专题独立执行日期窗口: 137
 
 These are structural artifact/date counts, not independent scientific replications.
 
@@ -483,3 +483,7 @@ The current structural window total recognizes the already-recorded Dec07 date a
 
 ## 2026-12-10 current continuation
 [Daily](records/2026-12/2026-12-10.md) studies scoped ownership and marker/effect separation with actual local SQLite controls. Current December dates: ten. Earlier counts retain their own cuts. No finding or month-final promotion.
+
+
+## Current Daily — 2026-12-11
+[Cancellation terminal versus cleanup completion](records/2026-12/2026-12-11.md) — one bounded authored control family, no upstream SDK execution or long-term promotion
