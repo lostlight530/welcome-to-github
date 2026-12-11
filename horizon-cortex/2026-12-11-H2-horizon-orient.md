@@ -1,6 +1,19 @@
 # H2 — 2026-12-11 / Recovery is not effect reconciliation
 
 ## CORTEX_RUN_HEADER
+Record Provenance: HUMAN_AUTHORIZED_SUBSTITUTE
+Source Identity: OpenAI 31ce7cca / 2097fa54 / bb4ab60e
+Source Authority For Claim: PRIMARY_IMPLEMENTATION_AND_TEST_SOURCE
+Independent Verification: SAME_ASSISTANT_SOURCE_REVIEW / UPSTREAM_TESTS_NOT_EXECUTED
+Host Applicability: NO_HOST_ADOPTION_ESTABLISHED
+Evidence Upgrade Basis: EXPLICIT_METADATA_REPAIR_ONLY / NO_NEW_RUNTIME_PROMOTION
+Evidence Class: EXTERNAL_SOFTWARE_SOURCE
+Local Incident Evidence: NOT_ESTABLISHED
+Original Execution Status: BOUNDED_SOURCE_REVIEW_EXECUTED
+Current Path Status: MERGED_SOURCE_RETAINED_AT_METADATA_REVIEW
+Host Repository Change: NO
+Metadata Review Time UTC: 2026-12-11 01:32:37 UTC
+Original Precise Execution Time: NOT_RETAINED; do not infer research time from PR creation or merge
 Cortex: horizon-cortex
 Host Repository: welcome-to-github
 Task ID: H2
@@ -52,3 +65,9 @@ W50 and December OPEN. Only supported narrow candidates pass to the next closed-
 
 ## BOUNDARY_CHECK
 Only this new same-day orientation. No host runtime, archive, older Jules output, dependency, workflow, permissions or other branches modified.
+
+## NEXT_HANDOFF
+Retain original same-day input merge/readback and one-publisher limits. Carry unresolved lifecycle and effect questions into the next eligible closed-period review; no durable or host promotion.
+
+## Same-day metadata correction — 2026-12-11
+Original source claims and actual prior execution remain unchanged. Earlier versions omitted explicit provenance/authority fields and some named sections, causing the original checker to reject them. This update exposes those existing evidence limits; it is not another Daily, external experiment, original-PR addition backfill or historical rerun. The original four Native PRs remain their real delivered versions; this is their current same-day successor.
