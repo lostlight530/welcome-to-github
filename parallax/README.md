@@ -20,12 +20,12 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 
 当前指向只表示回读基线中留存，与原文执行和结论分开；其他依据见以下保留的历史入口与计数快照
 
-## 2026-12-11 current structural counts
+## 2026-12-12 current structural counts
 
-- 最新每日归属日期: 2026-12-11
-- 每日专题: 142
-- 当前专题研究批次: 172
-- 当前专题独立执行日期窗口: 137
+- 最新每日归属日期: 2026-12-12
+- 每日专题: 143
+- 当前专题研究批次: 173
+- 当前专题独立执行日期窗口: 138
 
 These are structural artifact/date counts, not independent scientific replications.
 
@@ -487,3 +487,8 @@ The current structural window total recognizes the already-recorded Dec07 date a
 
 ## Current Daily — 2026-12-11
 [Cancellation terminal versus cleanup completion](records/2026-12/2026-12-11.md) — one bounded authored control family, no upstream SDK execution or long-term promotion
+
+
+## 2026-12-12 AS_OF continuation
+- [Precheck versus use-time target identity](records/2026-12/2026-12-12.md) — one shared six-row dictionary control, not live filesystem or independent reproduction
+- December OPEN; twelve dated Daily paths do not mean twelve independent semantic replications. CASE/NOTES promotion NONE
