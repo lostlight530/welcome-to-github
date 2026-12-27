@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | `current/` | 每个来源路径唯一的当前有效快照 | 新版本替换后将旧版本迁入 archive |
 | `archive/` | 失效快照和历史输入 | 只追加，不覆盖，不删除 |
-| `.raw_cache/` | 计算下一次 Diff 的原文基线 | 仅清理状态未引用的孤立缓存 |
+| `.raw_cache/` | 历史或可选缓存，当前 Harvester 直接读取固定来源 Blob 计算 Diff | 不作为运行必需输入或事实源，仅清理已确认无引用的缓存 |
 | `.harvester_state.json` | 来源 SHA、内容哈希和相对输出路径 | 原子写入，禁止保存 Runner 绝对路径 |
 | `knowledge/**/*.jsonl` | 可回放事实账本 | 逐行校验、稳定排序、确定性去重 |
 | `cortex.db` | 可重建查询索引 | 可以重建和压缩，不作为唯一事实源 |
@@ -21,13 +21,16 @@
 
 - Profile 路径通配只允许 `.md`、`.mdx`、`.markdown`、`.rst`、`.txt`、`.py` 和 `.ipynb` 文本候选，JPG、PDF 等二进制文件不得进入活动快照.
 - 候选 Blob 必须严格解码 UTF-8 并拒绝 NUL 字节，不以替换字符伪装不可读来源.
-- 原文超过 65,536 字节时，current 只保留来源 Commit、Tree、Blob、规范内容 SHA-256、规模与有界 Diff 预览.
+- 原文或完整 Diff 超过 65,536 字节时，current 只保留来源 Commit、Tree、Blob、规范内容 SHA-256、规模与有界 Diff 预览.
 - 原有完整 current 在替换前原样移入只追加 archive，既有 archive 不覆盖、不删除、不重新摄取.
 - apply 在投影前重新验证活动路径类型、快照存在性、内容哈希、来源身份与 196,608 字节上限，失败时停止写回.
+- 规范内容 SHA-256 保持原有归一化算法，用于既有快照保管验证；不同 Blob 即使规范哈希相同，也不能据此断定内容等价
+- 比较新旧固定 Blob 的原文，只允许 Markdown 顶部单行 Shields 徽章的明确展示变化被忽略；源码、Notebook、正文及代码块的缩进、空白、字段与字符变化仍保留固定版本；行级 Diff 仅展示可辨差异，不代替 Blob 身份
+- 新的来源 Blob 与旧规范哈希相同也可以构成观察到的来源版本变化，不自动等同科研结论或新实体；不迁移历史哈希，不以新采集证明以前缺失的变化
 
 ## 人类阅读格式
 
-当前快照必须依次提供一眼看懂、本次变化、阅读导航、折叠原文和折叠 Diff.
+当前快照依次提供一眼看懂、本次变化和阅读导航；完整内联模式保留折叠原文及 Diff，有界引用模式保留固定原文取回入口及折叠 Diff 预览
 
 本体系拥有的中文说明只使用英文句号.
 
@@ -37,7 +40,7 @@
 
 ## 失败协议
 
-Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败、JSONL 非法或报告格式违规时，Action 必须失败.
+Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败、JSONL 非法或报告格式违规时，Action 必须失败；现有实现仅为显式启用 retain_verified_on_repo_404 且本地快照完整的仓库级元数据 HTTP 404 保留降级路径，现行 Profile 未启用该例外
 
 不得吞掉失败后继续生成成功提交.
 
@@ -56,6 +59,9 @@ Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败�
 - Push 与 Pull Request 只执行只读校验，不摄取、不生成、不提交.
 - 手动运行默认只读，只有明确选择 apply 才进入候选生成链.
 - 每日计划运行以北京时间 06:00 对应的名义时隙作为 Logical Cycle Time，Runner 延迟不改变周期身份.
+- 现行 Harvester 对所有登记 Profile 进行每日扫描；cadence、watch_releases、watch_commits 是研究范围和优先级描述，不是独立调度器或独立 Release/Commit 事件采集接口
+- kimi-cli 与 kimi-code 的 predecessor_repo、successor_repo 及 upstream_archived_observed_on 保持来源谱系说明，现行 Harvester 分别按 repo 读取，不自动合并身份或迁移历史记录
+
 - Source Time、Observed Time、Logical Cycle Time 与 Applied Time 分开记录，不用执行时间冒充来源时间.
 - 同一基础提交、逻辑周期、候选路径、语义增量和指标快照生成同一 Idempotency Key.
 - 上游仓库只变更 commit 或 tree 而目标 Blob 内容未变时，不改写活动采集状态.
@@ -116,7 +122,7 @@ Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败�
 | 活动事实账本 | [knowledge/entities/](../knowledge/entities/), [knowledge/relations/](../knowledge/relations/) | Canonical JSONL 可回放数据, 有实体/关系约束 | 可按既有 canonical 规则维护, 不把每次重写当作新增知识 |
 | 封存事实账本 | [pre-canonical manifest](../knowledge/archive/pre-canonical-2026-07-13/manifest.json) | 旧版 JSONL 原始字节、SHA-256、行数核验入口 | 封存原文不重排、不格式化、不复投影 |
 | 运行投影 / Memory | [memories/](../memories/) | 每日 `*-quantitative-dashboard.md`, 早期 `*-radar-broadcast.md`、`*-entity-alignment.md`, 当前任务 `MISSION_ACTIVE.md`, 追加式 `QUANTITATIVE_LEDGER.md` | 日期、原始运行者和观察时间不可互换; 无证据时保留空档, 不回填或删除历史报告 |
-| 可重建索引 / 缓存 | `docs/brain/cortex.db`, `inputs/.raw_cache/`, Python 缓存 | SQLite 是可重建查询索引, 不是事实唯一源; raw cache 用于有界 Diff | 仅在持有者确认无使用和引用后按清理白名单操作, 不能误删 State/Archive |
+| 可重建索引 / 缓存 | `docs/brain/cortex.db`, `inputs/.raw_cache/`, Python 缓存 | SQLite 是可重建查询索引, 不是事实唯一源; Diff 当前以固定源 Blob 为基线 | 仅在持有者确认无使用和引用后按清理白名单操作, 不能误删 State/Archive |
 | CI / 工作流证据 | [NEXUS workflow](../../../.github/workflows/nexus-life-cycle.yml), [lifecycle guard](../lifecycle_guard.py), [custody tests](../../../tests/test_nexus_archive_custody.py) | PR 只读验证、定时 apply、Runner 临时 Manifest、上传 Artifact / Job Logs 是不同证据层 | 工作流定义不是 Job Log; CI PASS 不能冒充 production apply |
 | 有日期的核验 / 纠错 | [2026-11-21 reconciliation](../../../historical-audits/2026-11/2026-11-21-nexus-brain-data-archive-reconciliation.md), [cleanup tests](../../../tests/test_brain_cleanup_contract.py) | 版本绑定的审计与回归证据, 不占用 Horizon 原生研究身份 | 新结论前向追加, 不能反写旧记录或顶替 Native / A1 / A2 / Periodic |
 
