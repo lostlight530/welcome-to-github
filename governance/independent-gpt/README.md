@@ -1,8 +1,8 @@
 # Independent GPT Governance — Horizon Relay
 
-Status: current public recovery kernel  
-Calibration: 2026-09-17  
-Scope: repository-local maintenance recovery, independent review handoff, reconciliation, and bounded repair
+> **Status:** current public recovery kernel  
+> **Calibration:** 2026-09-17  
+> **Scope:** repository-local maintenance recovery, independent review handoff, reconciliation, and bounded repair
 
 This directory is the public handoff point for a memoryless Independent GPT reviewer. It routes the reviewer to repository-native authority without duplicating native producer instructions or exposing private operator context.
 
@@ -138,6 +138,9 @@ Final merge and doctrine authority remains with the maintainer.
 
 This public recovery note records an evidence-based interpretation correction for the Nov01–11, 2026 window. See [dated original-PR reconciliation](../../historical-audits/2026-11/2026-11-11-a1a2-effective-pr-acceptance-reconciliation.md). It does not amend native production authority, retroactively modify PRs, or replace the independent periodic audit.
 
+<details>
+<summary>Dated clarification details / 日期化说明明细</summary>
+
 - Independent A1 = complete applicable MonthStart..N−1 source/artifact coverage, evidence inspection and per-file disposition, not merely a yesterday note.
 - Independent A2 = complete MonthStart..N relationship/current-state version, starting only after its original A1 is merged and freshly reread from main.
 - Real, non-duplicated custody rows, source identity, exact SHA/path references, per-file decisions, NO_FOLLOW_UP with examined basis, provenance deltas, relationship revisions, negative evidence and correction records are valid maintenance content.
@@ -151,6 +154,8 @@ This public recovery note records an evidence-based interpretation correction fo
 - D7/D10/D14/D30 are separate periodic audits; source-level A1/A2 cannot falsely claim these checks or Human Review.
 - November is OPEN at the 2026-11-11 evidence cut; W45 closed, W46 open; do not make period-final claims before due.
 - This repository's original Nov02–11 ledger contains 20 merged original PRs, 12 with >=100 additions and 8 numeric NOT_MET; substantive acceptance is not inferred solely from these numbers.
+
+</details>
 
 ## Prospective ten-repository SOP vNext — repository-local execution bridge (2026-11-23)
 
