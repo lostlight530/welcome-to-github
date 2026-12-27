@@ -5,31 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>lostlight | 2025-2026 年度回顾</title>
   <meta name="description" content="端侧 AI × Agent 架构 × 开源生态，聚焦能力复用、系统协议设计与可观测工程实践" />
-  <script src="https://cdn.tailwindcss.com" onerror="document.documentElement.classList.add('legacy-css-fallback')"></script>
+  <link rel="stylesheet" href="./yearbook.css" onerror="document.documentElement.classList.add('legacy-css-fallback')" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script>
-    if (window.tailwind) tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            "google-blue": "#4285F4",
-            "google-red": "#EA4335",
-            "google-yellow": "#FBBC05",
-            "google-green": "#34A853",
-            "dark-bg": "#0B0F1A",
-            "card-bg": "#161E2E",
-            "soft-line": "rgba(255,255,255,0.08)"
-          },
-          fontFamily: {
-            sans: ["Inter", "sans-serif"]
-          },
-          boxShadow: {
-            glow: "0 10px 30px -10px rgba(66, 133, 244, 0.35)"
-          }
-        }
-      }
-    }
-  </script>
   <style>
     body {
       background: #0B0F1A;
@@ -251,7 +228,7 @@
     }
 
 
-    /* Last-resort local layout when the external Tailwind Play CDN cannot load.
+    /* Last-resort local layout when the local compiled stylesheet cannot load.
        This preserves reading and navigation, not pixel-identical Tailwind visuals. */
     .legacy-css-fallback *, .legacy-css-fallback *::before, .legacy-css-fallback *::after { box-sizing: border-box; }
     .legacy-css-fallback nav { position: sticky; top: 0; z-index: 50; }

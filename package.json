@@ -4,11 +4,15 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "build:yearbook-css": "tailwindcss --config tools/yearbook-tailwind.config.cjs --input tools/yearbook-tailwind.css --output public/yearbook/yearbook.css --minify",
+    "predev": "npm run build:yearbook-css",
     "dev": "vite",
+    "prebuild": "npm run build:yearbook-css",
     "build": "vite build",
     "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "^8.0.5"
+    "tailwindcss": "3.4.19",
+    "vite": "8.4.6"
   }
 }
