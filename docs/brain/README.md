@@ -80,6 +80,7 @@ python docs/brain/nexus.py rebuild
 - `rebuild` 先完整校验活动 JSONL 的格式、必要字段、唯一实体及关系端点，再替换派生 SQLite 索引；输入异常时保留旧索引并报告失败，不把部分恢复当作成功
 - `search` 的普通关键词采用字面前缀匹配，包括 `AND`、`OR`、`NOT`，不将普通词解释为布尔查询运算符
 - 现行原生 Workflow 使用 Python 3.13，PR 与 main push 的只读验证和计划 Apply 是不同运行边界，不能将前者的通过写作后者已经执行
+- 外部输入由 source_profiles.json 与 [现行摄取合同](inputs/ARCHIVE_AND_HARVESTER.md) 管理；新旧 Blob 原文比较与旧规范哈希验证分离，源码或正文的真实变化不因规范哈希相等而忽略，旧封存保持原样
 
 ### 历史设计与现行实现的分界
 

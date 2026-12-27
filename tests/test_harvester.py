@@ -367,6 +367,8 @@ class HarvesterContracts(unittest.TestCase):
                         ],
                         "truncated": False,
                     }
+                if url.endswith(f"/git/blobs/{old_blob}"):
+                    return {"encoding": "base64", "content": base64.b64encode(source.encode()).decode("ascii")}
                 if url.endswith(f"/git/blobs/{new_blob}"):
                     return {
                         "encoding": "base64",
@@ -397,6 +399,85 @@ class HarvesterContracts(unittest.TestCase):
             self.assertEqual(document["observed_tree_sha"], old_tree)
             self.assertEqual(document["observed_blob_sha"], old_blob)
             self.assertTrue(old_snapshot.exists())
+
+    def test_semantic_changes_survive_equal_legacy_normalized_hash(self):
+        from document_hygiene import render_snapshot
+        cases = (
+            ("examples/basic/control.py",
+             "def f(flag):\n    if flag:\n        x = 1\n    return 2\n",
+             "def f(flag):\n    if flag:\n        x = 1\n        return 2\n"),
+            ("examples/basic/control.py",
+             "updated_at = 1\nprint(updated_at)\n", "updated_at = 2\nprint(updated_at)\n"),
+            ("examples/basic/control.py",
+             "x = 1\n", "x = 1"),
+            ("examples/basic/control.ipynb",
+             '{"cells":[{"source":["x = \'a  b\'"]}]}\n',
+             '{"cells":[{"source":["x = \'a b\'"]}]}\n'),
+            ("README.md",
+             "# Example\n```text\n![badge](https://img.shields.io/old)\n```\n",
+             "# Example\n```text\n![badge](https://img.shields.io/new)\n```\n"),
+            ("README.md",
+             "# Example\nThe badge controls input A\n",
+             "# Example\nThe badge controls input B\n"),
+        )
+        for path, old, new in cases:
+            with self.subTest(path=path, old=old), tempfile.TemporaryDirectory() as tmp:
+                h = Harvester.__new__(Harvester)
+                h.inputs = Path(tmp)
+                h.dry = False
+                profile = {"repo": "owner/repo", "documents": [path], "ignore_patterns": [], "layer": "test", "primary_owner": "welcome"}
+                h.profiles = {"sources": [profile]}
+                old_commit, old_tree, old_blob = "a" * 40, "b" * 40, "c" * 40
+                new_commit, new_tree, new_blob = "d" * 40, "e" * 40, "f" * 40
+                old_hash = hashlib.sha256(h._normalized(old).encode()).hexdigest()
+                self.assertEqual(old_hash, hashlib.sha256(h._normalized(new).encode()).hexdigest())
+                old_path = h.inputs / "current" / "test" / "owner_repo" / (
+                    path.replace("/", "__") + f"__{old_blob[:12]}__{old_commit[:12]}.md"
+                )
+                old_path.parent.mkdir(parents=True)
+                original = render_snapshot({
+                    "source_repo": "owner/repo", "source_path": path, "commit_sha": old_commit,
+                    "tree_sha": old_tree, "blob_sha": old_blob, "retrieved_at": "2026-12-26T00:00:00Z",
+                    "entity_id": "existing-entity",
+                }, old, "", "test", normalized_content_hash=old_hash).encode()
+                old_path.write_bytes(original)
+                h.state = {"schema_version": 5, "repositories": {"owner/repo": {"documents": {path: {
+                    "sha": old_blob, "blob_sha": old_blob, "commit_sha": old_commit, "tree_sha": old_tree,
+                    "observed_blob_sha": old_blob, "observed_commit_sha": old_commit,
+                    "observed_tree_sha": old_tree, "content_hash": old_hash,
+                    "entity_id": "existing-entity", "output": old_path.relative_to(h.inputs).as_posix(),
+                }}}}}
+                def response(url):
+                    if url.endswith("/repos/owner/repo"):
+                        return {"default_branch": "main"}
+                    if "/commits/" in url:
+                        return {"sha": new_commit, "commit": {"tree": {"sha": new_tree}}}
+                    if "/git/trees/" in url:
+                        return {"tree": [{"type": "blob", "path": path, "sha": new_blob}], "truncated": False}
+                    if url.endswith(old_blob) or url.endswith(new_blob):
+                        body = old if url.endswith(old_blob) else new
+                        return {"encoding": "base64", "content": base64.b64encode(body.encode()).decode("ascii")}
+                    self.fail("Unexpected provider request: " + url)
+
+                h._api = Mock(side_effect=response)
+                if path.endswith(".ipynb"):
+                    observed = h.state["repositories"]["owner/repo"]["documents"][path]
+                    observed.update(observed_blob_sha=new_blob, observed_commit_sha=new_commit, observed_tree_sha=new_tree)
+                changed = h._source(profile)
+                self.assertEqual(len(changed), 1)
+                doc = h.state["repositories"]["owner/repo"]["documents"][path]
+                self.assertEqual(doc["blob_sha"], new_blob)
+                self.assertEqual(doc["content_hash"], old_hash)
+                updated_text = (h.inputs / doc["output"]).read_text(encoding="utf-8")
+                self.assertIn("规范哈希相同不代表原文等价", updated_text)
+                self.assertIn(new.rstrip(), updated_text)
+                self.assertEqual(doc["entity_id"], "existing-entity")
+                self.assertFalse(old_path.exists())
+                archives = list((h.inputs / "archive").rglob(old_path.name))
+                self.assertEqual(len(archives), 1)
+                self.assertEqual(archives[0].read_bytes(), original)
+                self.assertEqual(h.validate_active_snapshots(), {"documents": 1, "bounded_references": 0})
+                self.assertEqual(h._source(profile), [])
 
     def test_schema_four_recovers_snapshot_provenance_from_current_output(self):
         with tempfile.TemporaryDirectory() as tmp:

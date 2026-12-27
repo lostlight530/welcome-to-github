@@ -333,6 +333,33 @@ class Harvester:
                 kept.append(line)
         return "\n".join(kept)
 
+    @staticmethod
+    def _presentation_noise_only(path, previous, current):
+        """Ignore only simple standalone Shields badges in a Markdown header.
+
+        The legacy normalized digest remains a custody/lookup field. It is not
+        a semantic equality test for source code, notebooks or document bodies.
+        """
+        if previous == current:
+            return True
+        if Path(path.lower()).suffix not in {".md", ".mdx", ".markdown"}:
+            return False
+        badge = re.compile(r"^!\[[^\]\r\n]*\]\(https://(?:img\.)?shields\.io/[^)\s]+\)$")
+
+        def without_header_badges(text):
+            retained = []
+            header = True
+            for line in text.splitlines(keepends=True):
+                content = line.rstrip("\r\n")
+                if header and badge.fullmatch(content):
+                    continue
+                if header and content.strip() and not content.startswith("# "):
+                    header = False
+                retained.append(line)
+            return "".join(retained)
+
+        return without_header_badges(previous) == without_header_badges(current)
+
     def validate_profiles(self):
         if not isinstance(self.profiles, dict):
             raise ValueError("source profiles must be a mapping")
@@ -436,16 +463,23 @@ class Harvester:
             if not isinstance(previous, dict):
                 raise ValueError(f"invalid document state: {repo}:{path}")
             previous_blob_sha = previous.get("blob_sha") or previous.get("sha")
-            observed_blob_sha = previous.get("observed_blob_sha") or previous_blob_sha
             provenance_complete = all(
                 isinstance(previous.get(field), str) and previous[field]
                 for field in ("commit_sha", "tree_sha", "blob_sha")
             )
-            if observed_blob_sha == blob_sha and provenance_complete:
+            if previous_blob_sha == blob_sha and provenance_complete:
                 continue
             text = self._blob_text(repo, blob_sha)
             digest = hashlib.sha256(self._normalized(text).encode()).hexdigest()
-            if previous.get("content_hash") == digest and provenance_complete:
+            old = (
+                self._blob_text(repo, previous_blob_sha)
+                if previous_blob_sha and previous_blob_sha != blob_sha
+                else ""
+            )
+            # A matching legacy normalized digest does not establish semantic
+            # equivalence. Compare pinned source text before suppressing noise.
+            if (previous.get("content_hash") == digest and provenance_complete
+                    and self._presentation_noise_only(path, old, text)):
                 continue
             entity = previous.get("entity_id") or (
                 f"external_doc_{namespace}_"
@@ -461,11 +495,6 @@ class Harvester:
                 / profile["layer"]
                 / namespace
                 / filename
-            )
-            old = (
-                self._blob_text(repo, previous_blob_sha)
-                if previous_blob_sha and previous_blob_sha != blob_sha
-                else ""
             )
             diff = "\n".join(
                 difflib.unified_diff(
