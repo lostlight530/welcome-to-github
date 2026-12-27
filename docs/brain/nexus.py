@@ -46,6 +46,64 @@ def cleanup_brain_sqlite_index(db_path: Path) -> list[str]:
             removed.append(target.name)
     return removed
 
+def _ledger_rows(directory: Path):
+    """Read active JSONL rows and retain their source location for failures."""
+    from document_hygiene import _active_jsonl_files
+
+    for path in _active_jsonl_files(directory):
+        with path.open("rb") as source:
+            for number, raw in enumerate(source, 1):
+                if not raw.strip():
+                    continue
+                try:
+                    item = json.loads(raw.decode("utf-8"))
+                except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+                    raise ValueError(f"{path}:{number}: invalid JSONL: {exc}") from exc
+                if not isinstance(item, dict):
+                    raise ValueError(f"{path}:{number}: expected a JSON object")
+                yield path, number, item
+
+
+def _required_strings(path: Path, number: int, item: dict, fields: tuple[str, ...]):
+    for field in fields:
+        value = item.get(field)
+        if not isinstance(value, str) or (field != "desc" and not value.strip()):
+            raise ValueError(f"{path}:{number}: invalid or missing {field}")
+    return tuple(item[field] for field in fields)
+
+
+def read_rebuild_ledger(brain_root: Path):
+    """Validate the complete active input before replacing the derived SQLite index."""
+    knowledge = brain_root / "knowledge"
+    entities = []
+    entity_ids = set()
+    for path, number, item in _ledger_rows(knowledge / "entities"):
+        entity = _required_strings(path, number, item, ("id", "type", "name", "desc"))
+        if entity[0] in entity_ids:
+            raise ValueError(f"{path}:{number}: duplicate entity id {entity[0]!r}")
+        entity_ids.add(entity[0])
+        entities.append(entity)
+
+    relations = []
+    relation_keys = set()
+    for path, number, item in _ledger_rows(knowledge / "relations"):
+        normalized = {
+            "src": item.get("src"),
+            "relation": item.get("relation") or item.get("rel"),
+            "dst": item.get("dst"),
+            "desc": item.get("desc", item.get("context", "")),
+        }
+        relation = _required_strings(path, number, normalized, ("src", "relation", "dst", "desc"))
+        key = relation[:3]
+        if key in relation_keys:
+            raise ValueError(f"{path}:{number}: duplicate relation {key!r}")
+        if relation[0] not in entity_ids or relation[2] not in entity_ids:
+            raise ValueError(f"{path}:{number}: dangling relation endpoint in {key!r}")
+        relation_keys.add(key)
+        relations.append(relation)
+    return entities, relations
+
+
 def main() -> None:
     cortex = None
     factory = None
@@ -88,6 +146,9 @@ def main() -> None:
             parser.print_help()
             sys.exit(1)
 
+        if args.command == 'rebuild':
+            rebuild_entities, rebuild_relations = read_rebuild_ledger(BRAIN_ROOT)
+
         cortex = Cortex(DB_PATH)
 
         if args.command == 'evolve':
@@ -123,32 +184,13 @@ def main() -> None:
             cleanup_brain_sqlite_index(DB_PATH)
             cortex = Cortex(DB_PATH)
 
-            import glob
-            # Load entities
             print("Rebuilding entities... / 正在重建实体...")
-            for f_path in glob.glob(str(BRAIN_ROOT / "knowledge" / "entities" / "*.jsonl"), recursive=True):
-                with open(f_path, 'r', encoding='utf-8') as f:
-                    for line in f:
-                        try:
-                            data = json.loads(line)
-                            if 'id' in data and 'type' in data and 'name' in data and 'desc' in data:
-                                cortex.add_entity(data['id'], data['type'], data['name'], data['desc'], save_to_disk=False)
-                        except:
-                            pass
+            for entity in rebuild_entities:
+                cortex.add_entity(*entity, save_to_disk=False)
 
-            # Load relations
             print("Rebuilding relations... / 正在重建关系...")
-            for f_path in glob.glob(str(BRAIN_ROOT / "knowledge" / "relations" / "*.jsonl"), recursive=True):
-                with open(f_path, 'r', encoding='utf-8') as f:
-                    for line in f:
-                        try:
-                            data = json.loads(line)
-                            # Sometimes relations have 'rel' instead of 'relation' in older JSONLs, let's support both
-                            rel = data.get('relation') or data.get('rel')
-                            if 'src' in data and rel and 'dst' in data:
-                                cortex.connect_entities(data['src'], rel, data['dst'], data.get('desc', data.get('context', '')), save_to_disk=False)
-                        except:
-                            pass
+            for relation in rebuild_relations:
+                cortex.connect_entities(*relation, save_to_disk=False)
 
             print("Database rebuilt from schemas and JSONL fragments. / 数据库已从 Schema 和 JSONL 碎片重建。")
 

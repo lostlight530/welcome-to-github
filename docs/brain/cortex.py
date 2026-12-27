@@ -93,7 +93,8 @@ class Cortex:
         cursor = self.conn.cursor()
         safe_query = "".join(c for c in query if c.isalnum() or c.isspace())
         if not safe_query.strip(): return []
-        fts_query = " ".join([f"{token}*" for token in safe_query.split()])
+        # Quoting each literal token preserves prefix matching without treating ordinary words as FTS operators.
+        fts_query = " ".join(f'"{token}"*' for token in safe_query.split())
 
         # 1. Direct Match (FTS5) - Only return actively valid memories
         sql_direct = '''

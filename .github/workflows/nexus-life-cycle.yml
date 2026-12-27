@@ -41,7 +41,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
-          python-version: '3.10'
+          python-version: '3.13'
       - name: Stabilize exact-blob checkout EOL baseline
         id: checkout_eol
         run: python docs/brain/checkout_eol_guard.py
@@ -91,7 +91,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
-          python-version: '3.10'
+          python-version: '3.13'
       - name: Record base world-line
         id: base
         run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
