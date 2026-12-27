@@ -287,13 +287,11 @@ class Cortex:
             # Active Relations Count
             active_relations = cursor.execute('SELECT COUNT(source) FROM relations WHERE invalid_at IS NULL').fetchone()[0] or 0
 
-            # Compression Rate calculation using strict SQLite mathematical cast
+            # Inactive entity share; no observations means no denominator.
             sql_compression = '''
                 SELECT 1.0 - (SELECT COUNT(id) FROM entities WHERE invalid_at IS NULL) / CAST(NULLIF((SELECT COUNT(id) FROM entities), 0) AS REAL)
             '''
             compression_rate = cursor.execute(sql_compression).fetchone()[0]
-            if compression_rate is None:
-                compression_rate = 0.0
 
             # Low-Connectivity Nodes Count (Total connections <= 1 for valid nodes)
             sql_low_connectivity = '''
@@ -317,13 +315,13 @@ class Cortex:
             return {
                 'active_entities': 0,
                 'active_relations': 0,
-                'compression_rate': 0.0,
+                'compression_rate': None,
                 'low_connectivity': 0
             }
 
         return {
             'active_entities': active_entities,
             'active_relations': active_relations,
-            'compression_rate': float(compression_rate),
+            'compression_rate': float(compression_rate) if compression_rate is not None else None,
             'low_connectivity': low_connectivity
         }

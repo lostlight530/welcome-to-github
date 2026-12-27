@@ -62,7 +62,7 @@ class Evolver:
         """Phase VI: Preparatory State AST Mutator"""
         logging.info("Initiating Genetic Auto-Recombination (AST Mutator)... / 启动基因自动重组 (AST 变异)...")
         logging.info("SYSTEM STATUS: Preparatory State Locked. / 系统状态：预备状态已锁定。")
-        logging.info("Writeback Success Rate locked at 0.00% to prevent Ouroboros loop. / 回写成功率锁定在 0.00% 以防止衔尾蛇循环。")
+        logging.info("AST source writeback NOT_EXECUTED (preparatory state). / 预备阶段不执行源码回写")
 
         target_file = self.brain_path / "evolution.py"
         try:
@@ -86,7 +86,7 @@ class Evolver:
 
             # Verify compilation in sandbox before any writes
             compile(mutated_tree, filename="<ast>", mode="exec")
-            logging.info("AST Mutation Sandbox check passed. (Physical write bypassed). / AST 变异沙盒检查通过。（已跳过物理写入）。")
+            logging.info("AST Mutation Sandbox check passed. (Physical write bypassed). / AST 变异沙盒检查通过。（已跳过物理写入）")
 
         except Exception as e:
             logging.error(f"Genetic Recombination Failed / 基因重组失败: {e}")

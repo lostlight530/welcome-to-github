@@ -189,12 +189,12 @@ class ReasoningEngine:
 
             # --- Extract dynamic values ---
 
-            # Trust score
+            # Legacy trust ledger deficit; missing observations are not zero.
             try:
                 trust_score = self._query("SELECT SUM(100 - score) FROM agent_trust")
-                trust_slashes = int(trust_score[0][0]) if trust_score and trust_score[0][0] is not None else 0
+                trust_slashes = str(trust_score[0][0]) if trust_score and trust_score[0][0] is not None else "NOT_MEASURED"
             except Exception:
-                trust_slashes = 0
+                trust_slashes = "NOT_MEASURED"
 
             # 7-day trend
             try:
@@ -231,14 +231,15 @@ class ReasoningEngine:
 
             active_entities = metrics.get('active_entities', 0)
             active_relations = metrics.get('active_relations', 0)
-            compression_rate = f"{metrics.get('compression_rate', 0.0) * 100:.2f}"
+            inactive_share = metrics.get("compression_rate")
+            compression_rate = f"{inactive_share * 100:.2f}%" if inactive_share is not None else "NOT_MEASURED"
 
             dash_template_str = (
-                "KB Stats: Entities=[$active_entities] Relations=[$active_relations] Compression Rate=[$compression_rate%]\n"
+                "KB Stats: Entities=[$active_entities] Relations=[$active_relations] Inactive Entity Ratio=[$compression_rate]\n"
                 "PageRank Top 10 Hubs:\n"
                 "$pagerank_hubs\n"
                 "Orphan Alert: [$orphan_alert] AST Islands (Isolated Nodes)\n"
-                "Trust Score: [$trust_score]\n"
+                "Trust Deficit: [$trust_score]\n"
                 "MISSION_ACTIVE: Focus=[$mission_focus] Bounties=[$mission_bounties]\n"
                 "7-Day Trend: $entity_growth | $relation_growth"
             )
@@ -270,7 +271,7 @@ class ReasoningEngine:
                 "### 📊 Dashboard - $date ($pulse_time)\n"
                 "- **Active Entities**: $active_entities\n"
                 "- **Active Relations**: $active_relations\n"
-                "- **Compression Rate**: $compression_rate\n"
+                "- **Inactive Entity Ratio**: $compression_rate\n"
                 "- **Low-Connectivity Nodes**: $low_connectivity\n\n"
             )
 
@@ -279,7 +280,7 @@ class ReasoningEngine:
                 pulse_time=pulse_time,
                 active_entities=metrics.get('active_entities', 0),
                 active_relations=metrics.get('active_relations', 0),
-                compression_rate=f"{metrics.get('compression_rate', 0.0):.4f}",
+                compression_rate=compression_rate,
                 low_connectivity=metrics.get('low_connectivity', 0)
             )
 
@@ -329,13 +330,14 @@ class ReasoningEngine:
                 "$new_releases\n\n"
                 "## 🔨 最近提交 (Recent Commits)\n"
                 "$recent_commits\n\n"
-                "## 🛡️ 信任评分 (Trust Score)\n"
-                "Deterministic Physical Source: 100% (Zero LLM involved).\n\n"
-                "## ⚙️ 演化回写率 (Evolution Writeback)\n"
-                "Writeback Success Rate: 0.00% (Preparatory State Locked)\n"
+                "## 🛡️ 信任缺口 (Trust Deficit)\n"
+                "Trust Deficit: [$trust_deficit]\n\n"
+                "## ⚙️ 演化源码回写 (Evolution Source Writeback)\n"
+                "AST Source Writeback: NOT_EXECUTED (Preparatory State Locked)\n"
             )
             mission_content = mission_tmpl.safe_substitute(
                 pulse_time=pulse_time,
+                trust_deficit=trust_slashes,
                 brain_density=brain_density,
                 targets=targets_str,
                 pagerank_hub=pagerank_str,
