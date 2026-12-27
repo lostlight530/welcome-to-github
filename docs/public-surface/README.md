@@ -12,10 +12,12 @@ This directory records the source, artifact and historical-release boundaries fo
 
 The Yearbook is **not** a disposable transition file; avoid importing its historical presentation into the current research portal or silently rewriting its dated narrative. It remains a distinct published route under `/welcome-to-github/yearbook/`
 
+The Brain origin section uses fixed February 2026 source objects and the current Brain documentation; full dual-host workflow presentation remains on Zero, not as a parallel diagram in Welcome. Core standard-library implementation, permission boundaries and privacy scope are distinct from hosted infrastructure or security certification.
+
 ## Invariants
 
 - Keep each page's Chinese visible text free of the full-stop glyph `U+3002`, without changing numeric decimal points, URLs or archival evidence
-- Root navigation and Yearbook links must resolve to exact same-origin Pages routes; no speculative runtime claims or current-statistics conversion
+- Root navigation and Yearbook links must resolve to exact owned Pages routes. The explicitly pinned sibling Zero lifecycle page is a cross-repository navigation link, not a local asset or duplicate runtime; no speculative runtime claims or current-statistics conversion
 - Deployment builds with `npm ci` and `npm run build -- --base=/welcome-to-github/`; the existing verify workflow checks linked assets, base path and route targets
 - The historical Yearbook uses pinned build-time Tailwind CSS only; `npm run build:yearbook-css` generates its ignored `public/yearbook/yearbook.css` asset before Vite builds or starts development. Re-run that command after editing Yearbook classes during development. Its original theme, translations and links remain in their maintained sources; Inter retains its existing system fallback
 - Do not delete historical review records, `AGI/**`, `docs/brain/**` or Yearbook assets as though they were intermediate build files
