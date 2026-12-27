@@ -6,6 +6,14 @@ Scope: repository-local maintenance recovery, independent review handoff, reconc
 
 This directory is the public handoff point for a memoryless Independent GPT reviewer. It routes the reviewer to repository-native authority without duplicating native producer instructions or exposing private operator context.
 
+## Read by role / 按职责阅读
+
+| Route / 路径 | Existing sections / 现有章节 |
+| --- | --- |
+| Start here / 从这里开始 | [Recovery order](#recovery-order) · [Repository map](#repository-map) |
+| Evidence and boundaries / 证据与边界 | [Evidence boundaries](#evidence-boundaries) · [History discipline](#history-discipline) |
+| Review and delivery / 复核与交付 | [Maintenance outcome](#maintenance-outcome) · [Delivery discipline](#delivery-discipline) |
+
 ## Recovery order
 
 For the maintenance subject under review, recover current truth from current merged `main` first. Prefer current implementation and the current subject-specific contract or policy over dated maintenance prose. Use dated audits/reconciliations, handoffs, and prior model recollection only as point-in-time or secondary recovery evidence.

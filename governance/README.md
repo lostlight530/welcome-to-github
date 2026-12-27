@@ -4,6 +4,14 @@ Calibration: 2026-09-17
 
 This directory is the repository-level maintenance/control-plane router for Horizon. It does not replace Horizon research artifacts, Parallax research, repository code, or historical evidence.
 
+## Read by role / 按职责阅读
+
+| Route / 路径 | Existing sections / 现有章节 |
+| --- | --- |
+| Current authorities / 当前权威 | [Current routing](#current-routing) · [Authority and history](#authority-and-history) |
+| Maintenance boundary / 维护边界 | [Maintenance identity and concurrency](#maintenance-identity-and-concurrency) · [Plane separation](#plane-separation) |
+| Delivery / 交付 | [Maintenance decision and delivery](#maintenance-decision-and-delivery) |
+
 ## Current routing
 
 - `../horizon-cortex/EVIDENCE_POLICY.md` — current Horizon evidence and interpretation boundaries.
