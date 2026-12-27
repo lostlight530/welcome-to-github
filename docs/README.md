@@ -10,6 +10,9 @@ This directory contains distinct long-lived documentation surfaces, including cu
 
 - [Brain documentation](brain/README.md) — repository-native knowledge lifecycle, ledger/index separation, schema, and operational entry points. Treat current implementation and workflow files as the authority for executable behavior.
 
+- [Historical system-state report](brain/intelligence/system_state.md) — a preserved July 2026 report, not a current runtime status, trust measurement or live evidence.
+- [Historical graph snapshot](brain/knowledge/snapshot.json) — contains its own February 2026 timestamp; not the current canonical JSONL ledger or reconstructed SQLite index.
+
 ## Public Pages presentation evidence
 
 - [Welcome new/old public-page navigation reconciliation (2026-11-13)](public-surface/2026-11-13-welcome-navigation-evidence.md) — dated links, source boundaries, validation method and explicit unverified online behavior.

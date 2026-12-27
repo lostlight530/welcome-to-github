@@ -71,6 +71,10 @@ Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败�
 
 - current/ is the only external snapshot set projected into the active graph.
 - External repository and document identifiers are stable across source revisions.
+- Snapshot `记忆实体` and `.harvester_state.json` `entity_id` preserve ingestion-side identity, including legacy identifiers derived from a source version. The current projection uses a stable `external_document.id` based on source repository and path. Reconcile them by source repository + source path and the pinned commit (`commit_sha` in state / `source_sha` in the graph); the source Blob belongs to the snapshot provenance. Do not assume the identifier strings are identical or rewrite old snapshot IDs to match the projection.
+- The persisted repository `last_checked_at` changes only when snapshots change or are removed. It is not a receipt for every attempted or successful source check. For unchanged or unavailable sources, use the actual observation or workflow receipt to establish retrieval and execution time.
+- 摄取侧标识与当前图谱标识属于不同命名空间，按来源仓库、路径与固定 Commit 对账；保留旧标识和来源 Blob，不将字符串差异直接认定为实体缺失
+- `last_checked_at` 仅在快照变更或移除时更新，不代表每次检查均发生或成功，也不代表外部采用
 - Original ledgers are preserved byte for byte under knowledge/archive/pre-canonical-2026-07-13/.
 - The archive manifest records relative path, byte size, SHA-256 and line count.
 - Active ledgers contain one record per entity ID and one record per relation triple.

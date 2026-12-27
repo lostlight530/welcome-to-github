@@ -89,3 +89,8 @@ Legacy files are permanently archived under `legacy_traces/` to adhere to Append
 - **2026-07-07:** correction record became part of the archaeology navigation without rewriting earlier Phase documents.
 - **2026-09-16:** ten-repository software-publication milestone recorded at the portfolio level; archived publication identity remains distinct from later repository state.
 - **2026-09-17:** archaeology index reconciled with the existing Phase VIII file and current public-portfolio boundary.
+
+### 2026-12-27｜历史数量勘误
+
+- 2026-06-28 原记录保留 46 个历史文件的叙述；回读[对应固定 Git 提交的 legacy_traces/ 文件树](https://github.com/lostlight530/welcome-to-github/tree/1c66eae56b43bb69ec4982cf2990a2be361f6f69/docs/archaeology/legacy_traces)，实际为 45 个文件、0 个子目录
+- 此处仅校正该历史截面的数量描述，不改动当时原文或归档对象，不将差异解释为后续文件丢失
