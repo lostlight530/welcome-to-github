@@ -484,7 +484,6 @@ class Harvester:
                 "tree_sha": tree_sha,
                 "blob_sha": blob_sha,
                 "retrieved_at": dt.datetime.now(dt.timezone.utc).isoformat(),
-                "confidence": 1.0,
                 "primary_owner": profile["primary_owner"],
                 "entity_id": entity,
             }
@@ -581,7 +580,6 @@ class Harvester:
                     "tree_sha": pinned["tree_sha"],
                     "blob_sha": pinned["blob_sha"],
                     "retrieved_at": retrieved.group(1),
-                    "confidence": 1.0,
                     "primary_owner": profile["primary_owner"],
                     "entity_id": document["entity_id"],
                 }

@@ -21,6 +21,8 @@ class ReadabilityContracts(unittest.TestCase):
         provenance = {"source_repo": "owner/repo", "source_path": "README.md", "source_sha": "abc123", "retrieved_at": "2026-07-11T00:00:00Z", "confidence": 1.0, "entity_id": "doc_readme"}
         output = render_snapshot(provenance, "# Title\nBody。", "+new", "agent-runtime")
         self.assertIn("## 一眼看懂", output)
+        self.assertNotIn("| 可信度 |", output)
+        self.assertIn("科研内容未独立核验", output)
         self.assertIn("<summary>展开完整外部原文</summary>", output)
         validate_owned_punctuation(output)
 
@@ -44,6 +46,8 @@ class ReadabilityContracts(unittest.TestCase):
         self.assertLess(len(output), 6000)
         self.assertNotIn("a" * 1000, output)
         self.assertIn("PINNED_EXTERNAL_REFERENCE", output)
+        self.assertNotIn("| 可信度 |", output)
+        self.assertIn("科研内容未独立核验", output)
         self.assertIn(digest, output)
         validate_owned_punctuation(output)
 

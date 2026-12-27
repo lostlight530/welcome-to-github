@@ -32,6 +32,7 @@ def render_welcome(memories):
     raw = dashboard.read_text(encoding="utf-8")
     stats = re.search(r"Entities=\[(\d+)\] Relations=\[(\d+)\] (?:Inactive Entity Ratio|Compression Rate)=\[([^]]+)\]", raw)
     trust = re.search(r"Trust Deficit: \[([^]]+)\]", raw)
+    growth = re.search(r"7-Day Historical Growth: ([A-Z_]+)", raw)
     orphans = re.search(r"Orphan Alert: \[([^]]+)\]", raw)
     hubs = []
     for line in raw.splitlines():
@@ -49,6 +50,7 @@ def render_welcome(memories):
 - 关系 `{relation}`.
 - 非活动实体比例 `{compression}`.
 - 信任缺口 `{trust.group(1) if trust else 'NOT_MEASURED'}`.
+- 七日历史增量 `{growth.group(1) if growth else 'NOT_MEASURED'}`.
 
 ## 记忆健康
 
