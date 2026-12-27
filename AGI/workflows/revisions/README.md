@@ -68,3 +68,18 @@ Do not run or silently repair the invalid historical backup; its failure is part
 
 These backups do not change the current workflow, Jules tasks, Codex maintenance or archived task records
 Treat any experiment or replay as a separate candidate and validate its write boundary before execution
+
+## Forward revision custody — 2026-12-27
+
+The August 2026 inventory and original source objects above remain frozen. The [forward machine-readable inventory](FORWARD_INDEX.json) continues the same named lifecycle path after that cutoff, including the already archived November candidate without duplicating its backup. Routine changes and the Python 3.13 runtime update are revisions, not additional architecture generations.
+
+| # | UTC date | Source commit | Change | Exact backup | Exact source validation |
+| ---: | :--- | :--- | :--- | :--- | :--- |
+| 33 | 2026-11-06 | [`187586e71cd8`](https://github.com/lostlight530/welcome-to-github/commit/187586e71cd8d50c91c1971ac94c0d9be885c45b) | actions: gate apply on bounded active source evidence | [YAML](../backups/nexus-life-cycle/candidate-2026-11-06-bounded-evidence/nexus-life-cycle.yml) | [validation](https://github.com/lostlight530/welcome-to-github/actions/runs/42246428052) |
+| 34 | 2026-11-06 | [`1c71b0d98302`](https://github.com/lostlight530/welcome-to-github/commit/1c71b0d983021fd8fbcf6cc8cd2ccbbe7d0d6d2a) | fix: pass the welcome brain root to the evidence gate | [YAML](./snapshots/nexus-life-cycle/2026-11-06-1c71b0d98302/nexus-life-cycle.yml) | [validation](https://github.com/lostlight530/welcome-to-github/actions/runs/42252238647) |
+| 35 | 2026-11-14 | [`6bbf5777a7f2`](https://github.com/lostlight530/welcome-to-github/commit/6bbf5777a7f249dd73e0433d35be3d6167c75086) | ci(nexus): assert exact raw/index EOL baseline before welcome lifecycle | [YAML](./snapshots/nexus-life-cycle/2026-11-14-6bbf5777a7f2/nexus-life-cycle.yml) | [validation](https://github.com/lostlight530/welcome-to-github/actions/runs/43545263482) |
+| 36 | 2026-11-21 | [`8152ea03fb51`](https://github.com/lostlight530/welcome-to-github/commit/8152ea03fb510c742730619e2d44108f8f8ac4a1) | fix(actions): include external harvest in lifecycle failure evidence | [YAML](./snapshots/nexus-life-cycle/2026-11-21-8152ea03fb51/nexus-life-cycle.yml) | [validation](https://github.com/lostlight530/welcome-to-github/actions/runs/44860728419) |
+| 37 | 2026-11-21 | [`2d6818b07148`](https://github.com/lostlight530/welcome-to-github/commit/2d6818b07148bce9decf388d0b7ed6cdfa7530e1) | chore(actions): pin upload-artifact v6 Node 24 | [YAML](./snapshots/nexus-life-cycle/2026-11-21-2d6818b07148/nexus-life-cycle.yml) | [validation](https://github.com/lostlight530/welcome-to-github/actions/runs/44861000901) |
+| 38 | 2026-12-27 | [`d69766b5a014`](https://github.com/lostlight530/welcome-to-github/commit/d69766b5a0147bced823130a62ca629fc2154c0e) | fix(runtime): validate ledger reconstruction and literal searches; use Python 3.13 | [YAML](./snapshots/nexus-life-cycle/2026-12-27-d69766b5a014/nexus-life-cycle.yml) | [validation](https://github.com/lostlight530/welcome-to-github/actions/runs/52072323814) |
+
+The latest revision was accepted on main through [PR #1267](https://github.com/lostlight530/welcome-to-github/pull/1267) at `0efc987e0d5ed4c129abc814e3255219bfb3639e`. The [actual main validation](https://github.com/lostlight530/welcome-to-github/actions/runs/52074506121) completed successfully; its Apply job was skipped. This archive does not claim a new production execution, change existing workflow scheduling, or register a new WorkflowHub version.
