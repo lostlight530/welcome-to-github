@@ -40,6 +40,10 @@ for (const page of paths) {
       record.externalLinks++;
       continue;
     }
+    if (page === 'index.html' && raw === 'https://lostlight530.github.io/zero-entropy-lab/#flow') {
+      record.externalLinks++;
+      continue; // Explicit cross-repository lifecycle presentation, not a portal-local route.
+    }
     assert(target.pathname.startsWith(base.pathname), 'Escaped site base: ' + raw);
     const suffix = decodeURIComponent(target.pathname.slice(base.pathname.length));
     const localFile = suffix === '' || suffix.endsWith('/') ? suffix + 'index.html' : suffix;
@@ -61,6 +65,8 @@ assert(existsSync(join(dist, memorial)), 'Missing published Memorial');
 assert(yearbook.includes('href="../' + memorial + '"'), 'Yearbook Memorial route mismatch');
 assert(yearbook.includes('id="repo-portal-link" href="../"'), 'No explicit yearbook -> portal route');
 assert(portal.includes('href="./yearbook/"'), 'No portal -> yearbook route');
+assert(portal.includes('id="brain"') && portal.includes('href="#brain"'), 'Missing Brain history entry');
+assert(portal.includes('href="https://lostlight530.github.io/zero-entropy-lab/#flow"'), 'Missing exact sibling lifecycle link');
 assert(portal.includes('id="mobile-nav"') && portal.includes('href="#stack"'), 'Narrow-screen sections missing');
 assert(yearbook.includes('aria-expanded="false"') && yearbook.includes("setAttribute('aria-expanded', String(menuOpen))"), 'Yearbook mobile menu state not synchronized');
 assert(yearbook.includes("setAttribute('aria-expanded', 'false')"), 'Yearbook menu close state missing');
