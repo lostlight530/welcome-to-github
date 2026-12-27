@@ -1,21 +1,34 @@
 // Offline, dependency-free contract check for the Vite Pages artifact.
 // Checks local route resolution and declared link targets; never asserts HTTP reachability.
 import assert from 'node:assert/strict';
-import { existsSync, readFileSync } from 'node:fs';
-import { resolve, join } from 'node:path';
+import { existsSync, readFileSync, statSync } from 'node:fs';
+import { resolve, join, sep } from 'node:path';
 
 const root = process.cwd();
 const dist = resolve(root, 'dist');
 const base = new URL('https://lostlight530.github.io/welcome-to-github/');
 const read = (relative) => readFileSync(resolve(root, relative), 'utf8');
 const built = (relative) => readFileSync(join(dist, relative), 'utf8');
-const record = { localLinks: 0, localAnchors: 0, externalLinks: 0, dynamicExternalSources: 0, network: 'NOT_VERIFIED', failures: [] };
+const record = { localLinks: 0, localAnchors: 0, localScripts: 0, externalLinks: 0, dynamicExternalSources: 0, network: 'NOT_VERIFIED', failures: [] };
 
 assert(existsSync(dist), 'Build first: npm run build -- --base=/welcome-to-github/');
 const paths = ['index.html', 'yearbook/index.html'];
 for (const page of paths) {
   const html = built(page);
   const pageURL = new URL(page, base);
+  // Both published pages must use only inline or same-site static scripts.
+  // Parse a source reference as a URL; substring matches do not establish its origin.
+  for (const script of html.matchAll(/<script\b[^>]*?\ssrc\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi)) {
+    const raw = script[1] ?? script[2] ?? script[3];
+    const target = new URL(raw, pageURL);
+    assert(target.protocol === 'https:' && target.origin === base.origin && !target.username && !target.password, 'External script must not load: ' + raw);
+    assert(target.pathname.startsWith(base.pathname), 'Script escaped site base: ' + raw);
+    const suffix = decodeURIComponent(target.pathname.slice(base.pathname.length));
+    const scriptPath = resolve(dist, suffix);
+    assert(scriptPath.startsWith(dist + sep), 'Script escaped build directory: ' + raw);
+    assert(existsSync(scriptPath) && statSync(scriptPath).isFile(), 'Missing built script: ' + raw);
+    record.localScripts++;
+  }
   const ids = new Set([...html.matchAll(/\bid=(["'])([^"']+)\1/g)].map(m => m[2]));
   const anchors = [...html.matchAll(/<a\b[^>]*?\bhref=(["'])(.*?)\1/gs)];
   for (const match of anchors) {
@@ -53,7 +66,7 @@ assert(yearbook.includes('aria-expanded="false"') && yearbook.includes("setAttri
 assert(yearbook.includes("setAttribute('aria-expanded', 'false')"), 'Yearbook menu close state missing');
 assert(yearbook.includes('translations.js?v=20261112-badges'), 'Legacy translation cache version changed unexpectedly');
 assert(yearbook.includes('legacy-css-fallback'), 'Local stylesheet fallback marker missing');
-assert(!yearbook.includes('cdn.tailwindcss.com') && !yearbook.includes('window.tailwind'), 'Yearbook must not use the runtime Tailwind CDN');
+assert(!yearbook.includes('window.tailwind'), 'Yearbook must not use a runtime Tailwind configuration');
 assert(yearbook.includes('rel="stylesheet" href="./yearbook.css"'), 'Missing local Yearbook stylesheet link');
 const yearbookCSS = built('yearbook/yearbook.css');
 assert(yearbookCSS.length > 0, 'Compiled Yearbook stylesheet is empty');
@@ -62,7 +75,7 @@ for (const selector of ['.hidden', '.glass', '.border-google-blue\\/30', '.borde
   // .glass is an original custom style in the document, not a Tailwind utility.
   assert(selector === '.glass' ? yearbook.includes('.glass {') : yearbookCSS.includes(selector), 'Yearbook style missing: ' + selector);
 }
-assert(!portal.includes('yearbook.css') && !portal.includes('cdn.tailwindcss.com'), 'Current portal must not load the Yearbook stylesheet');
+assert(!portal.includes('yearbook.css'), 'Current portal must not load the Yearbook stylesheet');
 assert(portal.includes('href="#main"') && portal.includes('id="main"'), 'Portal skip navigation target missing');
 assert(portal.includes('text-wrap:balance') && portal.includes('repeat(auto-fit,minmax(min(100%,12rem),1fr))'), 'Portal responsive typography or independent card layout missing');
 for (const line of readme.split('\n').filter(line => /Yearbook|年度回顾/.test(line) && /\]\(https:\/\//.test(line))) {
