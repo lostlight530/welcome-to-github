@@ -1,75 +1,18 @@
-- 每日专题: 157
-- 当前专题研究批次: 187
-- 当前专题独立执行日期窗口: 152
-- 最新每日归属日期: 2026-12-26
-
-# Current structural view — 2026-12-26 AS_OF
-
-- [Latest Daily](records/2026-12/2026-12-26.md) — 保存点释放与最终提交
-- 26 dated records; four bounded controls; December OPEN, independent replication NOT_EXECUTED
-
-# Prior structural view — 2026-12-25 AS_OF
-
-- [Latest Daily](records/2026-12/2026-12-25.md) — 暂存行与约束提交验收
-- 25 dated records; four bounded SQLite controls; December OPEN, independent replication NOT_EXECUTED
-
-# Prior structural view — 2026-12-24 AS_OF
-
-- [Latest Daily](records/2026-12/2026-12-24.md) — SQL 改写行数不等于值变化或提交
-- 24 dated records; four local SQLite controls; December OPEN, independent replication NOT_EXECUTED
-
-# Prior structural view — 2026-12-23 AS_OF
-
-- [Latest Daily](records/2026-12/2026-12-23.md) — RETURNING 返回值不等于触发器后存储状态
-- 23 dated December records; bounded SQLite control, independent reproduction NOT_EXECUTED; month OPEN
-
-# Prior retained view — 2026-12-22 AS_OF
-
-- [Latest Daily](records/2026-12/2026-12-22.md) — 证据查询命中不等于命中原对象代际
-- 22 dated December records; one bounded SQLite control today, neither independent replication nor month close
-
-# Prior retained view — 2026-12-21 AS_OF
-
-- [Latest Daily](records/2026-12/2026-12-21.md) — 对象代际更替后，主键与修订号可能重用
-- 21 dated December records in this candidate; one bounded SQLite control today, neither independent replication nor natural-month close
-
-# Prior retained view — 2026-12-20 AS_OF
-
-- [Latest Daily](records/2026-12/2026-12-20.md)
-- 20 dated December records in this tree; Dec20 contains one bounded SQLite run, not independent revalidation
-- December OPEN; no CASE, NOTES or finding promotion
-
-## Prior retained view — 2026-12-19 AS_OF
-
-- [Latest Daily](records/2026-12/2026-12-19.md)
-- 19 December dated records, structurally; one bounded SQLite run today, no independent revalidation
-- December OPEN; no CASE, NOTES or finding promotion
-
-## Prior retained view — 2026-12-18 AS_OF
-
-- [Latest Daily](records/2026-12/2026-12-18.md)
-- 18 December dated records, structurally; the Dec18 bounded run is not independent verification
-- December OPEN; no CASE, NOTES or finding promotion
-
-## Prior retained view — 2026-12-17 AS_OF
-
-- [Latest Daily](records/2026-12/2026-12-17.md)
-- 17 December dated Daily files; one same-author shared local call on Dec17, not independent verification
-- December OPEN; no CASE, NOTES or finding promotion; historical snapshots below retain their cuts
-
 # Parallax
 
 Parallax 是长期自主系统的 evidence identity、判断稳定性与反例边界研究系统
 
 它研究同一判断在 publisher、object、time、execution/harness、source independence、current state 与 correction relation 变化时是否仍然成立, 不以 benchmark 排名或模型名称替代真实运行证据, 也不宣称已经实现 AGI
 
-## 核心任务
+## Current structural view — 2026-12-26 AS_OF
 
-每个 Asia/Shanghai 逻辑日期必须产生一个真实可证伪的 Daily research unit, 即使结果是 PARTIAL、UNKNOWN、DEGRADED、UNVERIFIED 或 NO_CONCLUSION, 同日 rerun 只能补强原 Daily
+- 每日专题: 157
+- 当前专题研究批次: 187
+- 当前专题独立执行日期窗口: 152
+- 最新每日归属日期: 2026-12-26
 
-固定研究链为 research question -> falsifiable hypothesis -> controls -> Trials or bounded evidence procedure -> raw observations -> counterexample -> provisional conclusion -> retest condition
-
-formal contract 不等于 runtime behavior, test source 不等于 test execution, merged state 不等于 review approval, current snapshot 不等于完整历史, 同一 publisher 的多个页面不自动构成独立来源
+- [Latest Daily](records/2026-12/2026-12-26.md) — 保存点释放与最终提交
+- 26 dated records; four bounded controls; December OPEN, independent replication NOT_EXECUTED
 
 ## 当前入口
 
@@ -78,6 +21,105 @@ formal contract 不等于 runtime behavior, test source 不等于 test execution
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
 当前指向只表示回读基线中留存，与原文执行和结论分开；其他依据见以下保留的历史入口与计数快照
+
+### 研究资料 / Research references
+
+- 当前方法: [METHOD.md](METHOD.md)
+- 控制案例: [CASES.md](CASES.md)
+- 长期发现: [NOTES.md](NOTES.md)
+- 当前日记录模板: [templates/daily.md](templates/daily.md)
+- 当前周期整理模板: [templates/monthly.md](templates/monthly.md)
+- 特殊专题入口: [specials/README.md](specials/README.md)
+- 周期审计: [audits/README.md](audits/README.md)
+- 历史 README 原样快照: [2026-10-21 archive](README-history-through-2026-10-21.md)
+## 核心任务
+
+每个 Asia/Shanghai 逻辑日期必须产生一个真实可证伪的 Daily research unit, 即使结果是 PARTIAL、UNKNOWN、DEGRADED、UNVERIFIED 或 NO_CONCLUSION, 同日 rerun 只能补强原 Daily
+
+固定研究链为 research question -> falsifiable hypothesis -> controls -> Trials or bounded evidence procedure -> raw observations -> counterexample -> provisional conclusion -> retest condition
+
+formal contract 不等于 runtime behavior, test source 不等于 test execution, merged state 不等于 review approval, current snapshot 不等于完整历史, 同一 publisher 的多个页面不自动构成独立来源
+
+## 研究面
+
+- Evidence identity: 同一 URL、publisher、benchmark 名称与 run identity 不可混同
+- Temporal correctness: historical truth、current state、decision-time 与 execution-time truth 分离
+- Execution provenance: model、harness、tool、workflow、evaluator 与 actual run 需各自存证
+- Capability semantics: intended use、deployment、tool effect、semantic success 与 client acceptance 分离
+- Delegated evidence: Agent 间 summary、tool response、source identity 与 authorization 不能互相替代
+- Human collaboration: producer delivery、review submission、off-platform human authority 与 merge effect 分离
+
+## 记录与计数合同
+
+Daily 是 mandatory primary research, Special 是独立公共事件研究, Audit 是 derived review
+
+一个有效 Daily 或 Special 各计一个 research batch, 一个实际执行日期计一个 independent execution window, 同日多个 Trial 不重复计 batch 或 window
+
+历史 RECONSTRUCTION/NOT_RUN/UNVERIFIED 只能按其实际 provenance 保留, 不能被后续 evidence 冒充为原生执行
+
+CASES 只在当前控制案例满足真实支持门槛时增加, NOTES 仅收录至少三个独立实验、跨至少两个实际执行窗口且完成反例检查的发现
+
+## 历史状态截面与维护记录 / Historical views
+
+下列保留各自原始截面，不重复展示为当前状态
+
+<details>
+<summary>2026-12-17 至 12-25 · 历史截面 / December snapshots</summary>
+
+### Prior structural view — 2026-12-25 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-25.md) — 暂存行与约束提交验收
+- 25 dated records; four bounded SQLite controls; December OPEN, independent replication NOT_EXECUTED
+
+### Prior structural view — 2026-12-24 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-24.md) — SQL 改写行数不等于值变化或提交
+- 24 dated records; four local SQLite controls; December OPEN, independent replication NOT_EXECUTED
+
+### Prior structural view — 2026-12-23 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-23.md) — RETURNING 返回值不等于触发器后存储状态
+- 23 dated December records; bounded SQLite control, independent reproduction NOT_EXECUTED; month OPEN
+
+### Prior retained view — 2026-12-22 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-22.md) — 证据查询命中不等于命中原对象代际
+- 22 dated December records; one bounded SQLite control today, neither independent replication nor month close
+
+### Prior retained view — 2026-12-21 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-21.md) — 对象代际更替后，主键与修订号可能重用
+- 21 dated December records in this candidate; one bounded SQLite control today, neither independent replication nor natural-month close
+
+### Prior retained view — 2026-12-20 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-20.md)
+- 20 dated December records in this tree; Dec20 contains one bounded SQLite run, not independent revalidation
+- December OPEN; no CASE, NOTES or finding promotion
+
+### Prior retained view — 2026-12-19 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-19.md)
+- 19 December dated records, structurally; one bounded SQLite run today, no independent revalidation
+- December OPEN; no CASE, NOTES or finding promotion
+
+### Prior retained view — 2026-12-18 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-18.md)
+- 18 December dated records, structurally; the Dec18 bounded run is not independent verification
+- December OPEN; no CASE, NOTES or finding promotion
+
+### Prior retained view — 2026-12-17 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-17.md)
+- 17 December dated Daily files; one same-author shared local call on Dec17, not independent verification
+- December OPEN; no CASE, NOTES or finding promotion; historical snapshots below retain their cuts
+
+
+</details>
+
+<details>
+<summary>历史入口、12月16日截面与专题对账 / Earlier overview and special reconciliation</summary>
 
 ## 2026-12-16 December structural counts（历史切片）
 
@@ -106,14 +148,6 @@ These are structural artifact/date counts, not independent scientific replicatio
 - 周期审计: 10
 - 最新周期审计: [2026-W49 · 2026-11-30 至 2026-12-06](audits/2026-W49.md)；W44 的历史 as-of 仍见[周期审计索引](audits/README.md)
 - 历史保留快照 / 月度事实源（截至 2026-12-09）: [2026-12，12/01–09 日期化记录，月份 OPEN](https://github.com/lostlight530/welcome-to-github/blob/e136274094220bb0a88f6e810f05ae1595186695/parallax/records/2026-12.md)
-- 当前方法: [METHOD.md](METHOD.md)
-- 控制案例: [CASES.md](CASES.md)
-- 长期发现: [NOTES.md](NOTES.md)
-- 当前日记录模板: [templates/daily.md](templates/daily.md)
-- 当前周期整理模板: [templates/monthly.md](templates/monthly.md)
-- 特殊专题入口: [specials/README.md](specials/README.md)
-- 周期审计: [audits/README.md](audits/README.md)
-- 历史 README 原样快照: [2026-10-21 archive](README-history-through-2026-10-21.md)
 
 ## 2026-11-27 Special forward reconciliation
 
@@ -123,24 +157,11 @@ The historical Daily producer cut remains 128 Daily / 17 Special / 145 batches /
 
 Historical 2026-11-27 Git ref: 128 credited Daily units / 30 Specials / 158 research batches / 123 distinct actual execution dates / 9 Audits. Event-month Special inventory July 6, August 9, September 6, October 5, November 4. All 13 additions relative to main were actually verified on November 27, sharing the existing Daily window; no new Trial, CASE support or NOTES finding. The remaining dates of 2026 and December are not represented as completed events. See [Special index](specials/README.md).
 
-## 研究面
 
-- Evidence identity: 同一 URL、publisher、benchmark 名称与 run identity 不可混同
-- Temporal correctness: historical truth、current state、decision-time 与 execution-time truth 分离
-- Execution provenance: model、harness、tool、workflow、evaluator 与 actual run 需各自存证
-- Capability semantics: intended use、deployment、tool effect、semantic success 与 client acceptance 分离
-- Delegated evidence: Agent 间 summary、tool response、source identity 与 authorization 不能互相替代
-- Human collaboration: producer delivery、review submission、off-platform human authority 与 merge effect 分离
+</details>
 
-## 记录与计数合同
-
-Daily 是 mandatory primary research, Special 是独立公共事件研究, Audit 是 derived review
-
-一个有效 Daily 或 Special 各计一个 research batch, 一个实际执行日期计一个 independent execution window, 同日多个 Trial 不重复计 batch 或 window
-
-历史 RECONSTRUCTION/NOT_RUN/UNVERIFIED 只能按其实际 provenance 保留, 不能被后续 evidence 冒充为原生执行
-
-CASES 只在当前控制案例满足真实支持门槛时增加, NOTES 仅收录至少三个独立实验、跨至少两个实际执行窗口且完成反例检查的发现
+<details>
+<summary>2026-10 至 12 · 前序研究边界 / Earlier research boundaries</summary>
 
 ## 当前研究边界 — 2026-12-01
 
@@ -550,3 +571,5 @@ The current structural window total recognizes the already-recorded Dec07 date a
 ## 2026-12-12 AS_OF continuation
 - [Precheck versus use-time target identity](records/2026-12/2026-12-12.md) — one shared six-row dictionary control, not live filesystem or independent reproduction
 - December OPEN; twelve dated Daily paths do not mean twelve independent semantic replications. CASE/NOTES promotion NONE
+
+</details>
