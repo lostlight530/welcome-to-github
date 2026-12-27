@@ -26,6 +26,15 @@
     .mobile-nav-links a:hover,.mobile-nav-links a:focus-visible{background:#1a2b42}
     @media(max-width:900px){.mobile-nav{display:block}.links{margin-left:auto}}
     @media(max-width:640px){.links .keep{display:none}.nav-in{gap:10px}.links{gap:6px}}
+    .brain-context{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:18px}
+    .brain-context article{min-width:0;border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--panel)}
+    .brain-context .meta{font:700 .75rem/1.4 ui-monospace,monospace;letter-spacing:.1em;color:var(--blue)}
+    .brain-context h3{font-size:1.25rem;line-height:1.3;margin:12px 0}
+    .brain-context p{color:var(--muted);margin:0 0 12px;overflow-wrap:anywhere}
+    .brain-context ul{margin:12px 0;padding-left:1.2em;color:var(--muted)}
+    .brain-context li+li{margin-top:8px}
+    .brain-context a{display:inline-block;color:var(--blue);text-decoration:underline;text-underline-offset:3px;margin:3px 10px 3px 0}
+    @media(max-width:900px){.brain-context{grid-template-columns:1fr}.brain-context article{padding:20px}}
   </style>
 </head>
 <body>
@@ -46,6 +55,36 @@
           <a class="row" href="https://github.com/lostlight530/welcome-to-github/tree/b7f69e6a94f99465cec0a47ffce7d90c56d91091/docs/brain"><span class="label">2026-02-16</span><h3 data-zh="寒假原始 Brain" data-en="Original winter Brain">寒假原始 Brain</h3><p data-zh="分片 JSONL 图谱、Cortex 内存加载、探索任务、Nexus CLI 与早期生命周期实验" data-en="Fragmented JSONL graph, in-memory Cortex, exploration missions, Nexus CLI and early lifecycle experiments.">分片 JSONL 图谱、Cortex 内存加载、探索任务、Nexus CLI 与早期生命周期实验</p><span class="arrow">↗</span></a>
           <a class="row" href="https://github.com/lostlight530/welcome-to-github/tree/26689b59a5112c414844d6ea7314fbeb7b9a2f80/docs/brain"><span class="label">2026-02-28</span><h3 data-zh="知识与协作演进" data-en="Knowledge and collaboration">知识与协作演进</h3><p data-zh="知识快照、静态 Scholar 原型和 MCP 实验；其中模拟取证不等于实际外部观察" data-en="Knowledge snapshot, Static Scholar prototype and MCP experiments; simulated evidence is not an actual external observation.">知识快照、静态 Scholar 原型和 MCP 实验；其中模拟取证不等于实际外部观察</p><span class="arrow">↗</span></a>
           <a class="row" href="https://github.com/lostlight530/welcome-to-github/blob/main/docs/brain/README.md"><span class="label">CURRENT / BRAIN</span><h3 data-zh="现行知识生命周期" data-en="Current knowledge lifecycle">现行知识生命周期</h3><p data-zh="固定 Git 证据、规范账本、可重建 SQLite 索引、AST 静态抽取与 PageRank 式结构分析" data-en="Pinned Git evidence, canonical ledgers, rebuildable SQLite indexes, static AST extraction and PageRank-style graph analysis.">固定 Git 证据、规范账本、可重建 SQLite 索引、AST 静态抽取与 PageRank 式结构分析</p><span class="arrow">↗</span></a>
+        </div>
+        <h3 id="brain-context" style="margin:38px 0 6px;font-size:1.45rem" data-zh="研究背景与设计理念" data-en="Research context and design principles">研究背景与设计理念</h3>
+        <div class="brain-context" aria-labelledby="brain-context">
+          <article>
+            <div class="meta">01 / FEB 2026</div>
+            <h3 data-zh="同期外部 Agent" data-en="Contemporary external agents">同期外部 Agent</h3>
+            <p data-zh="以 2026-02-16 UTC 源码为截面：OpenClaw 已有 Gateway、消息渠道与工作区记忆，Hermes Agent 已有工具、Gateway、Skills 与定时组件；同期 Brain 聚焦外部 Agent 协作、知识图谱、任务留痕与工程状态" data-en="At the 16 Feb 2026 UTC source snapshots, OpenClaw had a gateway, messaging channels and workspace memory; Hermes Agent had tools, a gateway, skills and scheduling components; Brain focused on external-agent collaboration, knowledge graphs, task records and engineering state.">以 2026-02-16 UTC 源码为截面：OpenClaw 已有 Gateway、消息渠道与工作区记忆，Hermes Agent 已有工具、Gateway、Skills 与定时组件；同期 Brain 聚焦外部 Agent 协作、知识图谱、任务留痕与工程状态</p>
+            <p data-zh="同期源码对照用于理解不同设计目标，不代表产品排名或直接继承关系" data-en="A historical source comparison of different design goals, not a product ranking or claim of direct derivation.">同期源码对照用于理解不同设计目标，不代表产品排名或直接继承关系</p>
+            <a href="https://github.com/openclaw/openclaw/tree/4088c0b89d01caace4574ce83354c5f2239cfcb7">OpenClaw ↗</a>
+            <a href="https://github.com/NousResearch/hermes-agent/tree/01a3a6ab0d2d8e0e8644f85ff2c650d2cecd0821">Hermes Agent ↗</a>
+          </article>
+          <article>
+            <div class="meta">02 / ENGINEERING</div>
+            <h3 data-zh="工程方法与算法" data-en="Engineering and algorithms">工程方法与算法</h3>
+            <p data-zh="借鉴经典计算机科学方法：PageRank 源于图排序研究并用于 Google 搜索，Brain 将其用于知识图谱节点结构重要性分析；AST 静态抽取、SQLite、哈希与确定性差分服务于可复核知识生命周期" data-en="Drawing on established computer science: PageRank, a graph-ranking method used in Google Search, informs Brain's graph node importance analysis; static AST extraction, SQLite, hashing and deterministic diffs support an auditable knowledge lifecycle.">借鉴经典计算机科学方法：PageRank 源于图排序研究并用于 Google 搜索，Brain 将其用于知识图谱节点结构重要性分析；AST 静态抽取、SQLite、哈希与确定性差分服务于可复核知识生命周期</p>
+            <p data-zh="原生核心依赖 Python 标准库，不调用 Google 排序服务" data-en="The native core uses the Python standard library and does not call Google's ranking service.">原生核心依赖 Python 标准库，不调用 Google 排序服务</p>
+            <a href="https://research.google/teams/graph-mining/" data-zh="算法参考 ↗" data-en="Algorithm reference ↗">算法参考 ↗</a>
+            <a href="https://github.com/lostlight530/welcome-to-github/blob/main/docs/brain/reason.py#L108" data-zh="原生实现 ↗" data-en="Native implementation ↗">原生实现 ↗</a>
+            <a href="https://github.com/lostlight530/welcome-to-github/blob/main/docs/architecture/DISCIPLINARY_LINEAGE.md" data-zh="学科谱系 ↗" data-en="Disciplinary lineage ↗">学科谱系 ↗</a>
+          </article>
+          <article>
+            <div class="meta">03 / PHILOSOPHY</div>
+            <h3 data-zh="中国文化与研究价值" data-en="Chinese cultural and research values">中国文化与研究价值</h3>
+            <ul>
+              <li data-zh="《论语》「知之为知之，不知为不知，是知也」—— 如实区分已知与未知" data-en="Analects: acknowledge what is known and what is not — evidence before claims.">《论语》「知之为知之，不知为不知，是知也」—— 如实区分已知与未知</li>
+              <li data-zh="《大学》「知止而后有定」—— 权限边界、克制与小而稳" data-en="Great Learning: know where to stop — authorization boundaries, restraint and Small and Stable.">《大学》「知止而后有定」—— 权限边界、克制与小而稳</li>
+              <li data-zh="《中庸》「博学之，审问之，慎思之，明辨之，笃行之」—— 观察、取证、辨析与实践验证" data-en="Doctrine of the Mean: learn broadly, inquire carefully, reflect, discern and act — observation, evidence, analysis and verification.">《中庸》「博学之，审问之，慎思之，明辨之，笃行之」—— 观察、取证、辨析与实践验证</li>
+            </ul>
+            <p data-zh="这是我们的价值理念与经典思想的当代对应，不是现代工程算法的历史来源" data-en="A contemporary connection between our values and classical thought, not a historical attribution of modern algorithms.">这是我们的价值理念与经典思想的当代对应，不是现代工程算法的历史来源</p>
+          </article>
         </div>
         <div class="principles" style="margin-top:28px">
           <div data-zh="零第三方 Python 依赖：核心使用标准库，不要求 LLM" data-en="Zero third-party Python dependencies in the native core; no LLM required.">零第三方 Python 依赖：核心使用标准库，不要求 LLM</div>
