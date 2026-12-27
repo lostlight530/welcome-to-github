@@ -4,20 +4,22 @@ Parallax 是长期自主系统的 evidence identity、判断稳定性与反例�
 
 它研究同一判断在 publisher、object、time、execution/harness、source independence、current state 与 correction relation 变化时是否仍然成立, 不以 benchmark 排名或模型名称替代真实运行证据, 也不宣称已经实现 AGI
 
-## Current structural view — 2026-12-26 AS_OF
+## Current structural view — 2026-12-28 AS_OF
 
-- 每日专题: 157
-- 当前专题研究批次: 187
-- 当前专题独立执行日期窗口: 152
-- 最新每日归属日期: 2026-12-26
+- 每日专题: 158
+- 当前专题研究批次: 188
+- 当前专题独立执行日期窗口: 153
+- 最新每日归属日期: 2026-12-28
 
-- [Latest Daily](records/2026-12/2026-12-26.md) — 保存点释放与最终提交
-- 26 dated records; four bounded controls; December OPEN, independent replication NOT_EXECUTED
+- [Latest Daily](records/2026-12/2026-12-28.md) — SQL 冲突失败不等于相同回滚范围
+- 28 dated December artifacts: 27 current-day Daily topics plus one 12/27 RECONSTRUCTION, original execution UNKNOWN; four bounded SQLite controls on 12/28, December OPEN; independent replication NOT_EXECUTED
+
+- [12/27 历史重建](records/2026-12/2026-12-27.md) — 原执行 UNKNOWN，实际 12/28 有界复核，不新增原始执行窗口
 
 ## 当前入口
 
-- 当前 Daily：[2026-12-26｜保存点释放与最终提交](records/2026-12/2026-12-26.md)
-- [12 月月度事实源](records/2026-12.md)：12/01–26 二十六份日期化 Daily，月份 OPEN，独立窗口另行核验
+- 当前 Daily：[2026-12-28｜SQL 冲突与回滚范围](records/2026-12/2026-12-28.md)
+- [12 月月度事实源](records/2026-12.md)：28 份日期化记录，27 个 Daily 研究主题加一份 12/27 RECONSTRUCTION，原执行 UNKNOWN，月份 OPEN，独立窗口另行核验
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
 当前指向只表示回读基线中留存，与原文执行和结论分开；其他依据见以下保留的历史入口与计数快照
@@ -65,6 +67,11 @@ CASES 只在当前控制案例满足真实支持门槛时增加, NOTES 仅收录
 
 <details>
 <summary>2026-12-17 至 12-25 · 历史截面 / December snapshots</summary>
+
+### Prior structural view — 2026-12-26 AS_OF
+
+- [Latest Daily](records/2026-12/2026-12-26.md) — 保存点释放与最终提交
+- 原截点 157 Daily、187 专题批次、152 执行日期窗口，December 26 dated records, independent replication NOT_EXECUTED
 
 ### Prior structural view — 2026-12-25 AS_OF
 
