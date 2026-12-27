@@ -83,7 +83,7 @@ python docs/brain/nexus.py rebuild
 
 - `AGENTS.md` 与 `SCHEMA.md` 保留早期治理原则和 Phase VII 时序模型，是受保护的设计与约束记录；其中 Trust Gateway、Slashing、绝对不可变等表述不构成当前运行时自动拦截、独立认证或全历史任意时点重建的证据
 - `brain_config.json` 保留早期 Scholar 配置与来源白名单；当前 Scholar 加载配置，但实际扫描范围由代码中的保护路径和支持格式限定，现行外部摄取准入由 `source_profiles.json` 与 Harvester 验证控制，不将旧 whitelist 解释为现行来源许可
-- `scholar.py` 执行有界静态结构抽取；`reason.py` 计算本地图结构与启发式提示，早期评分字段或缺失查询的默认值不证明真实 Trust Gateway 裁决；`evolution.py` 的 AST 变换验证停留在编译检查，明确不写回源码，完整索引重建由独立 `rebuild` 命令负责
+- `scholar.py` 执行有界静态结构抽取；`reason.py` 计算本地图结构与启发式提示，信任缺口仅指可读历史信任账本的 SUM(100 - score)，缺表、空表或查询失败显示 NOT_MEASURED，不证明真实 Trust Gateway 裁决；AST 源码回写未执行，不以 0% 成功率表示；非活动实体比例为 1 - 活动实体数 / 全部实体数，空分母为 NOT_MEASURED，旧 Compression Rate 字段保留原文，不等同字节压缩率；`evolution.py` 的 AST 变换验证停留在编译检查，明确不写回源码，完整索引重建由独立 `rebuild` 命令负责
 - `checkout_eol_guard.py`、`document_hygiene.py`、`lifecycle_guard.py` 和 report hygiene 模块分别承担检出字节对账、规范数据维护、候选与回执检查、文档格式检查；各项通过均限于实际验证对象，不能替代科研语义验收
 - `observation_contract.py` 声明观察任务的输入与预期输出，声明通过不等于实际执行；`factory.py` 与 `cortex.py` 负责持久写入及图谱操作，仍须遵循当前可复建账本与失败边界
 

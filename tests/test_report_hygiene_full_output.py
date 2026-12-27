@@ -43,6 +43,55 @@ class ReportHygieneFullOutputTests(unittest.TestCase):
             self.assertTrue((memories / f"{today:%Y%m%d}-quantitative-dashboard.md").exists())
             self.assertTrue((memories / "QUANTITATIVE_LEDGER.md").exists())
 
+    def test_trust_deficit_missing_and_measured_are_distinct(self):
+        import datetime
+        import sqlite3
+        import tempfile
+        from types import SimpleNamespace
+        from unittest.mock import patch
+        import reason
+
+        with tempfile.TemporaryDirectory() as tmp, sqlite3.connect(":memory:") as conn:
+            root = Path(tmp)
+            engine = reason.ReasoningEngine.__new__(reason.ReasoningEngine)
+            engine.cortex = SimpleNamespace(conn=conn, get_stats=lambda: {"density": 0.0})
+            engine._generate_pagerank_top_hubs = lambda _limit: ""
+            engine._generate_pagerank_bounty = lambda: None
+            dashboard = root / "memories" / f"{datetime.datetime.now():%Y%m%d}-quantitative-dashboard.md"
+            for sql, expected in (
+                (None, "NOT_MEASURED"),
+                ("CREATE TABLE agent_trust(score INTEGER)", "NOT_MEASURED"),
+                ("INSERT INTO agent_trust VALUES (100)", "0"),
+                ("INSERT INTO agent_trust VALUES (82)", "18"),
+            ):
+                with self.subTest(expected=expected, sql=sql):
+                    if sql:
+                        conn.execute(sql)
+                    with patch.object(reason, "__file__", str(root / "reason.py")):
+                        engine._render_daily_archives({"active_entities": 2, "active_relations": 1}, [])
+                    raw = dashboard.read_text(encoding="utf-8")
+                    self.assertIn(f"Trust Deficit: [{expected}]", raw)
+                    self.assertNotIn("Trust Score:", raw)
+                    mission = (root / "memories" / "MISSION_ACTIVE.md").read_text(encoding="utf-8")
+                    self.assertIn("AST Source Writeback: NOT_EXECUTED", mission)
+                    self.assertNotIn("100% (Zero LLM", mission)
+                    report_hygiene.core.render_welcome(root / "memories")
+                    self.assertIn(f"信任缺口 `{expected}`", dashboard.read_text(encoding="utf-8"))
+
+    def test_inactive_entity_ratio_has_an_explicit_denominator(self):
+        import sqlite3
+        from types import SimpleNamespace
+        from cortex import Cortex
+        with sqlite3.connect(":memory:") as conn:
+            conn.execute("CREATE TABLE entities(id TEXT, invalid_at TEXT)")
+            conn.execute("CREATE TABLE relations(source TEXT, target TEXT, invalid_at TEXT)")
+            cortex = SimpleNamespace(conn=conn)
+            self.assertIsNone(Cortex.get_dashboard_metrics(cortex)["compression_rate"])
+            conn.execute("INSERT INTO entities VALUES ('a', NULL), ('b', '2026-12-01')")
+            self.assertEqual(0.5, Cortex.get_dashboard_metrics(cortex)["compression_rate"])
+            conn.execute("DELETE FROM entities WHERE id = 'b'")
+            self.assertEqual(0.0, Cortex.get_dashboard_metrics(cortex)["compression_rate"])
+
     def test_rejects_chinese_full_stop_inside_details(self):
         rendered = "# Generated report.\n<details>\nraw trace\u3002\n</details>\n"
 

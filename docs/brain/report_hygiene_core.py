@@ -30,8 +30,8 @@ def render_welcome(memories):
         return []
     dashboard = dashboards[-1]
     raw = dashboard.read_text(encoding="utf-8")
-    stats = re.search(r"Entities=\[(\d+)\] Relations=\[(\d+)\] Compression Rate=\[([^]]+)\]", raw)
-    trust = re.search(r"Trust Score: \[([^]]+)\]", raw)
+    stats = re.search(r"Entities=\[(\d+)\] Relations=\[(\d+)\] (?:Inactive Entity Ratio|Compression Rate)=\[([^]]+)\]", raw)
+    trust = re.search(r"Trust Deficit: \[([^]]+)\]", raw)
     orphans = re.search(r"Orphan Alert: \[([^]]+)\]", raw)
     hubs = []
     for line in raw.splitlines():
@@ -47,8 +47,8 @@ def render_welcome(memories):
 - 系统状态 `ONLINE`.
 - 实体 `{entity}`.
 - 关系 `{relation}`.
-- 压缩率 `{compression}`.
-- 信任评分 `{trust.group(1) if trust else '未知'}`.
+- 非活动实体比例 `{compression}`.
+- 信任缺口 `{trust.group(1) if trust else 'NOT_MEASURED'}`.
 
 ## 记忆健康
 
