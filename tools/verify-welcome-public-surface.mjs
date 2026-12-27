@@ -68,6 +68,16 @@ assert(portal.includes('href="./yearbook/"'), 'No portal -> yearbook route');
 assert(portal.includes('id="brain"') && portal.includes('href="#brain"'), 'Missing Brain history entry');
 assert(portal.includes('href="https://lostlight530.github.io/zero-entropy-lab/#flow"'), 'Missing exact sibling lifecycle link');
 assert(portal.includes('id="mobile-nav"') && portal.includes('href="#stack"'), 'Narrow-screen sections missing');
+// The no-JS initial document is Chinese, matching the default navigation and heading.
+assert(portal.includes('<html lang="zh-CN">') && portal.includes('<title>lostlight | Agent Systems 研究软件体系</title>'), 'Initial page language and title disagree');
+assert(portal.includes('name="description" content="五个独立 Agent 系统研究软件仓库，聚焦证据、契约、状态与可靠性"'), 'Initial document description language disagrees');
+const navigationDestinations = (markup) => [...markup.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(match => match[1]);
+const desktopNavigation = portal.match(/<div class="links">(.*?)<\/div>/s)?.[1];
+const disclosureNavigation = portal.match(/<div class="mobile-nav-links"[^>]*>(.*?)<\/div>/s)?.[1];
+assert(desktopNavigation && disclosureNavigation, 'Missing responsive navigation');
+const desktopDestinations = navigationDestinations(desktopNavigation);
+assert.equal(new Set(desktopDestinations).size, desktopDestinations.length, 'Duplicate desktop destinations');
+assert.deepEqual(desktopDestinations, navigationDestinations(disclosureNavigation), 'Responsive navigation destinations disagree');
 assert(yearbook.includes('aria-expanded="false"') && yearbook.includes("setAttribute('aria-expanded', String(menuOpen))"), 'Yearbook mobile menu state not synchronized');
 assert(yearbook.includes("setAttribute('aria-expanded', 'false')"), 'Yearbook menu close state missing');
 assert(yearbook.includes('translations.js?v=20261112-badges'), 'Legacy translation cache version changed unexpectedly');
