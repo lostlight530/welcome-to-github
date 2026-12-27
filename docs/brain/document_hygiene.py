@@ -86,7 +86,7 @@ def render_snapshot(
 | 来源内容 Blob | `{blob_sha or 'legacy'}` |
 | 摄取时间 | `{provenance['retrieved_at']}` |
 | 归属层 | `{layer}` |
-| 可信度 | `{provenance.get('confidence', 1.0)}` |
+| 科研内容核验 | `NOT_ASSESSED` |
 | 记忆实体 | `{provenance['entity_id']}` |
 | 快照模式 | `PINNED_EXTERNAL_REFERENCE` |
 | 规范内容 SHA256 | `{normalized_content_hash}` |
@@ -99,6 +99,7 @@ def render_snapshot(
 - 删除行数 `{removed}`.
 - 完整 Diff 字节数 `{full_diff_bytes}`.
 - 来源变化不等于本仓执行验证或独立研究次数.
+- 本流程对科研内容未独立核验，固定来源身份不等于科研有效性.
 
 ## 阅读导航
 
@@ -136,7 +137,7 @@ def render_snapshot(
 | 来源内容 Blob | `{blob_sha or 'legacy'}` |
 | 摄取时间 | `{provenance['retrieved_at']}` |
 | 归属层 | `{layer}` |
-| 可信度 | `{provenance.get('confidence', 1.0)}` |
+| 科研内容核验 | `NOT_ASSESSED` |
 | 记忆实体 | `{provenance['entity_id']}` |
 
 ## 本次变化
@@ -144,6 +145,7 @@ def render_snapshot(
 - 新增行数 `{added}`.
 - 删除行数 `{removed}`.
 - 内容哈希变化时才生成新快照.
+- 本流程对科研内容未独立核验，固定来源身份不等于科研有效性.
 
 ## 阅读导航
 

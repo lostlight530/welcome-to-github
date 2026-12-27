@@ -64,7 +64,7 @@ class ReasoningEngine:
             # 5. 生态咽喉推演 (PageRank Centrality Bounty)
             bounty_target = self._generate_pagerank_bounty()
             if bounty_target:
-                insights.append(f"👑 **Ecosystem Choke Point (PageRank)**: The node '{bounty_target}' has absolute mathematical centrality. Issue highest priority bounty for this node.")
+                insights.append(f"👑 **Ecosystem Choke Point (PageRank)**: The node '{bounty_target}' has the highest computed PageRank in the current graph. Consider it for review.")
 
             # 6. 自我驱动与好奇心引擎 (Epistemic Curiosity)
             curiosity_targets = self._generate_curiosity()
@@ -123,7 +123,7 @@ class ReasoningEngine:
 
         # Find the node with the highest PageRank
         top_node_id = max(ranks, key=ranks.get)
-        return node_names.get(top_node_id, top_node_id)
+        return f"{node_names.get(top_node_id, top_node_id)} (id={top_node_id})"
 
     def _generate_pagerank_top_hubs(self, limit=10):
         nodes_raw = self._query("SELECT id, name FROM entities WHERE invalid_at IS NULL")
@@ -145,7 +145,7 @@ class ReasoningEngine:
         hub_lines = []
         for i, (node_id, score) in enumerate(sorted_hubs, 1):
             name = node_names.get(node_id, node_id)
-            hub_lines.append(f"[{i}+{name}+{score:.4f}+0.0]")
+            hub_lines.append(f"[{i}+{name} (id={node_id})+{score:.4f}+0.0]")
 
         return "\n".join(hub_lines)
 
@@ -196,15 +196,9 @@ class ReasoningEngine:
             except Exception:
                 trust_slashes = "NOT_MEASURED"
 
-            # 7-day trend
-            try:
-                e_growth = self._query("SELECT COUNT(*) FROM entities WHERE valid_at >= date('now', '-7 days') AND invalid_at IS NULL")
-                r_growth = self._query("SELECT COUNT(*) FROM relations WHERE valid_at >= date('now', '-7 days') AND invalid_at IS NULL")
-                entity_growth = e_growth[0][0] if e_growth else 0
-                relation_growth = r_growth[0][0] if r_growth else 0
-            except Exception:
-                entity_growth = 0
-                relation_growth = 0
+            # The canonical ledger has no continuous event-time history.
+            # Rebuild timestamps describe index restoration, not new knowledge.
+            # Do not calculate a historical growth metric from that index.
 
             # Mission focus
             mission_focus = "Pending inference. / 等待推演."
@@ -241,7 +235,7 @@ class ReasoningEngine:
                 "Orphan Alert: [$orphan_alert] AST Islands (Isolated Nodes)\n"
                 "Trust Deficit: [$trust_score]\n"
                 "MISSION_ACTIVE: Focus=[$mission_focus] Bounties=[$mission_bounties]\n"
-                "7-Day Trend: $entity_growth | $relation_growth"
+                "7-Day Historical Growth: NOT_MEASURED"
             )
 
             # Historical gaps remain unobserved. Never stamp today's values onto
@@ -258,9 +252,7 @@ class ReasoningEngine:
                     orphan_alert=orphan_alert,
                     trust_score=trust_slashes,
                     mission_focus=mission_focus,
-                    mission_bounties=mission_bounties,
-                    entity_growth=entity_growth,
-                    relation_growth=relation_growth
+                    mission_bounties=mission_bounties
                 )
                 with open(today_dash_path, 'w', encoding='utf-8') as f:
                     f.write(dash_content)

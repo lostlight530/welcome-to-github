@@ -40,7 +40,10 @@ class ReportHygieneFullOutputTests(unittest.TestCase):
                 )
             self.assertFalse((memories / f"{missing:%Y%m%d}-quantitative-dashboard.md").exists())
             self.assertEqual(historical_path.read_text(encoding="utf-8"), "sealed historical record\\n")
-            self.assertTrue((memories / f"{today:%Y%m%d}-quantitative-dashboard.md").exists())
+            dashboard = memories / f"{today:%Y%m%d}-quantitative-dashboard.md"
+            self.assertTrue(dashboard.exists())
+            self.assertIn("7-Day Historical Growth: NOT_MEASURED", dashboard.read_text(encoding="utf-8"))
+            self.assertNotIn("7-Day Trend:", dashboard.read_text(encoding="utf-8"))
             self.assertTrue((memories / "QUANTITATIVE_LEDGER.md").exists())
 
     def test_trust_deficit_missing_and_measured_are_distinct(self):
@@ -91,6 +94,22 @@ class ReportHygieneFullOutputTests(unittest.TestCase):
             self.assertEqual(0.5, Cortex.get_dashboard_metrics(cortex)["compression_rate"])
             conn.execute("DELETE FROM entities WHERE id = 'b'")
             self.assertEqual(0.0, Cortex.get_dashboard_metrics(cortex)["compression_rate"])
+
+    def test_pagerank_hubs_disambiguate_duplicate_display_names(self):
+        import sqlite3
+        from types import SimpleNamespace
+        import reason
+        with sqlite3.connect(":memory:") as conn:
+            conn.execute("CREATE TABLE entities(id TEXT, name TEXT, invalid_at TEXT)")
+            conn.execute("CREATE TABLE relations(source TEXT, target TEXT, invalid_at TEXT)")
+            conn.execute("INSERT INTO entities VALUES ('repo_a_readme','README.md',NULL), ('repo_b_readme','README.md',NULL)")
+            conn.execute("INSERT INTO relations VALUES ('repo_a_readme','repo_b_readme',NULL), ('repo_b_readme','repo_a_readme',NULL)")
+            engine = reason.ReasoningEngine.__new__(reason.ReasoningEngine)
+            engine.cortex = SimpleNamespace(conn=conn)
+            hubs = engine._generate_pagerank_top_hubs()
+            self.assertIn("README.md (id=repo_a_readme)", hubs)
+            self.assertIn("README.md (id=repo_b_readme)", hubs)
+            self.assertIn("id=repo_", engine._generate_pagerank_bounty())
 
     def test_rejects_chinese_full_stop_inside_details(self):
         rendered = "# Generated report.\n<details>\nraw trace\u3002\n</details>\n"
