@@ -206,3 +206,11 @@ The accepted A1 is the exact historical custody dependency. Current external dia
 ## Boundaries
 
 This AS_OF record is not a final December settlement and does not close W52. Current records produced later today remain outside this observed cut and may require an explicitly dated continuation. No source history was overwritten, and no raw software release or external data was published by this audit
+
+## Dated post-cut delivery readback — 2026-12-27 Asia/Shanghai
+
+This later reconciliation was compiled at 2026-12-27T02:57Z UTC, separate from the original A2 cut above. The scheduled [lifecycle run 52036475039](https://github.com/lostlight530/welcome-to-github/actions/runs/52036475039) (attempt 1, 2026-12-27T01:13:10Z UTC, head `07510c737ae259e495fa35a2acb840c9b7ec25f8`) reported two successful jobs and 38/38 successful steps (scheduled guarded apply and read-only validation). The lifecycle commit [9ee6c613](https://github.com/lostlight530/welcome-to-github/commit/9ee6c613f33b8a8d0d645541731b48a0e9779c21) is one commit ahead of that exact parent, Tree `3e87478cddaffa979502515c724f8716b5f5334f`, and [subsequent main build 52036619533](https://github.com/lostlight530/welcome-to-github/actions/runs/52036619533) completed successfully on the deposited revision.
+
+- Newly retained report: [docs/brain/memories/20261227-quantitative-dashboard.md](https://github.com/lostlight530/welcome-to-github/blob/9ee6c613f33b8a8d0d645541731b48a0e9779c21/docs/brain/memories/20261227-quantitative-dashboard.md), Blob `6c0e2dde0c52dc0d4fa3bba362fb18c5adb01808`; 1480 entities, 1432 relations, orphan nodes 0, compression 0.00%, trust 0 are its reported projections, not a fresh independent graph replay or external acceptance.
+- The lifecycle changed 12 paths as returned by compare (including four refreshed source documents and their archived prior versions); the owning current QUANTITATIVE_LEDGER.md was updated by the native run. No native source, accepted data or scheduler is edited by this later review. The original A2 source identities and counts remain as recorded; this is a later scoped readback, not a new A1/A2 run, a full-day close or retroactive completion.
+

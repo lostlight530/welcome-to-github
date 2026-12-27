@@ -57,4 +57,4 @@ Boundary Violation: NO
 
 原执行读取的是同一未合并候选分支，未满足“上游先合并再读取”的依赖闸门，记为 ORIGINAL_DEPENDENCY_NOT_MET；本次不回填原执行成功，不把同时合并视为当时依赖已满足
 
-后续文档复核读取 [上游固定正文](https://github.com/lostlight530/welcome-to-github/blob/71540e31c6373b4a90ea5f5ed399ea8420034f9b/horizon-cortex/2026-W51-H3-position-decide.md)，blob `1f6a4105deefdb7c30e09ddff19e82109f851871`；[原始交付 #1231](https://github.com/lostlight530/welcome-to-github/pull/1231) 已合并，仅证明后续可见性，不改变原执行顺序。本节是后续解释校正，不是重跑原实验、原生任务成功或新增独立来源；原有受控模型和未验证边界保持不变
+后续文档复核读取 [上游固定正文](https://github.com/lostlight530/welcome-to-github/blob/71540e31c6373b4a90ea5f5ed399ea8420034f9b/horizon-cortex/2026-W51-H3-position-decide.md)，blob `1f6a4105deefdb7c30e09ddff19e82109f851871`；[原始交付 #1231](https://github.com/lostlight530/welcome-to-github/pull/1231) 已合并，仅证明后续可见性，不改变原执行顺序；本节是后续解释校正，不是重跑原实验、原生任务成功或新增独立来源；原有受控模型和未验证边界保持不变
