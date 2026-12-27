@@ -52,7 +52,19 @@ assert(portal.includes('id="mobile-nav"') && portal.includes('href="#stack"'), '
 assert(yearbook.includes('aria-expanded="false"') && yearbook.includes("setAttribute('aria-expanded', String(menuOpen))"), 'Yearbook mobile menu state not synchronized');
 assert(yearbook.includes("setAttribute('aria-expanded', 'false')"), 'Yearbook menu close state missing');
 assert(yearbook.includes('translations.js?v=20261112-badges'), 'Legacy translation cache version changed unexpectedly');
-assert(yearbook.includes('legacy-css-fallback'), 'Legacy CSS fallback marker missing');
+assert(yearbook.includes('legacy-css-fallback'), 'Local stylesheet fallback marker missing');
+assert(!yearbook.includes('cdn.tailwindcss.com') && !yearbook.includes('window.tailwind'), 'Yearbook must not use the runtime Tailwind CDN');
+assert(yearbook.includes('rel="stylesheet" href="./yearbook.css"'), 'Missing local Yearbook stylesheet link');
+const yearbookCSS = built('yearbook/yearbook.css');
+assert(yearbookCSS.length > 0, 'Compiled Yearbook stylesheet is empty');
+assert.equal(yearbookCSS, read('public/yearbook/yearbook.css'), 'Published Yearbook stylesheet differs from the local build');
+for (const selector of ['.hidden', '.glass', '.border-google-blue\\/30', '.border-google-green\\/30', '.md\\:text-4xl', '.md\\:grid-cols-3', '.text-google-blue']) {
+  // .glass is an original custom style in the document, not a Tailwind utility.
+  assert(selector === '.glass' ? yearbook.includes('.glass {') : yearbookCSS.includes(selector), 'Yearbook style missing: ' + selector);
+}
+assert(!portal.includes('yearbook.css') && !portal.includes('cdn.tailwindcss.com'), 'Current portal must not load the Yearbook stylesheet');
+assert(portal.includes('href="#main"') && portal.includes('id="main"'), 'Portal skip navigation target missing');
+assert(portal.includes('text-wrap:balance') && portal.includes('repeat(auto-fit,minmax(min(100%,12rem),1fr))'), 'Portal responsive typography or independent card layout missing');
 for (const line of readme.split('\n').filter(line => /Yearbook|年度回顾/.test(line) && /\]\(https:\/\//.test(line))) {
   const markdownLinks = [...line.matchAll(/\]\((https:\/\/[^)\s]+)\)/g)].map(m => new URL(m[1]));
   assert(
@@ -72,4 +84,4 @@ const sourceURLs = [...translations.matchAll(/\blink:\s*["'](https:\/\/[^"']+)["
 assert(sourceURLs.length >= 10, 'Expected bilingual public architecture/practice source list');
 for (const url of sourceURLs) { assert(new URL(url).protocol === 'https:', 'Unsafe dynamic URL'); }
 record.dynamicExternalSources = new Set(sourceURLs).size;
-console.log(JSON.stringify({ outcome: 'SOURCE_AND_DIST_ROUTE_PASS', checks: record, caveat: 'External HTTP, real-browser navigation, Tailwind CDN and assistive-technology interactions NOT_VERIFIED' }, null, 2));
+console.log(JSON.stringify({ outcome: 'SOURCE_AND_DIST_ROUTE_PASS', checks: record, caveat: 'External HTTP, real-browser navigation/layout and assistive-technology interactions NOT_VERIFIED' }, null, 2));

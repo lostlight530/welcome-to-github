@@ -5,6 +5,10 @@ on:
     paths:
       - 'README.md'
       - 'index.html'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'tools/yearbook-tailwind.config.cjs'
+      - 'tools/yearbook-tailwind.css'
       - 'public/yearbook/**'
       - 'tools/verify-welcome-public-surface.mjs'
       - '.github/workflows/verify-welcome-pages.yml'
@@ -14,6 +18,10 @@ on:
     paths:
       - 'README.md'
       - 'index.html'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'tools/yearbook-tailwind.config.cjs'
+      - 'tools/yearbook-tailwind.css'
       - 'public/yearbook/**'
       - 'tools/verify-welcome-public-surface.mjs'
       - '.github/workflows/verify-welcome-pages.yml'
