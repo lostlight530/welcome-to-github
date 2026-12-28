@@ -121,3 +121,13 @@
 D28 documentary reconciliation: COMPLETED_WITH_GAPS — delivery and numeric gates verified for 56 original PRs; current canonical path/blob custody 56/56; original December records and predecessor observations retained; Dec28 latest 191 A1 and 192 A2 source/relationship register check scoped to this repository as stated above. Actual source execution, host applicability, independent scientific replication, individual historical semantic checks, original missing execution windows, and final monthly settlement remain separate and not globally verified here. No new local runtime, CI dispatch, external acquisition, deployment, publication or scientific acceptance was performed. D30 remains its own due-date check.
 
 中文：本次只做 12/01–28 手动 D28 截点复核；原始 A1/A2 交付与数字门槛明确，前序证据按固定身份继承，后续纠正不回填原始观察或执行；周、月、宿主生命周期与科研独立验收各自保持明确边界；月仍 OPEN，D30 NOT_DUE
+
+## Subsequent byte comparison — 2026-12-28 Asia/Shanghai
+
+This is a later verification of [phase-01 MANIFEST.json](https://github.com/lostlight530/welcome-to-github/blob/7d703edaf3721aacf8249135b04844783ffcb09b/AGI/observation-history/phase-01/MANIFEST.json), not an operation performed at the original D28 cutoff.
+
+- Baseline `14718f2e99c0b40ae035a23899d5eb74aad54589`: enumerate the scoped Git tree under `docs/brain/`. All 962 paths have distinct manifest entries, with no omissions. Original Git blob IDs, lengths and SHA-256 digests matched (71,105,241 source bytes).
+- At `7d703edaf3721aacf8249135b04844783ffcb09b`, compare archived blobs directly to original bytes. For compiled records, extract the byte range starting at byte_offset for byte_length bytes before comparing. All 941 archive destinations or slices matched, including 253 compiled records.
+- The other 21 entries retain an active path, not an immutable copy. Three paths already differed at #1291 (docs/brain/README.md, harvester.py and scholar.py); document_hygiene.py also differed by this readback. Recover their old bytes from the baseline, not the current working path.
+
+No archive edits, runtime replay or change to the original execution status.
