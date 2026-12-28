@@ -360,6 +360,38 @@ class Harvester:
 
         return without_header_badges(previous) == without_header_badges(current)
 
+    def _validate_notice_custody(self, profile):
+        notices = profile.get("notice_custody", {})
+        if not isinstance(notices, dict):
+            raise ValueError("source notice custody must be a mapping")
+        if not isinstance(profile.get("reference_only", False), bool):
+            raise ValueError("reference_only must be boolean")
+        if not notices:
+            return
+        namespace = profile["repo"].lower().replace("/", "_").replace("-", "_")
+        base = (self.inputs / "source-notices" / namespace).resolve()
+        for name, sha in notices.items():
+            if (not isinstance(name, str) or not name or "\\" in name
+                    or Path(name).is_absolute() or Path(name).as_posix() != name
+                    or any(part in {"", ".", ".."} for part in Path(name).parts)
+                    or not isinstance(sha, str) or not re.fullmatch(r"[0-9a-f]{40}", sha)):
+                raise ValueError(f"invalid source notice identity: {profile['repo']}")
+            target = base / sha / name
+            if not target.resolve().is_relative_to(base) or not target.is_file():
+                raise ValueError(f"missing source notice custody: {profile['repo']}:{name}")
+            raw = target.read_bytes()
+            actual = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest()
+            if actual != sha:
+                raise ValueError(f"source notice custody mismatch: {profile['repo']}:{name}")
+
+    @staticmethod
+    def _verify_notice_tree(profile, items):
+        notices = profile.get("notice_custody", {})
+        seen = {item.get("path"): item.get("sha") for item in items
+                if item.get("type") == "blob" and item.get("path") in notices}
+        if seen != notices:
+            raise ValueError(f"source notice identity changed; review required: {profile['repo']}")
+
     def validate_profiles(self):
         if not isinstance(self.profiles, dict):
             raise ValueError("source profiles must be a mapping")
@@ -400,6 +432,7 @@ class Harvester:
                 raise ValueError(f"invalid source documents: {key}")
             if not isinstance(profile.get("ignore_patterns", []), list):
                 raise ValueError(f"invalid source ignore patterns: {key}")
+            self._validate_notice_custody(profile)
             policy = profile.get("availability_policy", "fail_closed")
             if policy not in {"fail_closed", "retain_verified_on_repo_404"}:
                 raise ValueError(f"unsupported availability policy: {key}")
@@ -441,6 +474,7 @@ class Harvester:
             raise ValueError(f"invalid repository tree: {repo}@{tree_sha}")
         if tree.get("truncated"):
             raise ValueError(f"truncated repository tree: {repo}")
+        self._verify_notice_tree(profile, tree["tree"])
         repo_state = self.state["repositories"].setdefault(repo, {"documents": {}})
         if not isinstance(repo_state, dict) or not isinstance(
             repo_state.get("documents"), dict
@@ -526,6 +560,8 @@ class Harvester:
                 diff,
                 profile["layer"],
                 normalized_content_hash=digest,
+                reference_only=profile.get("reference_only", False),
+                notice_custody=profile.get("notice_custody", {}),
             )
             validate_owned_punctuation(rendered)
             if not self.dry:
@@ -623,6 +659,8 @@ class Harvester:
                     profile["layer"],
                     max_inline_bytes=0,
                     normalized_content_hash=pinned["content_hash"],
+                    reference_only=profile.get("reference_only", False),
+                    notice_custody=profile.get("notice_custody", {}),
                 )
                 validate_owned_punctuation(rendered)
                 destination = (
@@ -673,6 +711,10 @@ class Harvester:
                         f"snapshot content hash state mismatch: {repo}:{source_path}"
                     )
                 text = target.read_text(encoding="utf-8")
+                if self._profile_for(repo).get("reference_only", False):
+                    if ("| 证据范围 | `REFERENCE_ONLY` |" not in text
+                            or "<summary>展开完整外部原文</summary>" in text):
+                        raise ValueError(f"reference-only evidence boundary mismatch: {repo}:{source_path}")
                 if "| 快照模式 | `PINNED_EXTERNAL_REFERENCE` |" in text:
                     bounded += 1
                 documents += 1
