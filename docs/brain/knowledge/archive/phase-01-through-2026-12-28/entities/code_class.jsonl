@@ -1,0 +1,24 @@
+{"desc":"Python Class","id":"class_HarvesterContracts","name":"HarvesterContracts","type":"code_class"}
+{"desc":"Python Class","id":"class_ReadabilityContracts","name":"ReadabilityContracts","type":"code_class"}
+{"desc":"Baseline has an actual change or cannot be proven byte-identical.","id":"file_docs_brain_checkout_eol_guard_py__class_CheckoutIntegrityError","name":"CheckoutIntegrityError","type":"code_class"}
+{"desc":"Python Class","id":"file_docs_brain_cortex_py__class_Cortex","name":"Cortex","type":"code_class"}
+{"desc":"Python Class","id":"file_docs_brain_evolution_py__class_Evolver","name":"Evolver","type":"code_class"}
+{"desc":"Python Class","id":"file_docs_brain_evolution_py__class_SelfMutator","name":"SelfMutator","type":"code_class"}
+{"desc":"Python Class","id":"file_docs_brain_factory_py__class_KnowledgeFactory","name":"KnowledgeFactory","type":"code_class"}
+{"desc":"Python Class","id":"file_docs_brain_harvester_py__class_Harvester","name":"Harvester","type":"code_class"}
+{"desc":"Python Class","id":"file_docs_brain_nexus_mcp_py__class_MCPServer","name":"MCPServer","type":"code_class"}
+{"desc":"Raised when an observation declaration is incomplete or ambiguous.","id":"file_docs_brain_observation_contract_py__class_DeclarationValidationError","name":"DeclarationValidationError","type":"code_class"}
+{"desc":"Declare why an observation may enter a knowledge boundary.","id":"file_docs_brain_observation_contract_py__class_ObservationDeclaration","name":"ObservationDeclaration","type":"code_class"}
+{"desc":"Python Class","id":"file_docs_brain_reason_py__class_ReasoningEngine","name":"ReasoningEngine","type":"code_class"}
+{"desc":"Python Class","id":"file_docs_brain_scholar_py__class_Scholar","name":"Scholar","type":"code_class"}
+{"desc":"Python Class","id":"file_tests_test_active_sop_contracts_py__class_MaintenanceContracts","name":"MaintenanceContracts","type":"code_class"}
+{"desc":"Python Class","id":"file_tests_test_brain_cleanup_contract_py__class_BrainCleanupContracts","name":"BrainCleanupContracts","type":"code_class"}
+{"desc":"Python Class","id":"file_tests_test_checkout_eol_guard_py__class_CheckoutEolGuardTests","name":"CheckoutEolGuardTests","type":"code_class"}
+{"desc":"Python Class","id":"file_tests_test_harvester_py__class_HarvesterContracts","name":"HarvesterContracts","type":"code_class"}
+{"desc":"Python Class","id":"file_tests_test_harvester_py__class_RecordingCortex","name":"RecordingCortex","type":"code_class"}
+{"desc":"Python Class","id":"file_tests_test_harvester_readability_py__class_ReadabilityContracts","name":"ReadabilityContracts","type":"code_class"}
+{"desc":"Python Class","id":"file_tests_test_ledger_write_contract_py__class_LedgerWriteContractTests","name":"LedgerWriteContractTests","type":"code_class"}
+{"desc":"Python Class","id":"file_tests_test_lifecycle_guard_py__class_LifecycleGuardTests","name":"LifecycleGuardTests","type":"code_class"}
+{"desc":"Python Class","id":"file_tests_test_nexus_archive_custody_py__class_NexusArchiveCustodyTests","name":"NexusArchiveCustodyTests","type":"code_class"}
+{"desc":"Python Class","id":"file_tests_test_nexus_runtime_contract_py__class_NexusRuntimeContracts","name":"NexusRuntimeContracts","type":"code_class"}
+{"desc":"Python Class","id":"file_tests_test_report_hygiene_full_output_py__class_ReportHygieneFullOutputTests","name":"ReportHygieneFullOutputTests","type":"code_class"}

@@ -132,3 +132,17 @@ Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败�
 - `memories/` 的同字节 Git blob 不证明运行重复或可以删除; `QUANTITATIVE_LEDGER.md` 的 append-only 脉动也不替代原始 GitHub Actions 执行收据.
 - `docs/brain/CS_COMMEMORATION_*.md` 是带日期的解释性记录, 不是运行协议更新; `docs/archaeology/` 与 Horizon、Parallax 仍各有独立治理边界.
 - 此导航不要求改写现有 source snapshots、JSONL、Memory、历史 Archive 或受保护的 `AGENTS.md` / `SCHEMA.md`.
+
+
+## 第一代观测阶段封存 / Phase 01 observation seal
+
+2026 年 2 月至 12 月 28 日的现有观测资产以固定 Git 基线封存，保留截至 12 月 28 日实际接受的生产结果
+
+- [封存清单 / Manifest](archive/phase-01-through-2026-12-28/MANIFEST.json)
+- [活动来源的封存副本 / Source snapshots](archive/phase-01-through-2026-12-28/current/)
+- [账本封存 / Knowledge ledger](../knowledge/archive/phase-01-through-2026-12-28/)
+- [记忆封存 / Memory projections](../memories/archive/phase-01-through-2026-12-28/)
+
+旧 Archive 原位保留，依据固定 Commit、Tree、Blob 和摘要核验；现行活动目录、Profile、运行器和调度不因封存自动退役，后续阶段切换须独立验证
+
+The manifest binds the complete scoped tree at the accepted 2026-12-28 observation cutoff. Existing archives remain in place; mutable sources, ledger and memory projections have exact-byte sealed copies. Active paths remain unchanged pending a separately validated transition.
