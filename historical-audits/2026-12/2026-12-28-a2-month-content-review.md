@@ -219,3 +219,9 @@ The current review rechecks the accepted A1 and the relevant source relationship
 ## Acceptance boundary
 
 The numeric additions gate measures the original PR, not research quality. Delivery, service checks, execution validation and scientific acceptance remain separate. Missing evidence remains unknown; unchanged sources are inherited relationships, not repeated experiments.
+
+## Later evidence — 2026-12-28 Asia/Shanghai
+
+Horizon distinguishes active Context re-entry from sequential reuse; neither proves authorization. Parallax distinguishes SQL conflict failure from rollback scope. Both require checking what survived the rejected operation rather than inferring it from rejection. The Dec 27 Parallax file is a Dec 28 RECONSTRUCTION; original execution remains UNKNOWN.
+
+Readback at `407bee36ed1ed3b11652f3b3505a0cf9d5dc8188`: [#1285](https://github.com/lostlight530/welcome-to-github/pull/1285), [#1286](https://github.com/lostlight530/welcome-to-github/pull/1286), [#1287](https://github.com/lostlight530/welcome-to-github/pull/1287), [#1288](https://github.com/lostlight530/welcome-to-github/pull/1288), [#1289](https://github.com/lostlight530/welcome-to-github/pull/1289). These later deliveries extend the evidence available after the cutoff, not the original register or execution credit. The original ordering remains PARTIAL; no independent rerun is claimed.
