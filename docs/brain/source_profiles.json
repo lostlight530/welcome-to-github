@@ -1,8 +1,146 @@
 {
   "archive_cutoff": "2026-07-11T13:40:00+08:00",
-  "collection_status": "AWAITING_APPROVED_SOURCES",
+  "collection_status": "ACTIVE",
   "observation_phase": "phase-02",
   "owner": "welcome",
   "schema_version": 2,
-  "sources": []
+  "sources": [
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md"
+      ],
+      "ignore_patterns": [],
+      "layer": "model-evolution",
+      "primary_owner": "welcome",
+      "reference_only": true,
+      "region": "china",
+      "repo": "QwenLM/Qwen4",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "README_zh.md"
+      ],
+      "ignore_patterns": [],
+      "layer": "model-evolution",
+      "notice_custody": {
+        "LICENSE": "ca04a51e70398d8fe19b23a8c317374dfe25408b"
+      },
+      "primary_owner": "welcome",
+      "region": "china",
+      "repo": "zai-org/GLM-5",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "CHANGELOG.md",
+        "docs/nemotron/lightning35/README.md",
+        "docs/nemotron/lightning35/pretrain.md",
+        "docs/nemotron/lightning35/sft.md",
+        "docs/nemotron/lightning35/rl.md",
+        "docs/nemotron/lightning35/evaluate.md",
+        "docs/nemotron/lightning35/quantization.md",
+        "docs/nemotron/super35/README.md",
+        "docs/nemotron/embed/index.md",
+        "docs/nemotron/rerank/index.md",
+        "docs/nemotron/parse/index.md"
+      ],
+      "ignore_patterns": [],
+      "layer": "model-engineering",
+      "notice_custody": {
+        "LICENSE": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+      },
+      "primary_owner": "welcome",
+      "region": "global",
+      "repo": "NVIDIA-NeMo/Nemotron",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.rst",
+        "doc/modules/ensemble.rst",
+        "doc/modules/linear_model.rst",
+        "doc/modules/model_evaluation.rst",
+        "sklearn/ensemble/_forest.py",
+        "sklearn/linear_model/_logistic.py"
+      ],
+      "ignore_patterns": [],
+      "layer": "machine-learning",
+      "notice_custody": {
+        "COPYING": "3d7ee432c15b685eaa654b6abe8f8e3ea8126a8d"
+      },
+      "primary_owner": "welcome",
+      "region": "global",
+      "repo": "scikit-learn/scikit-learn",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "docs/source/en/model_doc/bert.md",
+        "src/transformers/models/bert/modeling_bert.py",
+        "src/transformers/models/gpt2/modeling_gpt2.py"
+      ],
+      "ignore_patterns": [],
+      "layer": "transformer",
+      "notice_custody": {
+        "LICENSE": "68b7d66c97d66c58de883ed0c451af2b3183e6f3"
+      },
+      "primary_owner": "welcome",
+      "region": "global",
+      "repo": "huggingface/transformers",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "examples/generative/conditional_gan.py",
+        "examples/generative/gan_ada.py",
+        "examples/generative/wgan_gp.py"
+      ],
+      "ignore_patterns": [],
+      "layer": "generative-adversarial-networks",
+      "notice_custody": {
+        "LICENSE": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+      },
+      "primary_owner": "welcome",
+      "region": "global",
+      "repo": "keras-team/keras-io",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "doc/source/user_guide/groupby.rst",
+        "doc/source/user_guide/missing_data.rst",
+        "pandas/core/dtypes/missing.py",
+        "pandas/core/frame.py"
+      ],
+      "ignore_patterns": [],
+      "layer": "data-tools",
+      "notice_custody": {
+        "LICENSE": "bd1cc2a30c626d0bbe43ab6ec1c4744c2e2df831"
+      },
+      "primary_owner": "welcome",
+      "region": "global",
+      "repo": "pandas-dev/pandas",
+      "status": "core",
+      "trust_level": "reviewed"
+    }
+  ]
 }

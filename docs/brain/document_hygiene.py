@@ -45,6 +45,8 @@ def render_snapshot(
     *,
     max_inline_bytes: int = 65536,
     normalized_content_hash: str | None = None,
+    reference_only: bool = False,
+    notice_custody: dict | None = None,
 ) -> str:
     repo = provenance["source_repo"]
     source_path = provenance["source_path"]
@@ -58,7 +60,14 @@ def render_snapshot(
     source_url = f"https://github.com/{repo}/blob/{commit_sha}/{source_path}"
     source_bytes = len(source.encode("utf-8"))
     diff_bytes = len(diff.encode("utf-8"))
-    if source_bytes > max_inline_bytes or diff_bytes > max_inline_bytes:
+    notice_row = ""
+    if notice_custody:
+        namespace = repo.lower().replace("/", "_").replace("-", "_")
+        notice_refs = ", ".join(f"`{path}@{sha}`" for path, sha in sorted(notice_custody.items()))
+        notice_row = f"| 上游声明保管 | `inputs/source-notices/{namespace}/`（按原始 Blob 分级） |\n| 上游声明身份 | {notice_refs} |\n"
+    if reference_only:
+        notice_row += "| 证据范围 | `REFERENCE_ONLY` |\n"
+    if reference_only or source_bytes > max_inline_bytes or diff_bytes > max_inline_bytes:
         if not isinstance(normalized_content_hash, str) or not re.fullmatch(
             r"[0-9a-f]{64}", normalized_content_hash
         ):
@@ -67,9 +76,11 @@ def render_snapshot(
             "- " + item[:160] + ("..." if len(item) > 160 else "")
             for item in navigation
         ) or "- 未发现 Markdown 标题."
+        if reference_only:
+            nav = "- 仅记录固定来源身份, 不公开原文及差异片段."
         full_diff_bytes = diff_bytes
-        preview = diff
-        if full_diff_bytes > 16384:
+        preview = "[REFERENCE_ONLY_NO_EXCERPT]" if reference_only else diff
+        if not reference_only and full_diff_bytes > 16384:
             preview = diff[:8192].rsplit("\n", 1)[0] + "\n... [DIFF_PREVIEW_TRUNCATED]"
         owned = f"""# {repo} · {source_path}
 
@@ -87,7 +98,7 @@ def render_snapshot(
 | 摄取时间 | `{provenance['retrieved_at']}` |
 | 归属层 | `{layer}` |
 | 科研内容核验 | `NOT_ASSESSED` |
-| 记忆实体 | `{provenance['entity_id']}` |
+{notice_row}| 记忆实体 | `{provenance['entity_id']}` |
 | 快照模式 | `PINNED_EXTERNAL_REFERENCE` |
 | 规范内容 SHA256 | `{normalized_content_hash}` |
 | 原文字节数 | `{source_bytes}` |
@@ -138,7 +149,7 @@ def render_snapshot(
 | 摄取时间 | `{provenance['retrieved_at']}` |
 | 归属层 | `{layer}` |
 | 科研内容核验 | `NOT_ASSESSED` |
-| 记忆实体 | `{provenance['entity_id']}` |
+{notice_row}| 记忆实体 | `{provenance['entity_id']}` |
 
 ## 本次变化
 
