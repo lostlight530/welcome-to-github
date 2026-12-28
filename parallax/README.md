@@ -4,22 +4,22 @@ Parallax 是长期自主系统的 evidence identity、判断稳定性与反例�
 
 它研究同一判断在 publisher、object、time、execution/harness、source independence、current state 与 correction relation 变化时是否仍然成立, 不以 benchmark 排名或模型名称替代真实运行证据, 也不宣称已经实现 AGI
 
-## Current structural view — 2026-12-28 AS_OF
+## Current structural view — 2026-12-29 AS_OF
 
-- 每日专题: 158
-- 当前专题研究批次: 188
-- 当前专题独立执行日期窗口: 153
-- 最新每日归属日期: 2026-12-28
+- 每日专题: 159
+- 当前专题研究批次: 189
+- 当前专题独立执行日期窗口: 154
+- 最新每日归属日期: 2026-12-29
 
-- [Latest Daily](records/2026-12/2026-12-28.md) — SQL 冲突失败不等于相同回滚范围
-- 28 dated December artifacts: 27 current-day Daily topics plus one 12/27 RECONSTRUCTION, original execution UNKNOWN; four bounded SQLite controls on 12/28, December OPEN; independent replication NOT_EXECUTED
+- [Latest Daily](records/2026-12/2026-12-29.md) — 分页行数一致不等于同一快照覆盖
+- 29 dated December artifacts: 28 date-assigned Daily topics plus one Dec27 RECONSTRUCTION, original execution UNKNOWN; actual Dec29 bounded SQLite pagination control, December OPEN; independent replication NOT_EXECUTED
 
 - [12/27 历史重建](records/2026-12/2026-12-27.md) — 原执行 UNKNOWN，实际 12/28 有界复核，不新增原始执行窗口
 
 ## 当前入口
 
-- 当前 Daily：[2026-12-28｜SQL 冲突与回滚范围](records/2026-12/2026-12-28.md)
-- [12 月月度事实源](records/2026-12.md)：28 份日期化记录，27 个 Daily 研究主题加一份 12/27 RECONSTRUCTION，原执行 UNKNOWN，月份 OPEN，独立窗口另行核验
+- 当前 Daily：[2026-12-29｜分页行数一致不等于同一快照覆盖](records/2026-12/2026-12-29.md)
+- [12 月月度事实源](records/2026-12.md)：29 份日期化记录，28 个 Daily 研究主题加一份 12/27 RECONSTRUCTION，原执行 UNKNOWN，月份 OPEN，独立窗口另行核验
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
 当前指向只表示回读基线中留存，与原文执行和结论分开；其他依据见以下保留的历史入口与计数快照
@@ -62,6 +62,23 @@ Daily 是 mandatory primary research, Special 是独立公共事件研究, Audit
 CASES 只在当前控制案例满足真实支持门槛时增加, NOTES 仅收录至少三个独立实验、跨至少两个实际执行窗口且完成反例检查的发现
 
 ## 历史状态截面与维护记录 / Historical views
+
+<details>
+<summary>2026-12-28 · 历史截面 / December 28 snapshot</summary>
+
+### Prior structural view — 2026-12-28 AS_OF
+
+- 原截点每日专题： 158
+- 原截点研究批次： 188
+- 原截点独立执行日期窗口： 153
+- 原截点最新每日归属日期： 2026-12-28
+
+- [Latest Daily](records/2026-12/2026-12-28.md) — SQL 冲突失败不等于相同回滚范围
+- 28 dated December artifacts: 27 current-day Daily topics plus one 12/27 RECONSTRUCTION, original execution UNKNOWN; four bounded SQLite controls on 12/28, December OPEN; independent replication NOT_EXECUTED
+
+- [12/27 历史重建](records/2026-12/2026-12-27.md) — 原执行 UNKNOWN，实际 12/28 有界复核，不新增原始执行窗口
+
+</details>
 
 下列保留各自原始截面，不重复展示为当前状态
 
