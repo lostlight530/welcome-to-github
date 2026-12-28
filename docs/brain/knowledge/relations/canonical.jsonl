@@ -1,36 +1,4 @@
 {"desc":"Auto-sutured ghost node / 自动缝合的幽灵节点","dst":"concept_nexus_system","relation":"is_capability_of","src":"edge-ai-inference"}
-{"desc":"Current approved external evidence","dst":"external_doc_agentuniverse_ai_agentuniverse_changelog_md","relation":"has_snapshot","src":"external_repo_agentuniverse_ai_agentuniverse"}
-{"desc":"Current approved external evidence","dst":"external_doc_agentuniverse_ai_agentuniverse_docs_design_dashscope_embedding_order_md","relation":"has_snapshot","src":"external_repo_agentuniverse_ai_agentuniverse"}
-{"desc":"Current approved external evidence","dst":"external_doc_agentuniverse_ai_agentuniverse_docs_design_mcp_stdio_connection_options_md","relation":"has_snapshot","src":"external_repo_agentuniverse_ai_agentuniverse"}
-{"desc":"Current approved external evidence","dst":"external_doc_agentuniverse_ai_agentuniverse_docs_design_nlu_store_selection_md","relation":"has_snapshot","src":"external_repo_agentuniverse_ai_agentuniverse"}
-{"desc":"Current approved external evidence","dst":"external_doc_agentuniverse_ai_agentuniverse_docs_design_openai_embedding_langchain_md","relation":"has_snapshot","src":"external_repo_agentuniverse_ai_agentuniverse"}
-{"desc":"Current approved external evidence","dst":"external_doc_agentuniverse_ai_agentuniverse_readme_md","relation":"has_snapshot","src":"external_repo_agentuniverse_ai_agentuniverse"}
-{"desc":"Current approved external evidence","dst":"external_doc_baidubce_app_builder_readme_md","relation":"has_snapshot","src":"external_repo_baidubce_app_builder"}
-{"desc":"Current approved external evidence","dst":"external_doc_berriai_litellm_readme_md","relation":"has_snapshot","src":"external_repo_berriai_litellm"}
-{"desc":"Current approved external evidence","dst":"external_doc_browser_use_browser_use_readme_md","relation":"has_snapshot","src":"external_repo_browser_use_browser_use"}
-{"desc":"Current approved external evidence","dst":"external_doc_bytedance_deer_flow_changelog_md","relation":"has_snapshot","src":"external_repo_bytedance_deer_flow"}
-{"desc":"Current approved external evidence","dst":"external_doc_bytedance_deer_flow_readme_md","relation":"has_snapshot","src":"external_repo_bytedance_deer_flow"}
-{"desc":"Current approved external evidence","dst":"external_doc_coze_dev_coze_studio_readme_md","relation":"has_snapshot","src":"external_repo_coze_dev_coze_studio"}
-{"desc":"Current approved external evidence","dst":"external_doc_crewaiinc_crewai_readme_md","relation":"has_snapshot","src":"external_repo_crewaiinc_crewai"}
-{"desc":"Current approved external evidence","dst":"external_doc_iflytek_astron_agent_readme_md","relation":"has_snapshot","src":"external_repo_iflytek_astron_agent"}
-{"desc":"Current approved external evidence","dst":"external_doc_jd_opensource_joyagent_jdgenie_readme_md","relation":"has_snapshot","src":"external_repo_jd_opensource_joyagent_jdgenie"}
-{"desc":"Current approved external evidence","dst":"external_doc_modelengine_group_nexent_readme_md","relation":"has_snapshot","src":"external_repo_modelengine_group_nexent"}
-{"desc":"Current approved external evidence","dst":"external_doc_moonshotai_kimi_cli_changelog_md","relation":"has_snapshot","src":"external_repo_moonshotai_kimi_cli"}
-{"desc":"Current approved external evidence","dst":"external_doc_moonshotai_kimi_cli_readme_md","relation":"has_snapshot","src":"external_repo_moonshotai_kimi_cli"}
-{"desc":"Current approved external evidence","dst":"external_doc_moonshotai_kimi_code_docs_en_customization_agents_md","relation":"has_snapshot","src":"external_repo_moonshotai_kimi_code"}
-{"desc":"Current approved external evidence","dst":"external_doc_moonshotai_kimi_code_docs_en_customization_mcp_md","relation":"has_snapshot","src":"external_repo_moonshotai_kimi_code"}
-{"desc":"Current approved external evidence","dst":"external_doc_moonshotai_kimi_code_docs_en_customization_skills_md","relation":"has_snapshot","src":"external_repo_moonshotai_kimi_code"}
-{"desc":"Current approved external evidence","dst":"external_doc_moonshotai_kimi_code_docs_en_guides_migration_md","relation":"has_snapshot","src":"external_repo_moonshotai_kimi_code"}
-{"desc":"Current approved external evidence","dst":"external_doc_moonshotai_kimi_code_docs_en_reference_kimi_acp_md","relation":"has_snapshot","src":"external_repo_moonshotai_kimi_code"}
-{"desc":"Current approved external evidence","dst":"external_doc_moonshotai_kimi_code_docs_en_reference_tools_md","relation":"has_snapshot","src":"external_repo_moonshotai_kimi_code"}
-{"desc":"Current approved external evidence","dst":"external_doc_moonshotai_kimi_code_docs_en_release_notes_changelog_md","relation":"has_snapshot","src":"external_repo_moonshotai_kimi_code"}
-{"desc":"Current approved external evidence","dst":"external_doc_moonshotai_kimi_code_readme_md","relation":"has_snapshot","src":"external_repo_moonshotai_kimi_code"}
-{"desc":"Current approved external evidence","dst":"external_doc_moonshotai_kimi_code_readme_zh_cn_md","relation":"has_snapshot","src":"external_repo_moonshotai_kimi_code"}
-{"desc":"Current approved external evidence","dst":"external_doc_nousresearch_hermes_agent_readme_md","relation":"has_snapshot","src":"external_repo_nousresearch_hermes_agent"}
-{"desc":"Current approved external evidence","dst":"external_doc_ogx_ai_ogx_readme_md","relation":"has_snapshot","src":"external_repo_ogx_ai_ogx"}
-{"desc":"Current approved external evidence","dst":"external_doc_ollama_ollama_readme_md","relation":"has_snapshot","src":"external_repo_ollama_ollama"}
-{"desc":"Current approved external evidence","dst":"external_doc_openhands_openhands_changelog_md","relation":"has_snapshot","src":"external_repo_openhands_openhands"}
-{"desc":"Current approved external evidence","dst":"external_doc_openhands_openhands_readme_md","relation":"has_snapshot","src":"external_repo_openhands_openhands"}
 {"desc":"","dst":"file_AGI_checkpoints_2026-10-07_MANIFEST_json_prop_basepoint_path","relation":"defines","src":"file_AGI_checkpoints_2026-10-07_MANIFEST_json"}
 {"desc":"","dst":"file_AGI_checkpoints_2026-10-07_MANIFEST_json_prop_basepoint_tree_sha","relation":"defines","src":"file_AGI_checkpoints_2026-10-07_MANIFEST_json"}
 {"desc":"","dst":"file_AGI_checkpoints_2026-10-07_MANIFEST_json_prop_checkpoint_date","relation":"defines","src":"file_AGI_checkpoints_2026-10-07_MANIFEST_json"}

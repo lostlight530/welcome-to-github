@@ -1,4 +1,23 @@
-# 外部摄取与归档契约
+# 外部来源与知识历史保管 / External observation and knowledge custody
+
+## 第一阶段封存 / Phase 01
+
+2026 年 2 月至 12 月 28 日的观测材料、最终账本、记忆与原配置已归入 [历史成果与证据](../../../AGI/observation-history/phase-01/README.md)，固定原文见 [旧合同](../../../AGI/observation-history/phase-01/history/configuration/archive-and-harvester-contract.md)
+
+旧合同中描述的是历史路径，不再作为当前目录导航；旧报告保留其内容和逻辑日期，各原始文件通过封存清单可逐字节恢复
+
+## 第二阶段活动边界 / Phase 02
+
+- Current source profiles and harvester state begin empty with explicit AWAITING_APPROVED_SOURCES; no external collection until the new roster is approved.
+- Current source snapshots enter current/ only after admission; later superseded versions enter archive/.
+- The native internal knowledge remains active; prior external repository and document nodes and their has_snapshot relations are retired from the active projection.
+- Active ledger and archive are distinct; sealed historical records are not read by self-ingestion, rewritten by reports, or deleted as caches.
+- Native operations retain original text-only, fixed Git provenance, source validation, bounded snapshot and archive-before-replace contracts; historic contextual details remain available in the fixed original contract.
+- Dated memory reports begin independently after an actual accepted run; no historical backfill or claim of new observation is made.
+
+第一阶段历史不改变、第二阶段来源独立准入、原始证据可回放，持续维护现有安全与确定性边界
+
+## Existing source and custody contract
 
 ## 目标
 
@@ -83,7 +102,7 @@ Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败�
 - The persisted repository `last_checked_at` changes only when snapshots change or are removed. It is not a receipt for every attempted or successful source check. For unchanged or unavailable sources, use the actual observation or workflow receipt to establish retrieval and execution time.
 - 摄取侧标识与当前图谱标识属于不同命名空间，按来源仓库、路径与固定 Commit 对账；保留旧标识和来源 Blob，不将字符串差异直接认定为实体缺失
 - `last_checked_at` 仅在快照变更或移除时更新，不代表每次检查均发生或成功，也不代表外部采用
-- Original ledgers are preserved byte for byte under knowledge/archive/pre-canonical-2026-07-13/.
+- Original ledgers are preserved byte for byte under AGI/observation-history/phase-01/history/knowledge/pre-canonical-2026-07-13/.
 - The archive manifest records relative path, byte size, SHA-256 and line count.
 - Active ledgers contain one record per entity ID and one record per relation triple.
 - Relations with missing endpoints remain available in the sealed archive and do not enter the active graph.
@@ -120,7 +139,7 @@ Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败�
 | 活动来源快照 | [inputs/current/](current/) | 每个已登记来源路径的当前有效快照 | 只通过受控摄取更新, 旧版本原样进入 Archive |
 | 历史外部来源 | [inputs/archive/](archive/) | 原样保留的旧版本与 legacy 历史, 包含外部文档 `README.md__*.md` 包装文件 | 不作为本仓说明文档修改, 不按路径/内容相似度批量删重 |
 | 活动事实账本 | [knowledge/entities/](../knowledge/entities/), [knowledge/relations/](../knowledge/relations/) | Canonical JSONL 可回放数据, 有实体/关系约束 | 可按既有 canonical 规则维护, 不把每次重写当作新增知识 |
-| 封存事实账本 | [pre-canonical manifest](../knowledge/archive/pre-canonical-2026-07-13/manifest.json) | 旧版 JSONL 原始字节、SHA-256、行数核验入口 | 封存原文不重排、不格式化、不复投影 |
+| 封存事实账本 | [pre-canonical manifest](../../../AGI/observation-history/phase-01/history/knowledge/pre-canonical-2026-07-13/manifest.json) | 旧版 JSONL 原始字节、SHA-256、行数核验入口 | 封存原文不重排、不格式化、不复投影 |
 | 运行投影 / Memory | [memories/](../memories/) | 每日 `*-quantitative-dashboard.md`, 早期 `*-radar-broadcast.md`、`*-entity-alignment.md`, 当前任务 `MISSION_ACTIVE.md`, 追加式 `QUANTITATIVE_LEDGER.md` | 日期、原始运行者和观察时间不可互换; 无证据时保留空档, 不回填或删除历史报告 |
 | 可重建索引 / 缓存 | `docs/brain/cortex.db`, `inputs/.raw_cache/`, Python 缓存 | SQLite 是可重建查询索引, 不是事实唯一源; Diff 当前以固定源 Blob 为基线 | 仅在持有者确认无使用和引用后按清理白名单操作, 不能误删 State/Archive |
 | CI / 工作流证据 | [NEXUS workflow](../../../.github/workflows/nexus-life-cycle.yml), [lifecycle guard](../lifecycle_guard.py), [custody tests](../../../tests/test_nexus_archive_custody.py) | PR 只读验证、定时 apply、Runner 临时 Manifest、上传 Artifact / Job Logs 是不同证据层 | 工作流定义不是 Job Log; CI PASS 不能冒充 production apply |
