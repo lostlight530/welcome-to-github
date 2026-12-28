@@ -59,6 +59,7 @@
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func__migrate_and_validate_snapshot_state","name":"_migrate_and_validate_snapshot_state","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func__move_to_archive","name":"_move_to_archive","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func__normalized","name":"_normalized","type":"code_function"}
+{"desc":"Ignore only simple standalone Shields badges in a Markdown header.\n\nThe legacy normalized digest rem","id":"file_docs_brain_harvester_py__func__presentation_noise_only","name":"_presentation_noise_only","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func__profile_for","name":"_profile_for","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func__prune_cache","name":"_prune_cache","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func__selected","name":"_selected","type":"code_function"}
@@ -72,6 +73,7 @@
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func_fetch_github_data","name":"fetch_github_data","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func_validate_active_snapshots","name":"validate_active_snapshots","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func_validate_profiles","name":"validate_profiles","type":"code_function"}
+{"desc":"Python Function","id":"file_docs_brain_harvester_py__func_without_header_badges","name":"without_header_badges","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_lifecycle_guard_py__func__canonical","name":"_canonical","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_lifecycle_guard_py__func__command_finalize","name":"_command_finalize","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_lifecycle_guard_py__func__command_manifest","name":"_command_manifest","type":"code_function"}
@@ -99,8 +101,11 @@
 {"desc":"Handles JSON-RPC 2.0 requests.","id":"file_docs_brain_nexus_mcp_py__func_handle_request","name":"handle_request","type":"code_function"}
 {"desc":"Main loop reading from Stdin.","id":"file_docs_brain_nexus_mcp_py__func_run","name":"run","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_nexus_py__func__brain_root","name":"_brain_root","type":"code_function"}
+{"desc":"Read active JSONL rows and retain their source location for failures.","id":"file_docs_brain_nexus_py__func__ledger_rows","name":"_ledger_rows","type":"code_function"}
+{"desc":"Python Function","id":"file_docs_brain_nexus_py__func__required_strings","name":"_required_strings","type":"code_function"}
 {"desc":"Remove only the closed, rebuildable NEXUS SQLite index and its sidecars.\n\nNever traverse inputs/, kn","id":"file_docs_brain_nexus_py__func_cleanup_brain_sqlite_index","name":"cleanup_brain_sqlite_index","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_nexus_py__func_main","name":"main","type":"code_function"}
+{"desc":"Validate the complete active input before replacing the derived SQLite index.","id":"file_docs_brain_nexus_py__func_read_rebuild_ledger","name":"read_rebuild_ledger","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_observation_contract_py__func___post_init__","name":"__post_init__","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_observation_contract_py__func__required_text","name":"_required_text","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_observation_contract_py__func__text_tuple","name":"_text_tuple","type":"code_function"}
@@ -204,6 +209,7 @@
 {"desc":"Python Function","id":"file_tests_test_harvester_py__func_test_scholar_excludes_parallel_systems_and_unsupported_files","name":"test_scholar_excludes_parallel_systems_and_unsupported_files","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_harvester_py__func_test_scholar_file_ids_are_platform_independent","name":"test_scholar_file_ids_are_platform_independent","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_harvester_py__func_test_scholar_links_only_local_inheritance_targets","name":"test_scholar_links_only_local_inheritance_targets","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_harvester_py__func_test_semantic_changes_survive_equal_legacy_normalized_hash","name":"test_semantic_changes_survive_equal_legacy_normalized_hash","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_harvester_py__func_test_source_snapshot_uses_pinned_commit_tree_and_blob","name":"test_source_snapshot_uses_pinned_commit_tree_and_blob","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_harvester_py__func_test_state_rejects_non_mapping_repository_records","name":"test_state_rejects_non_mapping_repository_records","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_harvester_py__func_test_structural_array_index_is_not_treated_as_a_version","name":"test_structural_array_index_is_not_treated_as_a_version","type":"code_function"}
@@ -232,8 +238,18 @@
 {"desc":"Python Function","id":"file_tests_test_lifecycle_guard_py__func_test_world_line_change_is_a_green_no_apply_outcome","name":"test_world_line_change_is_a_green_no_apply_outcome","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_nexus_archive_custody_py__func_test_current_snapshots_match_registered_source_state","name":"test_current_snapshots_match_registered_source_state","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_nexus_archive_custody_py__func_test_sealed_precanonical_archive_matches_original_manifest_bytes","name":"test_sealed_precanonical_archive_matches_original_manifest_bytes","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_nexus_runtime_contract_py__func_fixture","name":"fixture","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_nexus_runtime_contract_py__func_run_rebuild","name":"run_rebuild","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_nexus_runtime_contract_py__func_seed_index","name":"seed_index","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_nexus_runtime_contract_py__func_test_invalid_ledger_is_reported_before_index_replacement","name":"test_invalid_ledger_is_reported_before_index_replacement","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_nexus_runtime_contract_py__func_test_rebuild_valid_ledger_and_relation_aliases","name":"test_rebuild_valid_ledger_and_relation_aliases","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_nexus_runtime_contract_py__func_test_recursive_active_fragments_do_not_include_archives","name":"test_recursive_active_fragments_do_not_include_archives","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_nexus_runtime_contract_py__func_test_search_ordinary_keywords_are_literal_prefix_terms","name":"test_search_ordinary_keywords_are_literal_prefix_terms","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_report_hygiene_full_output_py__func_test_daily_dashboard_does_not_backfill_unobserved_dates","name":"test_daily_dashboard_does_not_backfill_unobserved_dates","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_report_hygiene_full_output_py__func_test_inactive_entity_ratio_has_an_explicit_denominator","name":"test_inactive_entity_ratio_has_an_explicit_denominator","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_report_hygiene_full_output_py__func_test_pagerank_hubs_disambiguate_duplicate_display_names","name":"test_pagerank_hubs_disambiguate_duplicate_display_names","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_report_hygiene_full_output_py__func_test_rejects_chinese_full_stop_inside_details","name":"test_rejects_chinese_full_stop_inside_details","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_report_hygiene_full_output_py__func_test_trust_deficit_missing_and_measured_are_distinct","name":"test_trust_deficit_missing_and_measured_are_distinct","type":"code_function"}
 {"desc":"Python Function","id":"func__api","name":"_api","type":"code_function"}
 {"desc":"Python Function","id":"func__archive_stale","name":"_archive_stale","type":"code_function"}
 {"desc":"Python Function","id":"func__json","name":"_json","type":"code_function"}

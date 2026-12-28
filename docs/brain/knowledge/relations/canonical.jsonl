@@ -778,6 +778,7 @@
 {"desc":"","dst":"file_docs_brain_harvester_py__func__migrate_and_validate_snapshot_state","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func__move_to_archive","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func__normalized","relation":"defines","src":"file_docs_brain_harvester_py"}
+{"desc":"","dst":"file_docs_brain_harvester_py__func__presentation_noise_only","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func__profile_for","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func__prune_cache","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func__selected","relation":"defines","src":"file_docs_brain_harvester_py"}
@@ -791,6 +792,7 @@
 {"desc":"","dst":"file_docs_brain_harvester_py__func_fetch_github_data","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func_validate_active_snapshots","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func_validate_profiles","relation":"defines","src":"file_docs_brain_harvester_py"}
+{"desc":"","dst":"file_docs_brain_harvester_py__func_without_header_badges","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_lifecycle_guard_py__func__canonical","relation":"defines","src":"file_docs_brain_lifecycle_guard_py"}
 {"desc":"","dst":"file_docs_brain_lifecycle_guard_py__func__command_finalize","relation":"defines","src":"file_docs_brain_lifecycle_guard_py"}
 {"desc":"","dst":"file_docs_brain_lifecycle_guard_py__func__command_manifest","relation":"defines","src":"file_docs_brain_lifecycle_guard_py"}
@@ -820,8 +822,11 @@
 {"desc":"","dst":"file_docs_brain_nexus_mcp_py__func_handle_request","relation":"defines","src":"file_docs_brain_nexus_mcp_py"}
 {"desc":"","dst":"file_docs_brain_nexus_mcp_py__func_run","relation":"defines","src":"file_docs_brain_nexus_mcp_py"}
 {"desc":"","dst":"file_docs_brain_nexus_py__func__brain_root","relation":"defines","src":"file_docs_brain_nexus_py"}
+{"desc":"","dst":"file_docs_brain_nexus_py__func__ledger_rows","relation":"defines","src":"file_docs_brain_nexus_py"}
+{"desc":"","dst":"file_docs_brain_nexus_py__func__required_strings","relation":"defines","src":"file_docs_brain_nexus_py"}
 {"desc":"","dst":"file_docs_brain_nexus_py__func_cleanup_brain_sqlite_index","relation":"defines","src":"file_docs_brain_nexus_py"}
 {"desc":"","dst":"file_docs_brain_nexus_py__func_main","relation":"defines","src":"file_docs_brain_nexus_py"}
+{"desc":"","dst":"file_docs_brain_nexus_py__func_read_rebuild_ledger","relation":"defines","src":"file_docs_brain_nexus_py"}
 {"desc":"","dst":"file_docs_brain_observation_contract_py__class_DeclarationValidationError","relation":"defines","src":"file_docs_brain_observation_contract_py"}
 {"desc":"","dst":"file_docs_brain_observation_contract_py__class_ObservationDeclaration","relation":"defines","src":"file_docs_brain_observation_contract_py"}
 {"desc":"","dst":"file_docs_brain_observation_contract_py__func___post_init__","relation":"defines","src":"file_docs_brain_observation_contract_py"}
@@ -1374,6 +1379,7 @@
 {"desc":"","dst":"file_tests_test_harvester_py__func_test_scholar_excludes_parallel_systems_and_unsupported_files","relation":"defines","src":"file_tests_test_harvester_py"}
 {"desc":"","dst":"file_tests_test_harvester_py__func_test_scholar_file_ids_are_platform_independent","relation":"defines","src":"file_tests_test_harvester_py"}
 {"desc":"","dst":"file_tests_test_harvester_py__func_test_scholar_links_only_local_inheritance_targets","relation":"defines","src":"file_tests_test_harvester_py"}
+{"desc":"","dst":"file_tests_test_harvester_py__func_test_semantic_changes_survive_equal_legacy_normalized_hash","relation":"defines","src":"file_tests_test_harvester_py"}
 {"desc":"","dst":"file_tests_test_harvester_py__func_test_source_snapshot_uses_pinned_commit_tree_and_blob","relation":"defines","src":"file_tests_test_harvester_py"}
 {"desc":"","dst":"file_tests_test_harvester_py__func_test_state_rejects_non_mapping_repository_records","relation":"defines","src":"file_tests_test_harvester_py"}
 {"desc":"","dst":"file_tests_test_harvester_py__func_test_structural_array_index_is_not_treated_as_a_version","relation":"defines","src":"file_tests_test_harvester_py"}
@@ -1414,9 +1420,20 @@
 {"desc":"","dst":"file_tests_test_nexus_archive_custody_py__class_NexusArchiveCustodyTests","relation":"defines","src":"file_tests_test_nexus_archive_custody_py"}
 {"desc":"","dst":"file_tests_test_nexus_archive_custody_py__func_test_current_snapshots_match_registered_source_state","relation":"defines","src":"file_tests_test_nexus_archive_custody_py"}
 {"desc":"","dst":"file_tests_test_nexus_archive_custody_py__func_test_sealed_precanonical_archive_matches_original_manifest_bytes","relation":"defines","src":"file_tests_test_nexus_archive_custody_py"}
+{"desc":"","dst":"file_tests_test_nexus_runtime_contract_py__class_NexusRuntimeContracts","relation":"defines","src":"file_tests_test_nexus_runtime_contract_py"}
+{"desc":"","dst":"file_tests_test_nexus_runtime_contract_py__func_fixture","relation":"defines","src":"file_tests_test_nexus_runtime_contract_py"}
+{"desc":"","dst":"file_tests_test_nexus_runtime_contract_py__func_run_rebuild","relation":"defines","src":"file_tests_test_nexus_runtime_contract_py"}
+{"desc":"","dst":"file_tests_test_nexus_runtime_contract_py__func_seed_index","relation":"defines","src":"file_tests_test_nexus_runtime_contract_py"}
+{"desc":"","dst":"file_tests_test_nexus_runtime_contract_py__func_test_invalid_ledger_is_reported_before_index_replacement","relation":"defines","src":"file_tests_test_nexus_runtime_contract_py"}
+{"desc":"","dst":"file_tests_test_nexus_runtime_contract_py__func_test_rebuild_valid_ledger_and_relation_aliases","relation":"defines","src":"file_tests_test_nexus_runtime_contract_py"}
+{"desc":"","dst":"file_tests_test_nexus_runtime_contract_py__func_test_recursive_active_fragments_do_not_include_archives","relation":"defines","src":"file_tests_test_nexus_runtime_contract_py"}
+{"desc":"","dst":"file_tests_test_nexus_runtime_contract_py__func_test_search_ordinary_keywords_are_literal_prefix_terms","relation":"defines","src":"file_tests_test_nexus_runtime_contract_py"}
 {"desc":"","dst":"file_tests_test_report_hygiene_full_output_py__class_ReportHygieneFullOutputTests","relation":"defines","src":"file_tests_test_report_hygiene_full_output_py"}
 {"desc":"","dst":"file_tests_test_report_hygiene_full_output_py__func_test_daily_dashboard_does_not_backfill_unobserved_dates","relation":"defines","src":"file_tests_test_report_hygiene_full_output_py"}
+{"desc":"","dst":"file_tests_test_report_hygiene_full_output_py__func_test_inactive_entity_ratio_has_an_explicit_denominator","relation":"defines","src":"file_tests_test_report_hygiene_full_output_py"}
+{"desc":"","dst":"file_tests_test_report_hygiene_full_output_py__func_test_pagerank_hubs_disambiguate_duplicate_display_names","relation":"defines","src":"file_tests_test_report_hygiene_full_output_py"}
 {"desc":"","dst":"file_tests_test_report_hygiene_full_output_py__func_test_rejects_chinese_full_stop_inside_details","relation":"defines","src":"file_tests_test_report_hygiene_full_output_py"}
+{"desc":"","dst":"file_tests_test_report_hygiene_full_output_py__func_test_trust_deficit_missing_and_measured_are_distinct","relation":"defines","src":"file_tests_test_report_hygiene_full_output_py"}
 {"desc":"Auto-sutured ghost node / 自动缝合的幽灵节点","dst":"concept_nexus_system","relation":"is_capability_of","src":"func__api"}
 {"desc":"Auto-sutured ghost node / 自动缝合的幽灵节点","dst":"concept_nexus_system","relation":"is_capability_of","src":"func__archive_stale"}
 {"desc":"Auto-sutured ghost node / 自动缝合的幽灵节点","dst":"concept_nexus_system","relation":"is_capability_of","src":"func__json"}

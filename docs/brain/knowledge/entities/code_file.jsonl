@@ -32,4 +32,5 @@
 {"desc":"Source file at: tests/test_ledger_write_contract.py","id":"file_tests_test_ledger_write_contract_py","name":"test_ledger_write_contract.py","type":"code_file"}
 {"desc":"Source file at: tests/test_lifecycle_guard.py","id":"file_tests_test_lifecycle_guard_py","name":"test_lifecycle_guard.py","type":"code_file"}
 {"desc":"Source file at: tests/test_nexus_archive_custody.py","id":"file_tests_test_nexus_archive_custody_py","name":"test_nexus_archive_custody.py","type":"code_file"}
+{"desc":"Source file at: tests/test_nexus_runtime_contract.py","id":"file_tests_test_nexus_runtime_contract_py","name":"test_nexus_runtime_contract.py","type":"code_file"}
 {"desc":"Source file at: tests/test_report_hygiene_full_output.py","id":"file_tests_test_report_hygiene_full_output_py","name":"test_report_hygiene_full_output.py","type":"code_file"}
