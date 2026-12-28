@@ -8,7 +8,7 @@
 
 ## 第二阶段活动边界 / Phase 02
 
-- Current source profiles and harvester state begin empty with explicit AWAITING_APPROVED_SOURCES; no external collection until the new roster is approved.
+- Phase 02 starts from an empty external state. The roster in source_profiles.json defines explicit selected text paths; admission does not assert collection or acceptance. The existing scheduled lifecycle performs collection only after the roster is accepted on main.
 - Current source snapshots enter current/ only after admission; later superseded versions enter archive/.
 - The native internal knowledge remains active; prior external repository and document nodes and their has_snapshot relations are retired from the active projection.
 - Active ledger and archive are distinct; sealed historical records are not read by self-ingestion, rewritten by reports, or deleted as caches.

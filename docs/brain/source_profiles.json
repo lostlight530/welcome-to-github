@@ -1,8 +1,60 @@
 {
   "archive_cutoff": "2026-07-11T13:40:00+08:00",
-  "collection_status": "AWAITING_APPROVED_SOURCES",
+  "collection_status": "ACTIVE",
   "observation_phase": "phase-02",
   "owner": "welcome",
   "schema_version": 2,
-  "sources": []
+  "sources": [
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md"
+      ],
+      "ignore_patterns": [],
+      "layer": "model-evolution",
+      "primary_owner": "welcome",
+      "region": "china",
+      "repo": "QwenLM/Qwen4",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "README_zh.md"
+      ],
+      "ignore_patterns": [],
+      "layer": "model-evolution",
+      "primary_owner": "welcome",
+      "region": "china",
+      "repo": "zai-org/GLM-5",
+      "status": "core",
+      "trust_level": "reviewed"
+    },
+    {
+      "availability_policy": "fail_closed",
+      "documents": [
+        "README.md",
+        "CHANGELOG.md",
+        "docs/nemotron/lightning35/README.md",
+        "docs/nemotron/lightning35/pretrain.md",
+        "docs/nemotron/lightning35/sft.md",
+        "docs/nemotron/lightning35/rl.md",
+        "docs/nemotron/lightning35/evaluate.md",
+        "docs/nemotron/lightning35/quantization.md",
+        "docs/nemotron/super35/README.md",
+        "docs/nemotron/embed/index.md",
+        "docs/nemotron/rerank/index.md",
+        "docs/nemotron/parse/index.md"
+      ],
+      "ignore_patterns": [],
+      "layer": "model-engineering",
+      "primary_owner": "welcome",
+      "region": "global",
+      "repo": "NVIDIA-NeMo/Nemotron",
+      "status": "core",
+      "trust_level": "reviewed"
+    }
+  ]
 }
