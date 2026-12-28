@@ -1,4 +1,38 @@
 {"desc":"Auto-sutured ghost node / 自动缝合的幽灵节点","dst":"concept_nexus_system","relation":"is_capability_of","src":"edge-ai-inference"}
+{"desc":"Current approved external evidence","dst":"external_doc_huggingface_transformers_docs_source_en_model_doc_bert_md","relation":"has_snapshot","src":"external_repo_huggingface_transformers"}
+{"desc":"Current approved external evidence","dst":"external_doc_huggingface_transformers_readme_md","relation":"has_snapshot","src":"external_repo_huggingface_transformers"}
+{"desc":"Current approved external evidence","dst":"external_doc_huggingface_transformers_src_transformers_models_bert_modeling_bert_py","relation":"has_snapshot","src":"external_repo_huggingface_transformers"}
+{"desc":"Current approved external evidence","dst":"external_doc_huggingface_transformers_src_transformers_models_gpt2_modeling_gpt2_py","relation":"has_snapshot","src":"external_repo_huggingface_transformers"}
+{"desc":"Current approved external evidence","dst":"external_doc_keras_team_keras_io_examples_generative_conditional_gan_py","relation":"has_snapshot","src":"external_repo_keras_team_keras_io"}
+{"desc":"Current approved external evidence","dst":"external_doc_keras_team_keras_io_examples_generative_gan_ada_py","relation":"has_snapshot","src":"external_repo_keras_team_keras_io"}
+{"desc":"Current approved external evidence","dst":"external_doc_keras_team_keras_io_examples_generative_wgan_gp_py","relation":"has_snapshot","src":"external_repo_keras_team_keras_io"}
+{"desc":"Current approved external evidence","dst":"external_doc_keras_team_keras_io_readme_md","relation":"has_snapshot","src":"external_repo_keras_team_keras_io"}
+{"desc":"Current approved external evidence","dst":"external_doc_nvidia_nemo_nemotron_changelog_md","relation":"has_snapshot","src":"external_repo_nvidia_nemo_nemotron"}
+{"desc":"Current approved external evidence","dst":"external_doc_nvidia_nemo_nemotron_docs_nemotron_embed_index_md","relation":"has_snapshot","src":"external_repo_nvidia_nemo_nemotron"}
+{"desc":"Current approved external evidence","dst":"external_doc_nvidia_nemo_nemotron_docs_nemotron_lightning35_evaluate_md","relation":"has_snapshot","src":"external_repo_nvidia_nemo_nemotron"}
+{"desc":"Current approved external evidence","dst":"external_doc_nvidia_nemo_nemotron_docs_nemotron_lightning35_pretrain_md","relation":"has_snapshot","src":"external_repo_nvidia_nemo_nemotron"}
+{"desc":"Current approved external evidence","dst":"external_doc_nvidia_nemo_nemotron_docs_nemotron_lightning35_quantization_md","relation":"has_snapshot","src":"external_repo_nvidia_nemo_nemotron"}
+{"desc":"Current approved external evidence","dst":"external_doc_nvidia_nemo_nemotron_docs_nemotron_lightning35_readme_md","relation":"has_snapshot","src":"external_repo_nvidia_nemo_nemotron"}
+{"desc":"Current approved external evidence","dst":"external_doc_nvidia_nemo_nemotron_docs_nemotron_lightning35_rl_md","relation":"has_snapshot","src":"external_repo_nvidia_nemo_nemotron"}
+{"desc":"Current approved external evidence","dst":"external_doc_nvidia_nemo_nemotron_docs_nemotron_lightning35_sft_md","relation":"has_snapshot","src":"external_repo_nvidia_nemo_nemotron"}
+{"desc":"Current approved external evidence","dst":"external_doc_nvidia_nemo_nemotron_docs_nemotron_parse_index_md","relation":"has_snapshot","src":"external_repo_nvidia_nemo_nemotron"}
+{"desc":"Current approved external evidence","dst":"external_doc_nvidia_nemo_nemotron_docs_nemotron_rerank_index_md","relation":"has_snapshot","src":"external_repo_nvidia_nemo_nemotron"}
+{"desc":"Current approved external evidence","dst":"external_doc_nvidia_nemo_nemotron_docs_nemotron_super35_readme_md","relation":"has_snapshot","src":"external_repo_nvidia_nemo_nemotron"}
+{"desc":"Current approved external evidence","dst":"external_doc_nvidia_nemo_nemotron_readme_md","relation":"has_snapshot","src":"external_repo_nvidia_nemo_nemotron"}
+{"desc":"Current approved external evidence","dst":"external_doc_pandas_dev_pandas_doc_source_user_guide_groupby_rst","relation":"has_snapshot","src":"external_repo_pandas_dev_pandas"}
+{"desc":"Current approved external evidence","dst":"external_doc_pandas_dev_pandas_doc_source_user_guide_missing_data_rst","relation":"has_snapshot","src":"external_repo_pandas_dev_pandas"}
+{"desc":"Current approved external evidence","dst":"external_doc_pandas_dev_pandas_pandas_core_dtypes_missing_py","relation":"has_snapshot","src":"external_repo_pandas_dev_pandas"}
+{"desc":"Current approved external evidence","dst":"external_doc_pandas_dev_pandas_pandas_core_frame_py","relation":"has_snapshot","src":"external_repo_pandas_dev_pandas"}
+{"desc":"Current approved external evidence","dst":"external_doc_pandas_dev_pandas_readme_md","relation":"has_snapshot","src":"external_repo_pandas_dev_pandas"}
+{"desc":"Current approved external evidence","dst":"external_doc_qwenlm_qwen4_readme_md","relation":"has_snapshot","src":"external_repo_qwenlm_qwen4"}
+{"desc":"Current approved external evidence","dst":"external_doc_scikit_learn_scikit_learn_doc_modules_ensemble_rst","relation":"has_snapshot","src":"external_repo_scikit_learn_scikit_learn"}
+{"desc":"Current approved external evidence","dst":"external_doc_scikit_learn_scikit_learn_doc_modules_linear_model_rst","relation":"has_snapshot","src":"external_repo_scikit_learn_scikit_learn"}
+{"desc":"Current approved external evidence","dst":"external_doc_scikit_learn_scikit_learn_doc_modules_model_evaluation_rst","relation":"has_snapshot","src":"external_repo_scikit_learn_scikit_learn"}
+{"desc":"Current approved external evidence","dst":"external_doc_scikit_learn_scikit_learn_readme_rst","relation":"has_snapshot","src":"external_repo_scikit_learn_scikit_learn"}
+{"desc":"Current approved external evidence","dst":"external_doc_scikit_learn_scikit_learn_sklearn_ensemble_forest_py","relation":"has_snapshot","src":"external_repo_scikit_learn_scikit_learn"}
+{"desc":"Current approved external evidence","dst":"external_doc_scikit_learn_scikit_learn_sklearn_linear_model_logistic_py","relation":"has_snapshot","src":"external_repo_scikit_learn_scikit_learn"}
+{"desc":"Current approved external evidence","dst":"external_doc_zai_org_glm_5_readme_md","relation":"has_snapshot","src":"external_repo_zai_org_glm_5"}
+{"desc":"Current approved external evidence","dst":"external_doc_zai_org_glm_5_readme_zh_md","relation":"has_snapshot","src":"external_repo_zai_org_glm_5"}
 {"desc":"","dst":"file_AGI_checkpoints_2026-10-07_MANIFEST_json_prop_basepoint_path","relation":"defines","src":"file_AGI_checkpoints_2026-10-07_MANIFEST_json"}
 {"desc":"","dst":"file_AGI_checkpoints_2026-10-07_MANIFEST_json_prop_basepoint_tree_sha","relation":"defines","src":"file_AGI_checkpoints_2026-10-07_MANIFEST_json"}
 {"desc":"","dst":"file_AGI_checkpoints_2026-10-07_MANIFEST_json_prop_checkpoint_date","relation":"defines","src":"file_AGI_checkpoints_2026-10-07_MANIFEST_json"}
@@ -755,8 +789,10 @@
 {"desc":"","dst":"file_docs_brain_harvester_py__func__snapshot_provenance","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func__snapshot_source","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func__source","relation":"defines","src":"file_docs_brain_harvester_py"}
+{"desc":"","dst":"file_docs_brain_harvester_py__func__validate_notice_custody","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func__validated_state","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func__verified_cached_repository_404","relation":"defines","src":"file_docs_brain_harvester_py"}
+{"desc":"","dst":"file_docs_brain_harvester_py__func__verify_notice_tree","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func_fetch_github_data","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func_validate_active_snapshots","relation":"defines","src":"file_docs_brain_harvester_py"}
 {"desc":"","dst":"file_docs_brain_harvester_py__func_validate_profiles","relation":"defines","src":"file_docs_brain_harvester_py"}
@@ -845,8 +881,11 @@
 {"desc":"","dst":"file_docs_brain_scholar_py__func_ingest_repository","relation":"defines","src":"file_docs_brain_scholar_py"}
 {"desc":"","dst":"file_docs_brain_scholar_py__func_learn","relation":"defines","src":"file_docs_brain_scholar_py"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_archive_cutoff","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_collection_status","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_observation_phase","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_owner","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_schema_version","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_0_availability_policy","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_0_cadence","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_0_documents","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_0_documents_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -868,6 +907,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_0_ignore_patterns_1","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_0_layer","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_0_primary_owner","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_0_reference_only","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_0_region","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_0_repo","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_0_status","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1032,6 +1072,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_15_trust_level","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_15_watch_commits","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_15_watch_releases","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_availability_policy","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_cadence","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_documents","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_documents_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1052,6 +1093,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_ignore_patterns_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_ignore_patterns_1","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_layer","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_notice_custody_LICENSE","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_primary_owner","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_region","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_repo","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1059,6 +1101,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_trust_level","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_watch_commits","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_1_watch_releases","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_availability_policy","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_cadence","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_documents","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_documents_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1079,6 +1122,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_ignore_patterns_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_ignore_patterns_1","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_layer","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_notice_custody_LICENSE","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_primary_owner","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_region","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_repo","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1086,6 +1130,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_trust_level","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_watch_commits","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_2_watch_releases","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_availability_policy","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_cadence","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_documents","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_documents_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1106,6 +1151,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_ignore_patterns_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_ignore_patterns_1","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_layer","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_notice_custody_COPYING","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_primary_owner","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_region","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_repo","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1113,6 +1159,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_trust_level","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_watch_commits","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_3_watch_releases","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_availability_policy","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_cadence","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_documents","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_documents_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1133,6 +1180,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_ignore_patterns_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_ignore_patterns_1","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_layer","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_notice_custody_LICENSE","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_primary_owner","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_region","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_repo","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1140,6 +1188,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_trust_level","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_watch_commits","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_4_watch_releases","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_availability_policy","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_cadence","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_documents","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_documents_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1160,6 +1209,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_ignore_patterns_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_ignore_patterns_1","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_layer","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_notice_custody_LICENSE","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_primary_owner","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_region","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_repo","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1167,6 +1217,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_trust_level","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_watch_commits","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_5_watch_releases","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_6_availability_policy","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_6_cadence","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_6_documents","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_6_documents_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1187,6 +1238,7 @@
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_6_ignore_patterns_0","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_6_ignore_patterns_1","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_6_layer","relation":"defines","src":"file_docs_brain_source_profiles_json"}
+{"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_6_notice_custody_LICENSE","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_6_primary_owner","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_6_region","relation":"defines","src":"file_docs_brain_source_profiles_json"}
 {"desc":"","dst":"file_docs_brain_source_profiles_json_prop_sources_6_repo","relation":"defines","src":"file_docs_brain_source_profiles_json"}
@@ -1387,6 +1439,8 @@
 {"desc":"","dst":"file_tests_test_lifecycle_guard_py__func_test_world_line_change_is_a_green_no_apply_outcome","relation":"defines","src":"file_tests_test_lifecycle_guard_py"}
 {"desc":"","dst":"file_tests_test_nexus_archive_custody_py__class_NexusArchiveCustodyTests","relation":"defines","src":"file_tests_test_nexus_archive_custody_py"}
 {"desc":"","dst":"file_tests_test_nexus_archive_custody_py__func_test_current_snapshots_match_registered_source_state","relation":"defines","src":"file_tests_test_nexus_archive_custody_py"}
+{"desc":"","dst":"file_tests_test_nexus_archive_custody_py__func_test_pending_phase_rejects_old_sources_and_performs_no_harvest","relation":"defines","src":"file_tests_test_nexus_archive_custody_py"}
+{"desc":"","dst":"file_tests_test_nexus_archive_custody_py__func_test_phase01_archive_covers_exact_original_bytes","relation":"defines","src":"file_tests_test_nexus_archive_custody_py"}
 {"desc":"","dst":"file_tests_test_nexus_archive_custody_py__func_test_sealed_precanonical_archive_matches_original_manifest_bytes","relation":"defines","src":"file_tests_test_nexus_archive_custody_py"}
 {"desc":"","dst":"file_tests_test_nexus_runtime_contract_py__class_NexusRuntimeContracts","relation":"defines","src":"file_tests_test_nexus_runtime_contract_py"}
 {"desc":"","dst":"file_tests_test_nexus_runtime_contract_py__func_fixture","relation":"defines","src":"file_tests_test_nexus_runtime_contract_py"}
@@ -1402,6 +1456,10 @@
 {"desc":"","dst":"file_tests_test_report_hygiene_full_output_py__func_test_pagerank_hubs_disambiguate_duplicate_display_names","relation":"defines","src":"file_tests_test_report_hygiene_full_output_py"}
 {"desc":"","dst":"file_tests_test_report_hygiene_full_output_py__func_test_rejects_chinese_full_stop_inside_details","relation":"defines","src":"file_tests_test_report_hygiene_full_output_py"}
 {"desc":"","dst":"file_tests_test_report_hygiene_full_output_py__func_test_trust_deficit_missing_and_measured_are_distinct","relation":"defines","src":"file_tests_test_report_hygiene_full_output_py"}
+{"desc":"","dst":"file_tests_test_source_notice_custody_py__class_SourceNoticeCustodyTests","relation":"defines","src":"file_tests_test_source_notice_custody_py"}
+{"desc":"","dst":"file_tests_test_source_notice_custody_py__func_test_inline_notice_identity_is_recorded_without_changing_source","relation":"defines","src":"file_tests_test_source_notice_custody_py"}
+{"desc":"","dst":"file_tests_test_source_notice_custody_py__func_test_local_notice_exact_blob_and_drift","relation":"defines","src":"file_tests_test_source_notice_custody_py"}
+{"desc":"","dst":"file_tests_test_source_notice_custody_py__func_test_reference_only_does_not_reproduce_source_headings_or_diff","relation":"defines","src":"file_tests_test_source_notice_custody_py"}
 {"desc":"Auto-sutured ghost node / 自动缝合的幽灵节点","dst":"concept_nexus_system","relation":"is_capability_of","src":"func__api"}
 {"desc":"Auto-sutured ghost node / 自动缝合的幽灵节点","dst":"concept_nexus_system","relation":"is_capability_of","src":"func__archive_stale"}
 {"desc":"Auto-sutured ghost node / 自动缝合的幽灵节点","dst":"concept_nexus_system","relation":"is_capability_of","src":"func__json"}

@@ -68,8 +68,10 @@
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func__snapshot_provenance","name":"_snapshot_provenance","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func__snapshot_source","name":"_snapshot_source","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func__source","name":"_source","type":"code_function"}
+{"desc":"Python Function","id":"file_docs_brain_harvester_py__func__validate_notice_custody","name":"_validate_notice_custody","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func__validated_state","name":"_validated_state","type":"code_function"}
 {"desc":"Only an opted-in repository metadata 404 with intact local custody may degrade.","id":"file_docs_brain_harvester_py__func__verified_cached_repository_404","name":"_verified_cached_repository_404","type":"code_function"}
+{"desc":"Python Function","id":"file_docs_brain_harvester_py__func__verify_notice_tree","name":"_verify_notice_tree","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func_fetch_github_data","name":"fetch_github_data","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func_validate_active_snapshots","name":"validate_active_snapshots","type":"code_function"}
 {"desc":"Python Function","id":"file_docs_brain_harvester_py__func_validate_profiles","name":"validate_profiles","type":"code_function"}
@@ -237,6 +239,8 @@
 {"desc":"Python Function","id":"file_tests_test_lifecycle_guard_py__func_test_scheduled_cycle_uses_nominal_slot_not_delayed_start","name":"test_scheduled_cycle_uses_nominal_slot_not_delayed_start","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_lifecycle_guard_py__func_test_world_line_change_is_a_green_no_apply_outcome","name":"test_world_line_change_is_a_green_no_apply_outcome","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_nexus_archive_custody_py__func_test_current_snapshots_match_registered_source_state","name":"test_current_snapshots_match_registered_source_state","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_nexus_archive_custody_py__func_test_pending_phase_rejects_old_sources_and_performs_no_harvest","name":"test_pending_phase_rejects_old_sources_and_performs_no_harvest","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_nexus_archive_custody_py__func_test_phase01_archive_covers_exact_original_bytes","name":"test_phase01_archive_covers_exact_original_bytes","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_nexus_archive_custody_py__func_test_sealed_precanonical_archive_matches_original_manifest_bytes","name":"test_sealed_precanonical_archive_matches_original_manifest_bytes","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_nexus_runtime_contract_py__func_fixture","name":"fixture","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_nexus_runtime_contract_py__func_run_rebuild","name":"run_rebuild","type":"code_function"}
@@ -250,6 +254,9 @@
 {"desc":"Python Function","id":"file_tests_test_report_hygiene_full_output_py__func_test_pagerank_hubs_disambiguate_duplicate_display_names","name":"test_pagerank_hubs_disambiguate_duplicate_display_names","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_report_hygiene_full_output_py__func_test_rejects_chinese_full_stop_inside_details","name":"test_rejects_chinese_full_stop_inside_details","type":"code_function"}
 {"desc":"Python Function","id":"file_tests_test_report_hygiene_full_output_py__func_test_trust_deficit_missing_and_measured_are_distinct","name":"test_trust_deficit_missing_and_measured_are_distinct","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_source_notice_custody_py__func_test_inline_notice_identity_is_recorded_without_changing_source","name":"test_inline_notice_identity_is_recorded_without_changing_source","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_source_notice_custody_py__func_test_local_notice_exact_blob_and_drift","name":"test_local_notice_exact_blob_and_drift","type":"code_function"}
+{"desc":"Python Function","id":"file_tests_test_source_notice_custody_py__func_test_reference_only_does_not_reproduce_source_headings_or_diff","name":"test_reference_only_does_not_reproduce_source_headings_or_diff","type":"code_function"}
 {"desc":"Python Function","id":"func__api","name":"_api","type":"code_function"}
 {"desc":"Python Function","id":"func__archive_stale","name":"_archive_stale","type":"code_function"}
 {"desc":"Python Function","id":"func__json","name":"_json","type":"code_function"}

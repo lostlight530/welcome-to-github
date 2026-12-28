@@ -22,3 +22,4 @@
 {"desc":"Python Class","id":"file_tests_test_nexus_archive_custody_py__class_NexusArchiveCustodyTests","name":"NexusArchiveCustodyTests","type":"code_class"}
 {"desc":"Python Class","id":"file_tests_test_nexus_runtime_contract_py__class_NexusRuntimeContracts","name":"NexusRuntimeContracts","type":"code_class"}
 {"desc":"Python Class","id":"file_tests_test_report_hygiene_full_output_py__class_ReportHygieneFullOutputTests","name":"ReportHygieneFullOutputTests","type":"code_class"}
+{"desc":"Python Class","id":"file_tests_test_source_notice_custody_py__class_SourceNoticeCustodyTests","name":"SourceNoticeCustodyTests","type":"code_class"}

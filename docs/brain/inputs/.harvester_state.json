@@ -1,6 +1,450 @@
 {
   "baseline": "2026-12-28T09:58:11+08:00",
   "legacy_state": {},
-  "repositories": {},
+  "repositories": {
+    "NVIDIA-NeMo/Nemotron": {
+      "documents": {
+        "CHANGELOG.md": {
+          "blob_sha": "0efe28986917f8e62cdf79f53fc51931fdb75151",
+          "commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "content_hash": "9d69977ba0bf1b2e58370358a2ca4b7fd449200cf3f2f23fd2d897d62958e85f",
+          "entity_id": "external_doc_nvidia_nemo_nemotron_changelog_md",
+          "observed_blob_sha": "0efe28986917f8e62cdf79f53fc51931fdb75151",
+          "observed_commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "observed_tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524",
+          "output": "current/model-engineering/nvidia_nemo_nemotron/CHANGELOG.md__0efe28986917__3342218a7943.md",
+          "sha": "0efe28986917f8e62cdf79f53fc51931fdb75151",
+          "tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524"
+        },
+        "README.md": {
+          "blob_sha": "f1bae24a2d522908e64d4612076913f8c84802fd",
+          "commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "content_hash": "8ff3f427d01bff5d91d59f5638a07e142e766dfd5e56f6345bfe5504d7d34872",
+          "entity_id": "external_doc_nvidia_nemo_nemotron_readme_md",
+          "observed_blob_sha": "f1bae24a2d522908e64d4612076913f8c84802fd",
+          "observed_commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "observed_tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524",
+          "output": "current/model-engineering/nvidia_nemo_nemotron/README.md__f1bae24a2d52__3342218a7943.md",
+          "sha": "f1bae24a2d522908e64d4612076913f8c84802fd",
+          "tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524"
+        },
+        "docs/nemotron/embed/index.md": {
+          "blob_sha": "87b5d0e76b9e12d1798bd4f11299d6e4c79e9f0c",
+          "commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "content_hash": "e038e0a9bbb6c6c8ebb0d9eb512e75200be38b61dd7666725bd7a31731446df2",
+          "entity_id": "external_doc_nvidia_nemo_nemotron_docs_nemotron_embed_index_md",
+          "observed_blob_sha": "87b5d0e76b9e12d1798bd4f11299d6e4c79e9f0c",
+          "observed_commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "observed_tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524",
+          "output": "current/model-engineering/nvidia_nemo_nemotron/docs__nemotron__embed__index.md__87b5d0e76b9e__3342218a7943.md",
+          "sha": "87b5d0e76b9e12d1798bd4f11299d6e4c79e9f0c",
+          "tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524"
+        },
+        "docs/nemotron/lightning35/README.md": {
+          "blob_sha": "2fd6591ad5b064bad3636180a0b8dfdefdcd1f1f",
+          "commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "content_hash": "355f2c83be34ba8451f2df4bc9c26641dcf6264466c3c82fdf4d1723b10192a5",
+          "entity_id": "external_doc_nvidia_nemo_nemotron_docs_nemotron_lightning35_readme_md",
+          "observed_blob_sha": "2fd6591ad5b064bad3636180a0b8dfdefdcd1f1f",
+          "observed_commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "observed_tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524",
+          "output": "current/model-engineering/nvidia_nemo_nemotron/docs__nemotron__lightning35__README.md__2fd6591ad5b0__3342218a7943.md",
+          "sha": "2fd6591ad5b064bad3636180a0b8dfdefdcd1f1f",
+          "tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524"
+        },
+        "docs/nemotron/lightning35/evaluate.md": {
+          "blob_sha": "42dcc61feab8dc09dcb0140f9a5e78d64a0705b0",
+          "commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "content_hash": "cee715d06f6e889f35caa3a81c113bed082675092c0cdddd6860a2578e8297cd",
+          "entity_id": "external_doc_nvidia_nemo_nemotron_docs_nemotron_lightning35_evaluate_md",
+          "observed_blob_sha": "42dcc61feab8dc09dcb0140f9a5e78d64a0705b0",
+          "observed_commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "observed_tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524",
+          "output": "current/model-engineering/nvidia_nemo_nemotron/docs__nemotron__lightning35__evaluate.md__42dcc61feab8__3342218a7943.md",
+          "sha": "42dcc61feab8dc09dcb0140f9a5e78d64a0705b0",
+          "tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524"
+        },
+        "docs/nemotron/lightning35/pretrain.md": {
+          "blob_sha": "3056b8c70bd049b10161e06ecc3c0ef4f42bfd93",
+          "commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "content_hash": "58539814950d8f974283f8f19c2ca602a3fcecda6261265c3e204dcff928d9c2",
+          "entity_id": "external_doc_nvidia_nemo_nemotron_docs_nemotron_lightning35_pretrain_md",
+          "observed_blob_sha": "3056b8c70bd049b10161e06ecc3c0ef4f42bfd93",
+          "observed_commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "observed_tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524",
+          "output": "current/model-engineering/nvidia_nemo_nemotron/docs__nemotron__lightning35__pretrain.md__3056b8c70bd0__3342218a7943.md",
+          "sha": "3056b8c70bd049b10161e06ecc3c0ef4f42bfd93",
+          "tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524"
+        },
+        "docs/nemotron/lightning35/quantization.md": {
+          "blob_sha": "3a9ad6c3ecda84093ede7f62efc8b2c21d92bdaf",
+          "commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "content_hash": "dc8dd989b4f191a79a288f6ba524cffa0dbace3d10bfcf617a7e75aa2f6c9679",
+          "entity_id": "external_doc_nvidia_nemo_nemotron_docs_nemotron_lightning35_quantization_md",
+          "observed_blob_sha": "3a9ad6c3ecda84093ede7f62efc8b2c21d92bdaf",
+          "observed_commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "observed_tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524",
+          "output": "current/model-engineering/nvidia_nemo_nemotron/docs__nemotron__lightning35__quantization.md__3a9ad6c3ecda__3342218a7943.md",
+          "sha": "3a9ad6c3ecda84093ede7f62efc8b2c21d92bdaf",
+          "tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524"
+        },
+        "docs/nemotron/lightning35/rl.md": {
+          "blob_sha": "ddadb0a7814d07294545734e6898a52e7e3fe2ba",
+          "commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "content_hash": "b4ebd4a684b51bece98dee953bbc85a6f1275a1827f7fa0ec79ce223e512173a",
+          "entity_id": "external_doc_nvidia_nemo_nemotron_docs_nemotron_lightning35_rl_md",
+          "observed_blob_sha": "ddadb0a7814d07294545734e6898a52e7e3fe2ba",
+          "observed_commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "observed_tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524",
+          "output": "current/model-engineering/nvidia_nemo_nemotron/docs__nemotron__lightning35__rl.md__ddadb0a7814d__3342218a7943.md",
+          "sha": "ddadb0a7814d07294545734e6898a52e7e3fe2ba",
+          "tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524"
+        },
+        "docs/nemotron/lightning35/sft.md": {
+          "blob_sha": "123e767930272adf9af959e17890648f9feb3e30",
+          "commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "content_hash": "457a6a2c2b933fa40f05e05a618382cde80800fd805bca8922b5841cb32a791b",
+          "entity_id": "external_doc_nvidia_nemo_nemotron_docs_nemotron_lightning35_sft_md",
+          "observed_blob_sha": "123e767930272adf9af959e17890648f9feb3e30",
+          "observed_commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "observed_tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524",
+          "output": "current/model-engineering/nvidia_nemo_nemotron/docs__nemotron__lightning35__sft.md__123e76793027__3342218a7943.md",
+          "sha": "123e767930272adf9af959e17890648f9feb3e30",
+          "tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524"
+        },
+        "docs/nemotron/parse/index.md": {
+          "blob_sha": "265fae933b4e796c68014204b096dd0a08be6826",
+          "commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "content_hash": "bd0f9970fd4720901e698bfe656dcca3b4444845a6be136429509434c41220e8",
+          "entity_id": "external_doc_nvidia_nemo_nemotron_docs_nemotron_parse_index_md",
+          "observed_blob_sha": "265fae933b4e796c68014204b096dd0a08be6826",
+          "observed_commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "observed_tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524",
+          "output": "current/model-engineering/nvidia_nemo_nemotron/docs__nemotron__parse__index.md__265fae933b4e__3342218a7943.md",
+          "sha": "265fae933b4e796c68014204b096dd0a08be6826",
+          "tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524"
+        },
+        "docs/nemotron/rerank/index.md": {
+          "blob_sha": "d83f929bd56142e98e7187d2ee1c757eca3212d1",
+          "commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "content_hash": "1eb502e69bfd7ee3b705801365564652d9ec9b7e69bf2947e4e7517f27cb43c9",
+          "entity_id": "external_doc_nvidia_nemo_nemotron_docs_nemotron_rerank_index_md",
+          "observed_blob_sha": "d83f929bd56142e98e7187d2ee1c757eca3212d1",
+          "observed_commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "observed_tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524",
+          "output": "current/model-engineering/nvidia_nemo_nemotron/docs__nemotron__rerank__index.md__d83f929bd561__3342218a7943.md",
+          "sha": "d83f929bd56142e98e7187d2ee1c757eca3212d1",
+          "tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524"
+        },
+        "docs/nemotron/super35/README.md": {
+          "blob_sha": "432549f464d8a63c2af86a3a6497f3f9aabec7f6",
+          "commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "content_hash": "9d9af2257f4ff508ff86c29d5e759004895826c7a50ff8f3a073cb6d253f56b4",
+          "entity_id": "external_doc_nvidia_nemo_nemotron_docs_nemotron_super35_readme_md",
+          "observed_blob_sha": "432549f464d8a63c2af86a3a6497f3f9aabec7f6",
+          "observed_commit_sha": "3342218a79430894f687601c25fabe2796feda78",
+          "observed_tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524",
+          "output": "current/model-engineering/nvidia_nemo_nemotron/docs__nemotron__super35__README.md__432549f464d8__3342218a7943.md",
+          "sha": "432549f464d8a63c2af86a3a6497f3f9aabec7f6",
+          "tree_sha": "06c1c6a8fb5281974c1c09c6cbce33c9c03df524"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:55:49.935465+00:00"
+    },
+    "QwenLM/Qwen4": {
+      "documents": {
+        "README.md": {
+          "blob_sha": "cd5e7d351d5ac8009fe640c8e8d6145925284bbd",
+          "commit_sha": "a2d8b7b6ebc9500b13725877f2cefacae5e72e25",
+          "content_hash": "f9507726aed2655f889a59efca7b2866b30b757e824aa2fadfa37c4d90916736",
+          "entity_id": "external_doc_qwenlm_qwen4_readme_md",
+          "observed_blob_sha": "cd5e7d351d5ac8009fe640c8e8d6145925284bbd",
+          "observed_commit_sha": "a2d8b7b6ebc9500b13725877f2cefacae5e72e25",
+          "observed_tree_sha": "40e7b98b1c17bbf883da181c7dcb24b4a52d4871",
+          "output": "current/model-evolution/qwenlm_qwen4/README.md__cd5e7d351d5a__a2d8b7b6ebc9.md",
+          "sha": "cd5e7d351d5ac8009fe640c8e8d6145925284bbd",
+          "tree_sha": "40e7b98b1c17bbf883da181c7dcb24b4a52d4871"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:55:43.037016+00:00"
+    },
+    "huggingface/transformers": {
+      "documents": {
+        "README.md": {
+          "blob_sha": "e00f070c625cf2effd2d48b6535e42107ec1c52d",
+          "commit_sha": "a4609052430032ce013f16f13701d49009257660",
+          "content_hash": "1df3b3f8426991141faa4d98260fcc4c0f64a487e198c02fcdc5b75c851eadb5",
+          "entity_id": "external_doc_huggingface_transformers_readme_md",
+          "observed_blob_sha": "e00f070c625cf2effd2d48b6535e42107ec1c52d",
+          "observed_commit_sha": "a4609052430032ce013f16f13701d49009257660",
+          "observed_tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41",
+          "output": "current/transformer/huggingface_transformers/README.md__e00f070c625c__a46090524300.md",
+          "sha": "e00f070c625cf2effd2d48b6535e42107ec1c52d",
+          "tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41"
+        },
+        "docs/source/en/model_doc/bert.md": {
+          "blob_sha": "089644d0e541a5c078a1833609fde0a46af7b1df",
+          "commit_sha": "a4609052430032ce013f16f13701d49009257660",
+          "content_hash": "ad9c04879f5ba1834b381d422264f3bc45c8e81de951173bfa12789e55cbaa90",
+          "entity_id": "external_doc_huggingface_transformers_docs_source_en_model_doc_bert_md",
+          "observed_blob_sha": "089644d0e541a5c078a1833609fde0a46af7b1df",
+          "observed_commit_sha": "a4609052430032ce013f16f13701d49009257660",
+          "observed_tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41",
+          "output": "current/transformer/huggingface_transformers/docs__source__en__model_doc__bert.md__089644d0e541__a46090524300.md",
+          "sha": "089644d0e541a5c078a1833609fde0a46af7b1df",
+          "tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41"
+        },
+        "src/transformers/models/bert/modeling_bert.py": {
+          "blob_sha": "978469c39117218190fc8fe165cee10fd2e054ac",
+          "commit_sha": "a4609052430032ce013f16f13701d49009257660",
+          "content_hash": "98f1ea7d7cfb81557ae513db06287786dfd592cd4d064cea670aa28943b3b802",
+          "entity_id": "external_doc_huggingface_transformers_src_transformers_models_bert_modeling_bert_py",
+          "observed_blob_sha": "978469c39117218190fc8fe165cee10fd2e054ac",
+          "observed_commit_sha": "a4609052430032ce013f16f13701d49009257660",
+          "observed_tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41",
+          "output": "current/transformer/huggingface_transformers/src__transformers__models__bert__modeling_bert.py__978469c39117__a46090524300.md",
+          "sha": "978469c39117218190fc8fe165cee10fd2e054ac",
+          "tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41"
+        },
+        "src/transformers/models/gpt2/modeling_gpt2.py": {
+          "blob_sha": "2479b04f47bd54f409bc8a605b517e29684a16cf",
+          "commit_sha": "a4609052430032ce013f16f13701d49009257660",
+          "content_hash": "301f098ae43b1aa30c731c8295bb152d69d3cb98dade1386cd8e5467816c6c29",
+          "entity_id": "external_doc_huggingface_transformers_src_transformers_models_gpt2_modeling_gpt2_py",
+          "observed_blob_sha": "2479b04f47bd54f409bc8a605b517e29684a16cf",
+          "observed_commit_sha": "a4609052430032ce013f16f13701d49009257660",
+          "observed_tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41",
+          "output": "current/transformer/huggingface_transformers/src__transformers__models__gpt2__modeling_gpt2.py__2479b04f47bd__a46090524300.md",
+          "sha": "2479b04f47bd54f409bc8a605b517e29684a16cf",
+          "tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:55:56.276641+00:00"
+    },
+    "keras-team/keras-io": {
+      "documents": {
+        "README.md": {
+          "blob_sha": "ccfffe5fea4d57ef306cb026d0e11501f9b46ae7",
+          "commit_sha": "7efe982e0ff7b1463a04a31eed19fce3e87515ee",
+          "content_hash": "6a043a729e3b861cc24106ca0a0e53ed6c9f85a63d7ce4377d0f0f028ae66cbe",
+          "entity_id": "external_doc_keras_team_keras_io_readme_md",
+          "observed_blob_sha": "ccfffe5fea4d57ef306cb026d0e11501f9b46ae7",
+          "observed_commit_sha": "7efe982e0ff7b1463a04a31eed19fce3e87515ee",
+          "observed_tree_sha": "ff206d3295b7fbf156fbf2686c2b79e0edc1aa38",
+          "output": "current/generative-adversarial-networks/keras_team_keras_io/README.md__ccfffe5fea4d__7efe982e0ff7.md",
+          "sha": "ccfffe5fea4d57ef306cb026d0e11501f9b46ae7",
+          "tree_sha": "ff206d3295b7fbf156fbf2686c2b79e0edc1aa38"
+        },
+        "examples/generative/conditional_gan.py": {
+          "blob_sha": "cbed6c16a957b52ac8ac226d2144f49090f05938",
+          "commit_sha": "7efe982e0ff7b1463a04a31eed19fce3e87515ee",
+          "content_hash": "9cf53eb688d65767eb43beec588fed2bdb613dcbb738181e771e55b1e9e27e30",
+          "entity_id": "external_doc_keras_team_keras_io_examples_generative_conditional_gan_py",
+          "observed_blob_sha": "cbed6c16a957b52ac8ac226d2144f49090f05938",
+          "observed_commit_sha": "7efe982e0ff7b1463a04a31eed19fce3e87515ee",
+          "observed_tree_sha": "ff206d3295b7fbf156fbf2686c2b79e0edc1aa38",
+          "output": "current/generative-adversarial-networks/keras_team_keras_io/examples__generative__conditional_gan.py__cbed6c16a957__7efe982e0ff7.md",
+          "sha": "cbed6c16a957b52ac8ac226d2144f49090f05938",
+          "tree_sha": "ff206d3295b7fbf156fbf2686c2b79e0edc1aa38"
+        },
+        "examples/generative/gan_ada.py": {
+          "blob_sha": "5fe270047e62aa45072f167aa74f08830943bcc0",
+          "commit_sha": "7efe982e0ff7b1463a04a31eed19fce3e87515ee",
+          "content_hash": "f045e6d61e46094edce9bddd88bff21d74f353f8f07c199ea3973bf853276e77",
+          "entity_id": "external_doc_keras_team_keras_io_examples_generative_gan_ada_py",
+          "observed_blob_sha": "5fe270047e62aa45072f167aa74f08830943bcc0",
+          "observed_commit_sha": "7efe982e0ff7b1463a04a31eed19fce3e87515ee",
+          "observed_tree_sha": "ff206d3295b7fbf156fbf2686c2b79e0edc1aa38",
+          "output": "current/generative-adversarial-networks/keras_team_keras_io/examples__generative__gan_ada.py__5fe270047e62__7efe982e0ff7.md",
+          "sha": "5fe270047e62aa45072f167aa74f08830943bcc0",
+          "tree_sha": "ff206d3295b7fbf156fbf2686c2b79e0edc1aa38"
+        },
+        "examples/generative/wgan_gp.py": {
+          "blob_sha": "d1145dcbdd97d1e9be5077587e2c55c7915a8025",
+          "commit_sha": "7efe982e0ff7b1463a04a31eed19fce3e87515ee",
+          "content_hash": "d6f71630d5add31ee492fc810e18ca7e43886c5fe1de981fe952b239f0947204",
+          "entity_id": "external_doc_keras_team_keras_io_examples_generative_wgan_gp_py",
+          "observed_blob_sha": "d1145dcbdd97d1e9be5077587e2c55c7915a8025",
+          "observed_commit_sha": "7efe982e0ff7b1463a04a31eed19fce3e87515ee",
+          "observed_tree_sha": "ff206d3295b7fbf156fbf2686c2b79e0edc1aa38",
+          "output": "current/generative-adversarial-networks/keras_team_keras_io/examples__generative__wgan_gp.py__d1145dcbdd97__7efe982e0ff7.md",
+          "sha": "d1145dcbdd97d1e9be5077587e2c55c7915a8025",
+          "tree_sha": "ff206d3295b7fbf156fbf2686c2b79e0edc1aa38"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:55:59.218780+00:00"
+    },
+    "pandas-dev/pandas": {
+      "documents": {
+        "README.md": {
+          "blob_sha": "0f2c14edaa86bb19e34c79cb21878914277f0224",
+          "commit_sha": "e398c4f39b69f77267604d3497d8a5d25175c459",
+          "content_hash": "2e97082043e23b45450754dc3a4a3890632c06b33c4723f83eabb971efb41f8e",
+          "entity_id": "external_doc_pandas_dev_pandas_readme_md",
+          "observed_blob_sha": "0f2c14edaa86bb19e34c79cb21878914277f0224",
+          "observed_commit_sha": "e398c4f39b69f77267604d3497d8a5d25175c459",
+          "observed_tree_sha": "c42646a2fc217bfa11f795e270c28f39e9d1a13d",
+          "output": "current/data-tools/pandas_dev_pandas/README.md__0f2c14edaa86__e398c4f39b69.md",
+          "sha": "0f2c14edaa86bb19e34c79cb21878914277f0224",
+          "tree_sha": "c42646a2fc217bfa11f795e270c28f39e9d1a13d"
+        },
+        "doc/source/user_guide/groupby.rst": {
+          "blob_sha": "5dd86093cc1c36d2e98b464621d32a4f7680aff6",
+          "commit_sha": "e398c4f39b69f77267604d3497d8a5d25175c459",
+          "content_hash": "abfa1713839c6451a55dc7b7f1086320c8ab1b0986eed8f910ddf8ca395fca59",
+          "entity_id": "external_doc_pandas_dev_pandas_doc_source_user_guide_groupby_rst",
+          "observed_blob_sha": "5dd86093cc1c36d2e98b464621d32a4f7680aff6",
+          "observed_commit_sha": "e398c4f39b69f77267604d3497d8a5d25175c459",
+          "observed_tree_sha": "c42646a2fc217bfa11f795e270c28f39e9d1a13d",
+          "output": "current/data-tools/pandas_dev_pandas/doc__source__user_guide__groupby.rst__5dd86093cc1c__e398c4f39b69.md",
+          "sha": "5dd86093cc1c36d2e98b464621d32a4f7680aff6",
+          "tree_sha": "c42646a2fc217bfa11f795e270c28f39e9d1a13d"
+        },
+        "doc/source/user_guide/missing_data.rst": {
+          "blob_sha": "c822cd29b443f101e50f7a206e80fc96dca17428",
+          "commit_sha": "e398c4f39b69f77267604d3497d8a5d25175c459",
+          "content_hash": "76ca24e4a35e7d4aa0c617240fedbf0bcc6d0ac85b585b4e8bb4a3236a618f51",
+          "entity_id": "external_doc_pandas_dev_pandas_doc_source_user_guide_missing_data_rst",
+          "observed_blob_sha": "c822cd29b443f101e50f7a206e80fc96dca17428",
+          "observed_commit_sha": "e398c4f39b69f77267604d3497d8a5d25175c459",
+          "observed_tree_sha": "c42646a2fc217bfa11f795e270c28f39e9d1a13d",
+          "output": "current/data-tools/pandas_dev_pandas/doc__source__user_guide__missing_data.rst__c822cd29b443__e398c4f39b69.md",
+          "sha": "c822cd29b443f101e50f7a206e80fc96dca17428",
+          "tree_sha": "c42646a2fc217bfa11f795e270c28f39e9d1a13d"
+        },
+        "pandas/core/dtypes/missing.py": {
+          "blob_sha": "ce8beef9f439c55f29de1610324673a1383b5604",
+          "commit_sha": "e398c4f39b69f77267604d3497d8a5d25175c459",
+          "content_hash": "451be9183e023163971c68c9ba4c6e5639ebcb2d88b165343a2ea817953ce3f8",
+          "entity_id": "external_doc_pandas_dev_pandas_pandas_core_dtypes_missing_py",
+          "observed_blob_sha": "ce8beef9f439c55f29de1610324673a1383b5604",
+          "observed_commit_sha": "e398c4f39b69f77267604d3497d8a5d25175c459",
+          "observed_tree_sha": "c42646a2fc217bfa11f795e270c28f39e9d1a13d",
+          "output": "current/data-tools/pandas_dev_pandas/pandas__core__dtypes__missing.py__ce8beef9f439__e398c4f39b69.md",
+          "sha": "ce8beef9f439c55f29de1610324673a1383b5604",
+          "tree_sha": "c42646a2fc217bfa11f795e270c28f39e9d1a13d"
+        },
+        "pandas/core/frame.py": {
+          "blob_sha": "3e586d43e4863df00887aaf758f092789b8dd76c",
+          "commit_sha": "e398c4f39b69f77267604d3497d8a5d25175c459",
+          "content_hash": "6c5552798db45d8ac1a2677f43f5b35c93887ed420330fa19c60ea49144b7fa5",
+          "entity_id": "external_doc_pandas_dev_pandas_pandas_core_frame_py",
+          "observed_blob_sha": "3e586d43e4863df00887aaf758f092789b8dd76c",
+          "observed_commit_sha": "e398c4f39b69f77267604d3497d8a5d25175c459",
+          "observed_tree_sha": "c42646a2fc217bfa11f795e270c28f39e9d1a13d",
+          "output": "current/data-tools/pandas_dev_pandas/pandas__core__frame.py__3e586d43e486__e398c4f39b69.md",
+          "sha": "3e586d43e4863df00887aaf758f092789b8dd76c",
+          "tree_sha": "c42646a2fc217bfa11f795e270c28f39e9d1a13d"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:56:02.756926+00:00"
+    },
+    "scikit-learn/scikit-learn": {
+      "documents": {
+        "README.rst": {
+          "blob_sha": "fee88bc7dc5bbc622f124bfc80a62c836d7dac56",
+          "commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
+          "content_hash": "bd48e4fdbcea6be0e75e29cc089918364e6c243d2e6f6039db6fd701de18fb11",
+          "entity_id": "external_doc_scikit_learn_scikit_learn_readme_rst",
+          "observed_blob_sha": "fee88bc7dc5bbc622f124bfc80a62c836d7dac56",
+          "observed_commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
+          "observed_tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5",
+          "output": "current/machine-learning/scikit_learn_scikit_learn/README.rst__fee88bc7dc5b__d7914e80432c.md",
+          "sha": "fee88bc7dc5bbc622f124bfc80a62c836d7dac56",
+          "tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5"
+        },
+        "doc/modules/ensemble.rst": {
+          "blob_sha": "6475a86fbdc773fef3b64e6bc41742325d4f5952",
+          "commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
+          "content_hash": "01fa26e465f23ace5198380051c730fc4dd4b717f77200fac3c57916e3494baf",
+          "entity_id": "external_doc_scikit_learn_scikit_learn_doc_modules_ensemble_rst",
+          "observed_blob_sha": "6475a86fbdc773fef3b64e6bc41742325d4f5952",
+          "observed_commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
+          "observed_tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5",
+          "output": "current/machine-learning/scikit_learn_scikit_learn/doc__modules__ensemble.rst__6475a86fbdc7__d7914e80432c.md",
+          "sha": "6475a86fbdc773fef3b64e6bc41742325d4f5952",
+          "tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5"
+        },
+        "doc/modules/linear_model.rst": {
+          "blob_sha": "edcc490fd5f250328164de80a2b774de94945711",
+          "commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
+          "content_hash": "ca9da8effa927346e7333ebcc08b284a7e05cf594add568acf31ed563a2a369b",
+          "entity_id": "external_doc_scikit_learn_scikit_learn_doc_modules_linear_model_rst",
+          "observed_blob_sha": "edcc490fd5f250328164de80a2b774de94945711",
+          "observed_commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
+          "observed_tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5",
+          "output": "current/machine-learning/scikit_learn_scikit_learn/doc__modules__linear_model.rst__edcc490fd5f2__d7914e80432c.md",
+          "sha": "edcc490fd5f250328164de80a2b774de94945711",
+          "tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5"
+        },
+        "doc/modules/model_evaluation.rst": {
+          "blob_sha": "d3a0fce5d1f8345251e8c68bc75d088ae74c78e6",
+          "commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
+          "content_hash": "fd68b880c943a9db73933caf2818bc8d986b03331f8cd9de78af2d9c637f43f5",
+          "entity_id": "external_doc_scikit_learn_scikit_learn_doc_modules_model_evaluation_rst",
+          "observed_blob_sha": "d3a0fce5d1f8345251e8c68bc75d088ae74c78e6",
+          "observed_commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
+          "observed_tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5",
+          "output": "current/machine-learning/scikit_learn_scikit_learn/doc__modules__model_evaluation.rst__d3a0fce5d1f8__d7914e80432c.md",
+          "sha": "d3a0fce5d1f8345251e8c68bc75d088ae74c78e6",
+          "tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5"
+        },
+        "sklearn/ensemble/_forest.py": {
+          "blob_sha": "829053dc5fe3bd670e55eada3c62f02426f30fac",
+          "commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
+          "content_hash": "37915b70141c422d6674c6594e2764dc371cba9d61412d23339aca1080ff6c95",
+          "entity_id": "external_doc_scikit_learn_scikit_learn_sklearn_ensemble_forest_py",
+          "observed_blob_sha": "829053dc5fe3bd670e55eada3c62f02426f30fac",
+          "observed_commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
+          "observed_tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5",
+          "output": "current/machine-learning/scikit_learn_scikit_learn/sklearn__ensemble___forest.py__829053dc5fe3__d7914e80432c.md",
+          "sha": "829053dc5fe3bd670e55eada3c62f02426f30fac",
+          "tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5"
+        },
+        "sklearn/linear_model/_logistic.py": {
+          "blob_sha": "3ce43a62b0341b9abeea255adcf1c87e3367851a",
+          "commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
+          "content_hash": "ce8a10988998fa17058bac29c74049a46853f75c5dba27c52ec6e6bd611d310c",
+          "entity_id": "external_doc_scikit_learn_scikit_learn_sklearn_linear_model_logistic_py",
+          "observed_blob_sha": "3ce43a62b0341b9abeea255adcf1c87e3367851a",
+          "observed_commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
+          "observed_tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5",
+          "output": "current/machine-learning/scikit_learn_scikit_learn/sklearn__linear_model___logistic.py__3ce43a62b034__d7914e80432c.md",
+          "sha": "3ce43a62b0341b9abeea255adcf1c87e3367851a",
+          "tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:55:53.520972+00:00"
+    },
+    "zai-org/GLM-5": {
+      "documents": {
+        "README.md": {
+          "blob_sha": "fb598a7f1ae1cb8fffcab6fbe9c837720650a3ef",
+          "commit_sha": "a53c22b66ea6eec7d76c8039b2db7c49236821ed",
+          "content_hash": "04e9793e1acc3ab9a12739f2fc8b9b9671c93731d27b6bff7fef5cf518061889",
+          "entity_id": "external_doc_zai_org_glm_5_readme_md",
+          "observed_blob_sha": "fb598a7f1ae1cb8fffcab6fbe9c837720650a3ef",
+          "observed_commit_sha": "a53c22b66ea6eec7d76c8039b2db7c49236821ed",
+          "observed_tree_sha": "3fc9c2469d34920d23670614b5fb8c1289805219",
+          "output": "current/model-evolution/zai_org_glm_5/README.md__fb598a7f1ae1__a53c22b66ea6.md",
+          "sha": "fb598a7f1ae1cb8fffcab6fbe9c837720650a3ef",
+          "tree_sha": "3fc9c2469d34920d23670614b5fb8c1289805219"
+        },
+        "README_zh.md": {
+          "blob_sha": "0ec93a5e087119e541db562bb0f6bfcb33f2a71b",
+          "commit_sha": "a53c22b66ea6eec7d76c8039b2db7c49236821ed",
+          "content_hash": "7f4b3d749cc792dc3b4fa867c26cd939a5221bd1eae36f0bd7e6728ca04e95f6",
+          "entity_id": "external_doc_zai_org_glm_5_readme_zh_md",
+          "observed_blob_sha": "0ec93a5e087119e541db562bb0f6bfcb33f2a71b",
+          "observed_commit_sha": "a53c22b66ea6eec7d76c8039b2db7c49236821ed",
+          "observed_tree_sha": "3fc9c2469d34920d23670614b5fb8c1289805219",
+          "output": "current/model-evolution/zai_org_glm_5/README_zh.md__0ec93a5e0871__a53c22b66ea6.md",
+          "sha": "0ec93a5e087119e541db562bb0f6bfcb33f2a71b",
+          "tree_sha": "3fc9c2469d34920d23670614b5fb8c1289805219"
+        }
+      },
+      "last_checked_at": "2026-12-28T08:55:44.660910+00:00"
+    }
+  },
   "schema_version": 5
 }

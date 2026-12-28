@@ -1,0 +1,7 @@
+{"desc":"Approved external source repository: huggingface/transformers","id":"external_repo_huggingface_transformers","name":"huggingface/transformers","type":"external_repository"}
+{"desc":"Approved external source repository: keras-team/keras-io","id":"external_repo_keras_team_keras_io","name":"keras-team/keras-io","type":"external_repository"}
+{"desc":"Approved external source repository: NVIDIA-NeMo/Nemotron","id":"external_repo_nvidia_nemo_nemotron","name":"NVIDIA-NeMo/Nemotron","type":"external_repository"}
+{"desc":"Approved external source repository: pandas-dev/pandas","id":"external_repo_pandas_dev_pandas","name":"pandas-dev/pandas","type":"external_repository"}
+{"desc":"Approved external source repository: QwenLM/Qwen4","id":"external_repo_qwenlm_qwen4","name":"QwenLM/Qwen4","type":"external_repository"}
+{"desc":"Approved external source repository: scikit-learn/scikit-learn","id":"external_repo_scikit_learn_scikit_learn","name":"scikit-learn/scikit-learn","type":"external_repository"}
+{"desc":"Approved external source repository: zai-org/GLM-5","id":"external_repo_zai_org_glm_5","name":"zai-org/GLM-5","type":"external_repository"}
