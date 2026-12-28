@@ -44,7 +44,7 @@ class NexusArchiveCustodyTests(unittest.TestCase):
         self.assertEqual(harvester.validate_active_snapshots()["documents"], len(expected))
 
     def test_sealed_precanonical_archive_matches_original_manifest_bytes(self):
-        archive = SYSTEM / "knowledge" / "archive" / "pre-canonical-2026-07-13"
+        archive = ROOT / "AGI" / "observation-history" / "phase-01" / "history" / "knowledge" / "pre-canonical-2026-07-13"
         manifest = json.loads((archive / "manifest.json").read_text(encoding="utf-8"))
         self.assertEqual(manifest["schema"], "nexus-ledger-archive")
         declared = set()
@@ -74,6 +74,61 @@ class NexusArchiveCustodyTests(unittest.TestCase):
 
         observed = set(archive.rglob("*.jsonl"))
         self.assertEqual(declared, observed)
+
+
+    def test_phase01_archive_covers_exact_original_bytes(self):
+        archive = ROOT / "AGI" / "observation-history" / "phase-01"
+        manifest = json.loads((archive / "MANIFEST.json").read_text(encoding="utf-8"))
+        self.assertEqual(manifest["schema"], "observation-phase-archive-v1")
+        entries = manifest["entries"]
+        self.assertEqual(len(entries), manifest["original_objects"])
+        self.assertEqual(len({e["original_path"] for e in entries}), len(entries))
+        cache = {}
+        covered = set()
+        for entry in entries:
+            if "archive_path" not in entry:
+                self.assertEqual(entry["custody"], "native_retained")
+                continue
+            path = PurePosixPath(entry["archive_path"])
+            self.assertFalse(path.is_absolute())
+            self.assertNotIn("..", path.parts)
+            dst = ROOT.joinpath(*path.parts)
+            self.assertTrue(dst.is_relative_to(archive))
+            covered.add(dst)
+            if dst not in cache:
+                cache[dst] = subprocess.check_output(
+                    ["git", "show", f"HEAD:{path.as_posix()}"], cwd=ROOT
+                )
+            raw = cache[dst]
+            if "byte_offset" in entry:
+                start = entry["byte_offset"]
+                raw = raw[start:start + entry["byte_length"]]
+            self.assertEqual(len(raw), entry["bytes"], entry["original_path"])
+            self.assertEqual(hashlib.sha256(raw).hexdigest(), entry["sha256"], entry["original_path"])
+            self.assertEqual(hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest(), entry["git_blob"])
+        self.assertEqual(covered, {p for p in archive.rglob("*") if p.is_file()} - {archive / "README.md", archive / "MANIFEST.json"})
+
+    def test_pending_phase_rejects_old_sources_and_performs_no_harvest(self):
+        import tempfile
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "inputs").mkdir()
+            profile = root / "source_profiles.json"
+            state = root / "inputs" / ".harvester_state.json"
+            profile.write_text(json.dumps({
+                "owner": "test", "schema_version": 2, "sources": [],
+                "collection_status": "AWAITING_APPROVED_SOURCES",
+            }), encoding="utf-8")
+            empty = {"schema_version": 5, "repositories": {}}
+            state.write_text(json.dumps(empty), encoding="utf-8")
+            original = state.read_bytes()
+            with patch.object(Harvester, "_source", side_effect=AssertionError("unexpected collection")):
+                self.assertEqual(Harvester(root).fetch_github_data(), [])
+            self.assertEqual(state.read_bytes(), original)
+            state.write_text(json.dumps({"schema_version": 5, "repositories": {"old/repo": {"documents": {}}}}), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                Harvester(root)
 
 
 if __name__ == "__main__":

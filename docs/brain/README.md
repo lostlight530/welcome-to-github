@@ -113,3 +113,8 @@ See [SCHEMA.md](./SCHEMA.md) for the active schema.
 - 内容哈希只证明字节身份，不证明作者身份、授权或可信度.
 - 自动化验证不能替代人类 Review.
 - 漏洞必须按照仓库根目录 [SECURITY.md](../../SECURITY.md) 私密报告.
+
+
+## First observation phase / 第一代观测历史
+
+[Phase 01 accumulated research results and original evidence](../../AGI/observation-history/phase-01/README.md)

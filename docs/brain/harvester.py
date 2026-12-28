@@ -367,6 +367,10 @@ class Harvester:
         sources = self.profiles.get("sources")
         if not isinstance(owner, str) or not owner:
             raise ValueError("source profiles owner must be a non-empty string")
+        if self.profiles.get("collection_status") == "AWAITING_APPROVED_SOURCES":
+            if sources != [] or self.state["repositories"]:
+                raise ValueError("pending source phase must have empty profiles and repository state")
+            return True
         if not isinstance(sources, list) or (not sources and not self.bootstrap):
             raise ValueError("source profiles sources must be a non-empty list")
         seen = set()
@@ -716,6 +720,9 @@ class Harvester:
 
     def fetch_github_data(self):
         self.validate_profiles()
+        if self.profiles.get("collection_status") == "AWAITING_APPROVED_SOURCES":
+            print(json.dumps({"updated": 0, "failed": 0, "status": "AWAITING_APPROVED_SOURCES"}, sort_keys=True))
+            return []
         changed, failures, degraded = [], [], []
         for profile in self.profiles.get("sources", []):
             repo = profile["repo"]

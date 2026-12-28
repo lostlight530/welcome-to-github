@@ -13,7 +13,7 @@ except ImportError:
     pass
 
 class Scholar:
-    PROTECTED_ROOTS = ("horizon-cortex", "parallax", "agi/workflows")
+    PROTECTED_ROOTS = ("horizon-cortex", "parallax", "agi/workflows", "agi/observation-history")
     SUPPORTED_SUFFIXES = {
         ".py", ".js", ".jsx", ".ts", ".tsx",
         ".cpp", ".cc", ".h", ".hpp", ".c",
@@ -45,7 +45,7 @@ class Scholar:
         self.ignore_dirs = {
             '.git', '__pycache__', 'node_modules', 'dist', 'build', '.github',
             'docs/brain/knowledge', 'docs/brain/inputs', 'docs/brain/memories', '.raw_cache',
-            'docs/archaeology', 'docs/brain/inputs/archive', 'horizon-cortex', 'parallax'
+            'AGI/observation-history', 'docs/archaeology', 'docs/brain/inputs/archive', 'horizon-cortex', 'parallax'
         }
         self.ignore_files = {
             '.DS_Store', 'cortex.db', 'cortex.db-journal', '.gitignore',
