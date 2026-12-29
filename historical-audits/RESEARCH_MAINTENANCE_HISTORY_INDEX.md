@@ -58,28 +58,24 @@ The early months do not inherit the later formal cadence. October/November indep
 
 ## 5. Historical collaboration and public product references / 历史协作与产品参考
 
-The portfolio's human maintainer confirms a 252-calendar-day collaboration era and the retirement of its long-term Google Labs (Google) assignment on 2026-10-21. Welcome's dated cycle preserves the October 21 transition and subsequent human-authorized follow-ons. Portfolio handoff and individual delivery dates are distinct / 总体交接日期不等于各仓当日立即停止交付
+Human-maintainer-confirmed portfolio collaboration with Google Labs (Google): 2026-02-12–10-21, 252 calendar days; long-term assignment retired October 21. The October 29 product announcement specified read-only access after November 11 and closure on December 31 for that coding product, not Google Labs as an organization / 组合协作纪元与产品退役分开
 
-The October 29 product notice announces read-only access after November 11 and closure on December 31 for the historical coding product, not the entire Google Labs organization / 产品退役不等于 Google Labs 整体停止
-
-Official product and case links below describe provider-published capabilities and illustrations, not independent validation of this repository
-
-| Product / 产品 | Public product and official example / 官方产品与案例 | Historical role / 历史角色 |
+| Product / 产品 | Official products and usage examples / 官方入口与案例 | Actual repository role / 本仓实际阶段角色 |
 | --- | --- | --- |
-| Google Labs (Google) | [Historical read-only entry](https://jules.google.com/session/readonly) · [Official environment and examples](https://blog.google/innovation-and-ai/models-and-research/google-labs/jules/) · [Retirement notice](https://jules.google/docs/changelog/2026-10-29) | Historical scheduled collaboration, long-term assignment retired; temporary read-only entry access not verified in this review; not permanent evidence / 历史周期协作 |
-| OpenAI ChatGPT (Web and Tasks) | [ChatGPT](https://chatgpt.com/) · [Official research examples](https://openai.com/academy/research/) · [Tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) | Research and task-oriented collaboration, separately attributed when supported / 科研及任务协作 |
-| OpenAI Codex (Web) | [Codex](https://openai.com/codex/) · [Official cloud environment](https://help.openai.com/en/articles/20001545-using-codex-cloud) · [Official OpenAI usage cases](https://openai.com/business/learn/how-openai-uses-codex/) | Engineering and research-software assistance, distinct from ChatGPT task delivery / 工程与科研软件协作 |
-| OpenAI ChatGPT Dot | [Dot](https://openai.com/index/introducing-dots/) · [Official handoff example](https://developers.openai.com/training/walkthroughs/dots/work-and-codex) | Current human-authorized historical maintenance assistance; delivery records do not independently establish model identity / 人类授权的历史维护协作 |
-| GitHub Actions | [Runner environment](https://docs.github.com/en/actions/get-started/understand-github-actions) · [Official Python use case](https://docs.github.com/en/actions/tutorials/build-and-test-code/python) | Repository-associated automation and machine maintenance, separate from external agent attribution / 独立机器运行与维护 |
+| Google Labs (Google) | [Historical read-only entry](https://jules.google.com/session/readonly) · [Official VM environment and examples](https://blog.google/innovation-and-ai/models-and-research/google-labs/jules/) · [Retirement notice](https://jules.google/docs/changelog/2026-10-29) | Historical Horizon H1–H6 from July through the Oct21 transition / 7月起协作至10月21日交接; temporary read-only entry access not verified |
+| OpenAI ChatGPT (Web and Tasks) | [ChatGPT](https://chatgpt.com/) · [Official research examples](https://openai.com/academy/research/) · [Tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) | Oct22 human-authorized Horizon continuation; October portfolio four Tasks remain a separate periodic workstream / 10月22日接续Horizon，10月组合四定时任务另计 |
+| OpenAI Codex (Web) | [Codex](https://openai.com/codex/) · [Cloud environment](https://help.openai.com/en/articles/20001545-using-codex-cloud) · [Official engineering use cases](https://openai.com/business/learn/how-openai-uses-codex/) | Parallax independent periodic research from July21, kept distinct from Horizon / 7月21日起独立Parallax周期研究 |
+| OpenAI ChatGPT Dot | [Dot](https://openai.com/index/introducing-dots/) · [Official handoff example](https://developers.openai.com/training/walkthroughs/dots/work-and-codex) | December29 human-authorized history maintenance / 12月29日人类授权的历史维护协作 |
+| GitHub Actions | [Runner environment](https://docs.github.com/en/actions/get-started/understand-github-actions) · [Official Python use case](https://docs.github.com/en/actions/tutorials/build-and-test-code/python) | Brain Evolution predecessor and later NEXUS machine-produced inputs, JSONL ledgers and memory/report artifacts / 自动证据、账本与记忆报告 |
 
 ## 6. Execution environments and observed limitations / 执行环境与运行经验
 
-| Environment / 环境 | Public environment origin / 公开环境来源 | Observed limitations and boundaries / 运行经验与边界 |
+| Environment / 环境 | How provided / 公开来源 | Observed experience / 实际运行经验 |
 | --- | --- | --- |
-| Google Labs (Google) | Task-level Google Cloud VM using a user-authorized repository / Google Cloud 任务级虚拟机与用户授权仓库 | Historical records retain source access restrictions, unavailable network or inputs and incomplete work; specific GitHub connection timeout attribution and historical workspace state are UNKNOWN / 不推定具体故障原因 |
-| OpenAI ChatGPT Web and Tasks | OpenAI-hosted conversations and scheduled task services, with user-authorized connections where applicable / OpenAI 托管会话与任务服务、按授权连接 | A conversation or task reference does not prove a separate execution workspace or historical operation / 会话与实际执行分开 |
-| OpenAI Codex Web | OpenAI-hosted isolated project workspace using the user's selected repository and environment / OpenAI 托管隔离工作区与用户选择的仓库及环境 | Workspace state, tool capability and completed delivery require separate evidence / 工作区状态、工具能力与交付分开 |
-| OpenAI ChatGPT Dot | Dot's own hosted cloud computer and user-authorized connections, depending on availability / Dot 云端电脑及用户授权连接 | Connector or separate task access does not prove common workspace state, independent execution or model identity / 不将连接访问视为实际执行 |
-| GitHub Actions Runner | GitHub-hosted runner executing repository workflows / GitHub 托管运行器 | Machine-run receipts, repository delivery and scientific acceptance remain distinct / 机器运行、交付与科研验收分开 |
+| Google Labs (Google) | Task-level Google Cloud VM using a user-authorized repository / Google Cloud 任务级VM与授权仓库 | Oct21 source access was limited and the contemporaneous orientation input was unavailable; historical degraded/blocked results retain their cutoff / 10月21日来源受限与输入证据缺口，保留当时降级和受阻 |
+| OpenAI ChatGPT Web and Tasks | OpenAI-hosted conversations and tasks with user-authorized connections where applicable / 托管会话、任务与授权连接 | Oct22 follow-on produced a separate Horizon research record / 10月22日独立接续产物 |
+| OpenAI Codex Web | OpenAI-hosted isolated project workspace with user-selected repository/environment / 托管隔离工作区 | Cloud task timeouts in portfolio practice constrain execution windows; exact vendor-specific cause remains unknown / 云端任务超时影响运行窗口，具体归因未确认 |
+| OpenAI ChatGPT Dot | Dot-hosted cloud computer and user-authorized connections when available / 云端电脑及授权连接 | Repository connection interruptions observed in portfolio practice can affect delivery/readback; exact cause and historical workspace state remain unknown / GitHub连接异常影响交付回读，具体原因及历史工作区状态未知 |
+| GitHub Actions Runner | GitHub-hosted machine runner executes repository workflows / GitHub托管机器运行器 | Machine-created artifacts and run receipts remain a separate record / 自动产物与运行回执独立登记 |
 
-No new execution or platform experiment is claimed here; the published official examples remain references rather than this repository's own results / 官方案例仅作产品参考，不作为本仓实测
+Official examples are provider references rather than repository experiments; historical execution, subsequent delivery and independent research acceptance retain their distinct evidence boundaries / 官方案例不计本仓实际运行，本次无新实验
