@@ -55,3 +55,30 @@ The early months do not inherit the later formal cadence. October/November indep
 - [November01 A2 successor](01-corrections-and-errata/2026-11-01--a2-successor-retention-and-acceptance--reconciliation.md) — October31 logical A2; does not count as November A2
 - N/A means not applicable to the identified phase; NOT_OBSERVED means no qualifying source was established within the inspected boundary, not proof of non-execution. Current path presence, machine committer identity, run receipt, merge, and scientific acceptance are separate evidence classes
 - Historical automation evidence is selected from visible fixed commits and run receipts only; earlier unavailable runs and exact original input accessibility remain unknown. Later successful checks do not rewrite earlier failures
+
+## 5. Historical collaboration and public product references / 历史协作与产品参考
+
+The portfolio's human maintainer confirms a 252-calendar-day collaboration era and the retirement of its long-term Google Labs (Google) assignment on 2026-10-21. Welcome's dated cycle preserves the October 21 transition and subsequent human-authorized follow-ons. Portfolio handoff and individual delivery dates are distinct / 总体交接日期不等于各仓当日立即停止交付
+
+The October 29 product notice announces read-only access after November 11 and closure on December 31 for the historical coding product, not the entire Google Labs organization / 产品退役不等于 Google Labs 整体停止
+
+Official product and case links below describe provider-published capabilities and illustrations, not independent validation of this repository
+
+| Product / 产品 | Public product and official example / 官方产品与案例 | Historical role / 历史角色 |
+| --- | --- | --- |
+| Google Labs (Google) | [Historical read-only entry](https://jules.google.com/session/readonly) · [Official environment and examples](https://blog.google/innovation-and-ai/models-and-research/google-labs/jules/) · [Retirement notice](https://jules.google/docs/changelog/2026-10-29) | Historical scheduled collaboration, long-term assignment retired; temporary read-only entry access not verified in this review; not permanent evidence / 历史周期协作 |
+| OpenAI ChatGPT (Web and Tasks) | [ChatGPT](https://chatgpt.com/) · [Official research examples](https://openai.com/academy/research/) · [Tasks](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt) | Research and task-oriented collaboration, separately attributed when supported / 科研及任务协作 |
+| OpenAI Codex (Web) | [Codex](https://openai.com/codex/) · [Official cloud environment](https://help.openai.com/en/articles/20001545-using-codex-cloud) · [Official OpenAI usage cases](https://openai.com/business/learn/how-openai-uses-codex/) | Engineering and research-software assistance, distinct from ChatGPT task delivery / 工程与科研软件协作 |
+| OpenAI ChatGPT Dot | [Dot](https://openai.com/index/introducing-dots/) · [Official handoff example](https://developers.openai.com/training/walkthroughs/dots/work-and-codex) | Current human-authorized historical maintenance assistance; delivery records do not independently establish model identity / 人类授权的历史维护协作 |
+| GitHub Actions | [Runner environment](https://docs.github.com/en/actions/get-started/understand-github-actions) · [Official Python use case](https://docs.github.com/en/actions/tutorials/build-and-test-code/python) | Repository-associated automation and machine maintenance, separate from external agent attribution / 独立机器运行与维护 |
+
+## 6. Execution environments and observed limitations / 执行环境与运行经验
+
+| Environment / 环境 | Reading boundary and experience / 经验与证据边界 |
+| --- | --- |
+| Agent cloud workspace / Agent 云端工作区 | Historical records distinguish source access restrictions, unavailable network or inputs and incomplete work. Provider-specific GitHub connection timeout attribution and historical workspace state are UNKNOWN unless explicitly established / 不将访问受限推断为具体服务故障 |
+| ChatGPT and Codex environments / ChatGPT 与 Codex 环境 | Web interaction, scheduled tasks, cloud engineering work and delegated human-authorized work do not automatically share workspace state or evidence / 不能互相推定环境和执行结果 |
+| Authorized repository connector / 授权仓库连接入口 | Reading or editing repository objects is not proof of an independent execution environment or an original task run / 对象访问与原始执行分开 |
+| GitHub Actions Runner / GitHub 运行器 | A distinct machine-run environment; repository delivery, run receipt, evidentiary acceptance and external product usage remain different facts / 交付、原生执行与科研验收分开 |
+
+No new execution or platform experiment is claimed here; the published official examples remain references rather than this repository's own results / 官方案例仅作产品参考，不作为本仓实测
