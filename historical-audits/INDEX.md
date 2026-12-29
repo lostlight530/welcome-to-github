@@ -2,6 +2,8 @@
 
 This directory archives historical External Independent GPT audit, correction, reconciliation, evidence-accounting, and maintenance records. Relocation preserves each archived record's original Git blob and does not reinterpret or modernize its historical contents.
 
+- [Research and Maintenance History Index / 科研与维护历史索引](RESEARCH_MAINTENANCE_HISTORY_INDEX.md) — February–November 2026 historical navigation
+
 ## Scope boundaries
 
 Not archived here:
