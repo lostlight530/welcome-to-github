@@ -210,7 +210,7 @@ Watchlist: 跨框架的持久化会话处理方式，以及长周期代理执行
 优先来源: modelcontextprotocol.io, OWASP 等技术与安全社区标准制定机构。
 应降低权重的来源: 过分关注“本地可用”而忽视巨额硬件开销的营销文章及单纯针对性能虚高炒作的 Agent 排行榜。
 应避免的叙事误差: 将 AI 代理简单地视为快速且孤立执行的短时脚本程序，而忽视安全性和跨会话连贯性对架构的决定性影响。
-已知输入缺口: 2026-05 和 2026-06 H5/H6 文件遗失。
+已知输入缺口: 2026-05 和 2026-06 H5/H6 未在历史执行时找到，保留 MONTHLY_INPUT_GAP；不能据此判断文件曾经存在后遗失
 已知联网限制: 对路透社等媒体或 McKinsey 链接的直接加载遭受 403 与超时等限制，在之后月份应依赖多维度交叉搜索。
 开放问题: 针对迁移后的 MCP 服务器，如何最优化基于 HTTP 标头的无状态动态伸缩？
 记忆复核时间: 2026-08-31
@@ -228,3 +228,8 @@ BOUNDARY_CHECK
 确认未作宿主仓库事实声明。
 确认未使用无证据绝对化记忆。
 确认未伪造联网验证，真实记载了限制并执行降级操作。
+
+
+## Historical custody correction — 2026-12-29
+
+The prior wording “文件遗失” is corrected to absence of a located historical input, not a proven deletion. The [first visible Horizon directory bootstrap](https://github.com/lostlight530/welcome-to-github/commit/0f65d8f10985d7179c04750869bb1f51c0184502) is recorded at 2026-06-30T16:47:28Z (2026-07-01 00:47:28 Asia/Shanghai). A current Git path-history lookup of the canonical May and June H5/H6 filenames returned no commits for any of the four paths. This scoped evidence cannot establish whether unretained or unobserved executions existed; no earlier data is reconstructed. The original July H5/H6 input gap, degradation and scientific conclusions retain their historical cutoffs
