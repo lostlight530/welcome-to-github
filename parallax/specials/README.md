@@ -51,6 +51,38 @@ Special 的作用是把真实公共事件映射成可证伪研究问题, 并保�
 | 2026-11-19 | PX-S-20261119-P04 | P-04 | 2026-11-27 | retrospective source mapping, zero CASE support | [GitHub 会话续期缺陷与授权状态漂移](2026-11/2026-11-19-github-session-renewal.md) |
 | 2026-11-25 | PX-S-20261125-P04 | P-04 | 2026-11-27 | retrospective source mapping, zero CASE support | [Git LFS 自动重试与对象完整性](2026-11/2026-11-25-github-lfs-retry-object.md) |
 
+
+## Corpus reading guide / 历史专题证据谱系（2026-12-30）
+
+This is a derived reading guide over the [fixed 30-file Special corpus](https://github.com/lostlight530/welcome-to-github/tree/39e83d703fe2a37122b587d88ab73667db82af4e/parallax/specials), not a new observation of any external incident. The source documents retain their own event dates, observation dates, controls and conclusions.
+
+按固定树中的 30 份事件专题逐份读取记录 ID、案例 ID、事件日期、实际核验日期、独立时间窗口；索引与正文路径一一对应，索引自身和模板不纳入统计
+
+| Case | Special records | Distinct recorded verification dates | Interpretation / 解释 |
+| --- | ---: | ---: | --- |
+| P-03 | 7 | 7 | 缺少关键支持、范围、分母与研究阶段时的主张收缩 |
+| P-04 | 19 | 4 | 时间替换、对象身份、历史事件与当前状态的证据关系 |
+| P-05 | 4 | 4 | 长上下文、评估条件、直接支持与解释来源的区别 |
+
+三行日期集合不能直接相加，跨案例去重后只有 11 个已记录核验日期；其中 13 篇在 11 月 27 日回溯采集，4 篇在 9 月 20 日集中核验，仅 2 篇事件日期等于核验日期；按日期差计算，回溯间隔为 0–127 个日历日，不是故障持续时长，也不是端到端测量延迟
+
+The unit above is a document or a recorded calendar date, not a statistically independent incident, user, evaluator or controlled trial. P-01/P-02 not appearing as primary tags in this corpus is not evidence that their mechanisms never occurred. Date equality does not prove execution at event time; the latest verification date cannot be used as a substitute for all underlying observations.
+
+### Evidence-bound comparison / 证据边界对照
+
+| Distinct proof question | Preserved examples | A claim the source does not establish |
+| --- | --- | --- |
+| Affected set and denominator | [2026-07-25 error rate](2026-07/2026-07-25-openai-service-events.md), [2026-08-05 three service incidents](2026-08/2026-08-05-openai-service-events.md) | An error-rate or affected-component aggregate does not establish failure for every customer, endpoint or request |
+| Earlier assessment versus replacement | [2026-07-21 attribution](2026-07/2026-07-21-openai-hugging-face-security-incident.md), [2026-08-26 final investigation](2026-08/2026-08-26-openai-hugging-face-final-incident-report.md) | A later correction is not knowledge available to the earlier observer |
+| Comparable evaluations | [2026-08-13 frontier evaluations](2026-08/2026-08-13-frontier-model-evaluation-comparability.md), [2026-08-21 CHIVE](2026-08/2026-08-21-anthropic-chive-counterfactual-explanations.md) | Different harnesses, result branches or explanation targets cannot establish a universal capability order |
+| Aggregate recovery versus object completion | [2026-09-15 export backfill](2026-09/2026-09-15-google-secops-export-backfill.md), [2026-09-18 refunds](2026-09/2026-09-18-openai-agent-api-overbilling-refunds.md) | Healthy new requests do not establish that historical missing records or financial effects were reconciled |
+| Operation receipt versus persistent state | [2026-11-16 merge timeout](2026-11/2026-11-16-github-pr-merge-timeouts.md), [2026-11-25 LFS object](2026-11/2026-11-25-github-lfs-retry-object.md) | The recovery of a platform or client does not independently prove an exact merge, branch ancestry, object digest or downstream run |
+
+上述对照仅建立已经保存材料之间的阅读关系，不扩展任何原结论、案例支持或长期发现；相关外部页面未在本次重采、真实服务未执行、独立复现未发生
+
+In particular, an incident publisher may establish its own incident chronology while the repository's record cannot certify a particular affected object. The historical and current propositions should remain distinct, and a causal relationship between independent records must not be inferred from temporal proximity. For the existing promotion threshold, see [Method](../METHOD.md), [Cases](../CASES.md) and [Long-term findings](../NOTES.md).
+
+
 ## Current research role
 
 Special 不再承担维护流水账角色.
