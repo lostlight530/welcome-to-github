@@ -74,11 +74,12 @@ Official product and case links below describe provider-published capabilities a
 
 ## 6. Execution environments and observed limitations / 执行环境与运行经验
 
-| Environment / 环境 | Reading boundary and experience / 经验与证据边界 |
-| --- | --- |
-| Agent cloud workspace / Agent 云端工作区 | Historical records distinguish source access restrictions, unavailable network or inputs and incomplete work. Provider-specific GitHub connection timeout attribution and historical workspace state are UNKNOWN unless explicitly established / 不将访问受限推断为具体服务故障 |
-| ChatGPT and Codex environments / ChatGPT 与 Codex 环境 | Web interaction, scheduled tasks, cloud engineering work and delegated human-authorized work do not automatically share workspace state or evidence / 不能互相推定环境和执行结果 |
-| Authorized repository connector / 授权仓库连接入口 | Reading or editing repository objects is not proof of an independent execution environment or an original task run / 对象访问与原始执行分开 |
-| GitHub Actions Runner / GitHub 运行器 | A distinct machine-run environment; repository delivery, run receipt, evidentiary acceptance and external product usage remain different facts / 交付、原生执行与科研验收分开 |
+| Environment / 环境 | Public environment origin / 公开环境来源 | Observed limitations and boundaries / 运行经验与边界 |
+| --- | --- | --- |
+| Google Labs (Google) | Task-level Google Cloud VM using a user-authorized repository / Google Cloud 任务级虚拟机与用户授权仓库 | Historical records retain source access restrictions, unavailable network or inputs and incomplete work; specific GitHub connection timeout attribution and historical workspace state are UNKNOWN / 不推定具体故障原因 |
+| OpenAI ChatGPT Web and Tasks | OpenAI-hosted conversations and scheduled task services, with user-authorized connections where applicable / OpenAI 托管会话与任务服务、按授权连接 | A conversation or task reference does not prove a separate execution workspace or historical operation / 会话与实际执行分开 |
+| OpenAI Codex Web | OpenAI-hosted isolated project workspace using the user's selected repository and environment / OpenAI 托管隔离工作区与用户选择的仓库及环境 | Workspace state, tool capability and completed delivery require separate evidence / 工作区状态、工具能力与交付分开 |
+| OpenAI ChatGPT Dot | Dot's own hosted cloud computer and user-authorized connections, depending on availability / Dot 云端电脑及用户授权连接 | Connector or separate task access does not prove common workspace state, independent execution or model identity / 不将连接访问视为实际执行 |
+| GitHub Actions Runner | GitHub-hosted runner executing repository workflows / GitHub 托管运行器 | Machine-run receipts, repository delivery and scientific acceptance remain distinct / 机器运行、交付与科研验收分开 |
 
 No new execution or platform experiment is claimed here; the published official examples remain references rather than this repository's own results / 官方案例仅作产品参考，不作为本仓实测
