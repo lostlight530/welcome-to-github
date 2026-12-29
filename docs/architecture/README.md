@@ -15,3 +15,25 @@ Earlier root-path links in dated historical records describe their original evid
 - [Original ten-repository synthesis](https://github.com/lostlight530/welcome-to-github/blob/f464c34bf2e499a796d951d8ef59649c6aaa1eb6/TEN_REPOSITORY_CS_ARCHITECTURE_COMMEMORATION_2026-10-28.md)
 
 These texts are not active GPT Native task prompts, operational SOPs, implementation guarantees, or evidence of a new run.
+
+## Current source reading bridge / 当前源码阅读桥（2026-12-30）
+
+The historical disciplinary lineage names research traditions and intended architectural roles. At [this fixed Welcome revision](https://github.com/lostlight530/welcome-to-github/tree/39e83d703fe2a37122b587d88ab73667db82af4e), there are separately checkable implementation and test surfaces for specific mechanisms, not a general certification of the five repositories as a deployed system.
+
+| Research role | Native evidence location | What the code and tests can establish |
+| --- | --- | --- |
+| Source observation and revision identity | [Harvester](../brain/harvester.py), [observation declaration](../brain/observation_contract.py), [Harvester tests](../../tests/test_harvester.py) | Pinned Git commit/tree/blob selection, source-state validation, normalized-equivalent semantic change preservation and a bounded declaration fingerprint; not external source truth or authority |
+| Memory representation and reconstruction | [Cortex](../brain/cortex.py), [Nexus](../brain/nexus.py), [runtime contracts](../../tests/test_nexus_runtime_contract.py) | Active JSONL validation before SQLite replacement and literal keyword prefix search; a reconstructed index is a derived query state, not an independent memory source |
+| Logical-cycle identity and acceptance boundary | [Lifecycle guard](../brain/lifecycle_guard.py), [guard tests](../../tests/test_lifecycle_guard.py) | Nominal cycle slot, deterministic manifest, and changed world-line no-apply outcome; a receipt may describe successful validation without applying a delta |
+| Preserved older cognitive material | [Phase 01 observation archive](../../AGI/observation-history/phase-01/README.md), [archive custody tests](../../tests/test_nexus_archive_custody.py) | The exact archived byte inventory and continued exclusion from active ingestion can be checked as historical custody; this does not prove the historical system's claimed capability |
+
+The code references are for a reader to inspect current behavior, and the tests above specify bounded counterexamples. They do not by themselves establish a fresh production run or independent cross-repository acceptance.
+
+历史学科谱系描述研究来源与架构意图，不能据此宣称各仓已运行在同一部署环境；当前实现以源码和实际结果为准，原始纪念文本与归档证据保留原时点
+
+- 输入身份以固定 Git 对象和来源状态为依据，规范化摘要相同不自动证明源内容相同
+- JSONL 账本、可重建 SQLite 索引、历史归档三者职责不同，不以索引重建时间替代原始知识产生时间
+- 调度时隙、真实执行时间、验证结果、状态应用与交付结果需要独立核验，不以绿色回执推断已发生写入
+- 归档保真属于证据保管问题，不等于历史算法已复现或系统能力获得外部认证
+
+This bridge leaves the original lineage and commemoration texts unchanged; the live repository, dated interpretive documents, and archived material retain distinct authority.
