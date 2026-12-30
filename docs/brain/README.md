@@ -82,6 +82,14 @@ python docs/brain/nexus.py rebuild
 - 现行原生 Workflow 使用 Python 3.13，PR 与 main push 的只读验证和计划 Apply 是不同运行边界，不能将前者的通过写作后者已经执行
 - 外部输入由 source_profiles.json 与 [现行摄取合同](inputs/ARCHIVE_AND_HARVESTER.md) 管理；新旧 Blob 原文比较与旧规范哈希验证分离，源码或正文的真实变化不因规范哈希相等而忽略，旧封存保持原样
 
+
+### 索引清理与恢复的执行范围 / Index cleanup and rebuild
+
+- `clean` 关闭本命令的 Cortex 连接后，只移除 `cortex.db` 及其 `-journal`、`-wal`、`-shm` 文件，不遍历输入、知识、记忆或独立研究目录；若任何目标为符号链接或非普通文件，清理函数在首次删除前拒绝
+- `rebuild` 从 `knowledge/entities/` 与 `knowledge/relations/` 的活动 JSONL 完整预检，核验唯一实体 ID、唯一关系三元组及关系端点；校验失败先于索引替换，但通过预检后若写入阶段出错，并不保证保存旧索引；不改写原 JSONL
+- **EN**: Cleanup removes the named SQLite index and sidecars only after closing the command's connection and validating those targets; it does not assert that other processes are disconnected. Rebuild validates the full active ledger before replacing the index; post-validation restore failure is not a rollback guarantee
+- 实现：[nexus.py](nexus.py)；现有回归：[cleanup](../../tests/test_brain_cleanup_contract.py)、[runtime](../../tests/test_nexus_runtime_contract.py)；测试中的隔离输入不代表生产图谱验收
+
 ### 历史设计与现行实现的分界
 
 - `AGENTS.md` 与 `SCHEMA.md` 保留早期治理原则和 Phase VII 时序模型，是受保护的设计与约束记录；其中 Trust Gateway、Slashing、绝对不可变等表述不构成当前运行时自动拦截、独立认证或全历史任意时点重建的证据
@@ -92,7 +100,7 @@ python docs/brain/nexus.py rebuild
 
 ## 图谱规则
 
-See [SCHEMA.md](./SCHEMA.md) for the active schema.
+[SCHEMA.md](./SCHEMA.md) 保留历史设计；活动账本校验以当前 [nexus.py](nexus.py) 的读取与恢复实现为准
 
 - 历史证据不做破坏性覆写.
 - 活动关系必须指向活动实体.
