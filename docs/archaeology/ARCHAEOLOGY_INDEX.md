@@ -3,7 +3,7 @@
 Status: living navigation index for preserved project history  
 Current index calibration: 2026-09-17
 
-本索引是**当前导航层**，所指向的 Phase、纪念、分析、纠错与 legacy 文件仍保持各自原始时间边界。更新索引不等于重写历史。
+本索引是**当前导航层**，所指向的 Phase、纪念、分析、纠错与 legacy 文件仍保持各自原始时间边界。更新索引不等于重写历史
 
 ## 纪元演化链路
 
@@ -22,17 +22,17 @@ Current index calibration: 2026-09-17
 
 这些文件记录里程碑、分析、校准或回顾，不自动构成新的“纪元阶段”：
 
-- [JULES_FINAL_THOUGHTS.md](./JULES_FINAL_THOUGHTS.md) — 历史 AI 协作感悟记录；按原始时间语境阅读。
-- [MILESTONE_90_DAYS_COMMEMORATION.md](./MILESTONE_90_DAYS_COMMEMORATION.md) — 90 天阶段性里程碑。
-- [architecture-audit-20260425.md](./architecture-audit-20260425.md) — 架构审计记录。
-- [system-architecture-analysis.md](./system-architecture-analysis.md) — 系统架构分析记录。
-- [2026-07-07-H1H2-correction-record.md](./2026-07-07-H1H2-correction-record.md) — 后续纠错记录；纠错不会改变被纠正材料原始存在的事实。
+- [JULES_FINAL_THOUGHTS.md](./JULES_FINAL_THOUGHTS.md) — 历史 AI 协作感悟记录；按原始时间语境阅读
+- [MILESTONE_90_DAYS_COMMEMORATION.md](./MILESTONE_90_DAYS_COMMEMORATION.md) — 90 天阶段性里程碑
+- [architecture-audit-20260425.md](./architecture-audit-20260425.md) — 架构审计记录
+- [system-architecture-analysis.md](./system-architecture-analysis.md) — 系统架构分析记录
+- [2026-07-07-H1H2-correction-record.md](./2026-07-07-H1H2-correction-record.md) — 后续纠错记录；纠错不会改变被纠正材料原始存在的事实
 
 ## Current public reflection / 当前公开映射
 
-数字考古层保存的是**这个仓库如何一路形成**；当前十仓系统与当前个人公开入口由根 [`README.md`](../../README.md) 负责。
+数字考古层保存的是**这个仓库如何一路形成**；当前十仓系统与当前个人公开入口由根 [`README.md`](../../README.md) 负责
 
-2026-09-16，当前公开十仓分别形成独立 Zenodo software publication / DOI。这个出版事件属于后续公开里程碑，但不会被反写进早期 Phase 正文，也不会让早期架构叙事自动成为当前实现事实。
+2026-09-16，当前公开十仓分别形成独立 Zenodo software publication / DOI。这个出版事件属于后续公开里程碑，但不会被反写进早期 Phase 正文，也不会让早期架构叙事自动成为当前实现事实
 
 ```text
 historical phase document
@@ -45,13 +45,13 @@ current public portfolio map
 = root README + repository-specific current docs
 ```
 
-`docs/brain/**` 是当前仓库内部知识生命周期/实现区域，不属于本数字考古索引的维护对象；数字考古层只引用被明确封存或具有公共历史意义的材料。
+`docs/brain/**` 是当前仓库内部知识生命周期/实现区域，不属于本数字考古索引的维护对象；数字考古层只引用被明确封存或具有公共历史意义的材料
 
 ## 旧日遗产归档
 
 Legacy files are permanently archived under `legacy_traces/` to adhere to Append-Only constraints.
 
-归档文件保持 point-in-time 语义：路径存在不表示其内容仍代表当前实现，后来成功也不会重写早期失败、缺口或旧设计。
+归档文件保持 point-in-time 语义：路径存在不表示其内容仍代表当前实现，后来成功也不会重写早期失败、缺口或旧设计
 
 ## Historical activity log
 

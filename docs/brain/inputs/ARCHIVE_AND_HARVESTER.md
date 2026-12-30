@@ -24,9 +24,9 @@
 
 ## 目标
 
-本契约约束外部文档摄取、当前快照、历史归档、机器账本和人类阅读稿之间的关系.
+本契约约束外部文档摄取、当前快照、历史归档、机器账本和人类阅读稿之间的关系
 
-系统优先保证证据完整、结果确定、格式可读和失败可见.
+系统优先保证证据完整、结果确定、格式可读和失败可见
 
 ## 数据分层
 
@@ -41,11 +41,11 @@
 
 ## 有界活动证据与迁移
 
-- Profile 路径通配只允许 `.md`、`.mdx`、`.markdown`、`.rst`、`.txt`、`.py` 和 `.ipynb` 文本候选，JPG、PDF 等二进制文件不得进入活动快照.
-- 候选 Blob 必须严格解码 UTF-8 并拒绝 NUL 字节，不以替换字符伪装不可读来源.
-- 原文或完整 Diff 超过 65,536 字节时，current 只保留来源 Commit、Tree、Blob、规范内容 SHA-256、规模与有界 Diff 预览.
-- 原有完整 current 在替换前原样移入只追加 archive，既有 archive 不覆盖、不删除、不重新摄取.
-- apply 在投影前重新验证活动路径类型、快照存在性、内容哈希、来源身份与 196,608 字节上限，失败时停止写回.
+- Profile 路径通配只允许 `.md`、`.mdx`、`.markdown`、`.rst`、`.txt`、`.py` 和 `.ipynb` 文本候选，JPG、PDF 等二进制文件不得进入活动快照
+- 候选 Blob 必须严格解码 UTF-8 并拒绝 NUL 字节，不以替换字符伪装不可读来源
+- 原文或完整 Diff 超过 65,536 字节时，current 只保留来源 Commit、Tree、Blob、规范内容 SHA-256、规模与有界 Diff 预览
+- 原有完整 current 在替换前原样移入只追加 archive，既有 archive 不覆盖、不删除、不重新摄取
+- apply 在投影前重新验证活动路径类型、快照存在性、内容哈希、来源身份与 196,608 字节上限，失败时停止写回
 - 规范内容 SHA-256 保持原有归一化算法，用于既有快照保管验证；不同 Blob 即使规范哈希相同，也不能据此断定内容等价
 - 比较新旧固定 Blob 的原文，只允许 Markdown 顶部单行 Shields 徽章的明确展示变化被忽略；源码、Notebook、正文及代码块的缩进、空白、字段与字符变化仍保留固定版本；行级 Diff 仅展示可辨差异，不代替 Blob 身份
 - 新的来源 Blob 与旧规范哈希相同也可以构成观察到的来源版本变化，不自动等同科研结论或新实体；不迁移历史哈希，不以新采集证明以前缺失的变化
@@ -54,9 +54,9 @@
 
 当前快照依次提供一眼看懂、本次变化和阅读导航；完整内联模式保留折叠原文及 Diff，有界引用模式保留固定原文取回入口及折叠 Diff 预览
 
-本体系拥有的中文说明只使用英文句号.
+本体系拥有的中文说明只使用英文句号
 
-外部原文保持来源原貌，不修改其语言、标点和内容.
+外部原文保持来源原貌，不修改其语言、标点和内容
 
 旧快照中的可信度 1.0 为早期固定摄取标记，不是独立科研评价；新生成快照明确标示科研内容核验 NOT_ASSESSED，旧快照和原文不回写
 
@@ -64,38 +64,38 @@
 
 Profile 不合法、GitHub Tree 截断、Blob 编码异常、来源网络失败、JSONL 非法或报告格式违规时，Action 必须失败；现有实现仅为显式启用 retain_verified_on_repo_404 且本地快照完整的仓库级元数据 HTTP 404 保留降级路径，现行 Profile 未启用该例外
 
-不得吞掉失败后继续生成成功提交.
+不得吞掉失败后继续生成成功提交
 
-不得通过全局选择冲突一侧掩盖并发变更.
+不得通过全局选择冲突一侧掩盖并发变更
 
 ## 独立维护边界
 
 `horizon-cortex/**` 是独立研究维护输出并由人类审核 PR.
 
-本生命周期不格式化、不清理、不自动改写该目录.
+本生命周期不格式化、不清理、不自动改写该目录
 
 ## GitHub Actions 生命周期
 
-本生命周期是确定性仓库维护程序，不是 Agent，也不代替独立外部维护或辅助维护体系.
+本生命周期是确定性仓库维护程序，不是 Agent，也不代替独立外部维护或辅助维护体系
 
-- Push 与 Pull Request 只执行只读校验，不摄取、不生成、不提交.
-- 手动运行默认只读，只有明确选择 apply 才进入候选生成链.
-- 每日计划运行以北京时间 06:00 对应的名义时隙作为 Logical Cycle Time，Runner 延迟不改变周期身份.
+- Push 与 Pull Request 只执行只读校验，不摄取、不生成、不提交
+- 手动运行默认只读，仅在 main 分支明确选择 apply 才进入候选生成链
+- 每日计划运行以北京时间 06:00 对应的名义时隙作为 Logical Cycle Time，Runner 延迟不改变周期身份
 - 现行 Harvester 对所有登记 Profile 进行每日扫描；cadence、watch_releases、watch_commits 是研究范围和优先级描述，不是独立调度器或独立 Release/Commit 事件采集接口
 - kimi-cli 与 kimi-code 的 predecessor_repo、successor_repo 及 upstream_archived_observed_on 保持来源谱系说明，现行 Harvester 分别按 repo 读取，不自动合并身份或迁移历史记录
 
-- Source Time、Observed Time、Logical Cycle Time 与 Applied Time 分开记录，不用执行时间冒充来源时间.
+- Source Time、Observed Time、Logical Cycle Time 与 Applied Time 分开记录，不用执行时间冒充来源时间
 - 同一基础提交、逻辑周期、候选路径、语义增量和指标快照生成同一 Idempotency Key.
-- 上游仓库只变更 commit 或 tree 而目标 Blob 内容未变时，不改写活动采集状态.
+- 上游仓库只变更 commit 或 tree 而目标 Blob 内容未变时，不改写活动采集状态
 - 运行期间 main 发生变化时，不 rebase、不 autostash、不覆盖，结果记为 `CONFLICTED_WORLD_LINE_NO_APPLY`.
 - 没有有效候选时保持绿色并记为 `NO_MEANINGFUL_DELTA`.
-- 只有来源内容、知识账本或人类投影的允许路径可以进入候选提交.
-- Lifecycle Manifest 作为运行 Artifact 与 Job Summary 保存，不写入知识图谱.
-- Action 提交固定使用 `github-actions[bot]` 身份.
+- 只有来源内容、知识账本或人类投影的允许路径可以进入候选提交
+- Lifecycle Manifest 作为运行 Artifact 与 Job Summary 保存，不写入知识图谱
+- Action 提交固定使用 `github-actions[bot]` 身份
 
-结构校验失败、账本破损、越界写入和测试失败仍然必须红灯终止.
+结构校验失败、账本破损、越界写入和测试失败仍然必须红灯终止
 
-安全的无变化与并发避让不是失败，不建立 Branch Protection、Required Check、Environment 或强制 Review 门禁.
+安全的无变化与并发避让不是失败；本 Workflow 不创建 Branch Protection、Required Check、Environment 或强制 Review 门禁，不据此判断服务端当前保护配置
 
 ## Active ledger maintenance
 
