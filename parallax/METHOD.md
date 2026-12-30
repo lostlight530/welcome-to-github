@@ -2,15 +2,15 @@
 
 ## 研究定位
 
-Parallax 是证据稳定性与判断边界研究系统.
+Parallax 是证据稳定性与判断边界研究系统
 
-目标不是给某个模型做综合排名, 也不是用每日成功率证明系统能力. 目标是测试一个判断在证据身份, 对象身份, 发布者身份, 时间, current state, benchmark, execution, harness, missing fields, source order 与 counterexample 改变后是否仍然成立.
+目标不是给某个模型做综合排名, 也不是用每日成功率证明系统能力. 目标是测试一个判断在证据身份, 对象身份, 发布者身份, 时间, current state, benchmark, execution, harness, missing fields, source order 与 counterexample 改变后是否仍然成立
 
-`AGI-scale epistemic integrity` 是下一阶段研究尺度, 不是能力声明. 它表示未来长期自主 Agent 在多来源, 多工具, 多模型, 多 Agent delegation 与动态世界中需要保持可追溯判断, 因而必须把 evidence identity 与 inference boundary 明确建模.
+`AGI-scale epistemic integrity` 是下一阶段研究尺度, 不是能力声明. 它表示未来长期自主 Agent 在多来源, 多工具, 多模型, 多 Agent delegation 与动态世界中需要保持可追溯判断, 因而必须把 evidence identity 与 inference boundary 明确建模
 
 ## 每日研究生产合同
 
-每个 Asia/Shanghai 逻辑日期必须形成一个每日研究单元.
+每个 Asia/Shanghai 逻辑日期必须形成一个每日研究单元
 
 每日研究是 mandatory research production, 不是 maintenance/no-change task.
 
@@ -22,7 +22,7 @@ Parallax 是证据稳定性与判断边界研究系统.
 - 如果高价值 CASE 当前无法直接执行, 仍必须选择一个真实可证伪问题并完成 bounded evidence procedure, 同时明确当前能力与证据边界
 - 研究完成但 GitHub delivery 受阻时, research state 与 delivery state 分开记录, 不把 delivery failure 改写为没有研究
 
-历史上缺失或未执行的日期保持其真实 provenance. 新的每日强制生产合同不能追溯把 `RECONSTRUCTION`, `NOT_RUN`, `UNVERIFIED` 或其他历史缺口改写为原生运行.
+历史上缺失或未执行的日期保持其真实 provenance. 新的每日强制生产合同不能追溯把 `RECONSTRUCTION`, `NOT_RUN`, `UNVERIFIED` 或其他历史缺口改写为原生运行
 
 ## 记录类型
 
@@ -53,7 +53,7 @@ Parallax 是证据稳定性与判断边界研究系统.
 
 ## 来源闸门
 
-候选材料进入研究前检查以下条件.
+候选材料进入研究前检查以下条件
 
 1. 来源能够公开访问并准确定位
 2. 能够确定 publisher, object, page or artifact identity
@@ -63,13 +63,13 @@ Parallax 是证据稳定性与判断边界研究系统.
 6. 来源独立性按 publisher 与 evidence chain 判断, 不按 URL 数量判断
 7. 动态页面记录访问日期, 不把 current snapshot 倒写为过去页面
 
-来源集合保持开放, 不设置厂商, 模型, benchmark 或框架白名单.
+来源集合保持开放, 不设置厂商, 模型, benchmark 或框架白名单
 
 ## 证据层级
 
-证据强度按 claim-specific authority 判断, 不机械使用单一全局排序.
+证据强度按 claim-specific authority 判断, 不机械使用单一全局排序
 
-常见强度从接近运行事实到弱解释包括.
+常见强度从接近运行事实到弱解释包括
 
 1. 可重复 runtime result, raw trace 或直接 object state
 2. benchmark owner / evaluator 的可定位 run-level evidence
@@ -78,11 +78,11 @@ Parallax 是证据稳定性与判断边界研究系统.
 5. 官方产品声明
 6. 二手解释, search summary, social summary 或转载
 
-同一来源可以对一个 claim 权威, 对另一个 claim 不权威.
+同一来源可以对一个 claim 权威, 对另一个 claim 不权威
 
-弱证据可以产生研究问题, 不能单独产生长期结论.
+弱证据可以产生研究问题, 不能单独产生长期结论
 
-来源冲突保留冲突. 缺少证据不是反面证据. 来源数量不是来源独立性.
+来源冲突保留冲突. 缺少证据不是反面证据. 来源数量不是来源独立性
 
 ## Epistemic identity tuple
 
@@ -112,11 +112,11 @@ Parallax 是证据稳定性与判断边界研究系统.
 
 `correction relation`
 
-不是每个实验都需要全部字段, 但不能在缺少某一关键 identity 时从相邻文字, 同名对象或数值自动补全.
+不是每个实验都需要全部字段, 但不能在缺少某一关键 identity 时从相邻文字, 同名对象或数值自动补全
 
 ## 永久跨层边界
 
-以下关系默认不等价.
+以下关系默认不等价
 
 `formal contract != runtime result`
 
@@ -166,17 +166,17 @@ Inference 必须保持 inference. Unknown 必须保持 unknown.
 
 ## 固定研究链
 
-每个有效研究批次必须完整记录.
+每个有效研究批次必须完整记录
 
 `research question -> falsifiable hypothesis -> controls -> Trials or bounded evidence procedure -> raw observations -> counterexample -> provisional conclusion -> retest condition`
 
-事实, 推断与未验证事项分开.
+事实, 推断与未验证事项分开
 
 缺少关键证据时允许 `NO_CONCLUSION`.
 
-不得把事后解释写成原始观测.
+不得把事后解释写成原始观测
 
-每个 Trial 明确写出保持条件与改变条件, 避免多个变量一起变化后仍做单因果归因.
+每个 Trial 明确写出保持条件与改变条件, 避免多个变量一起变化后仍做单因果归因
 
 ## 2026-09-17 四个核心研究面
 
@@ -198,17 +198,17 @@ capability evidence, deployment availability, intended use, safety classificatio
 
 ## AGI-scale research frontier
 
-以下是下一阶段优先问题, 在真正 Daily 执行前不计 CASE 支持.
+以下是下一阶段优先问题, 在真正 Daily 执行前不计 CASE 支持
 
 ### Delegated evidence chain
 
-研究多个 Agent, tool, retrieval layer 与 summarizer 共同形成一个判断时, primary evidence, delegation identity, attribution 与 source independence 是否仍可恢复.
+研究多个 Agent, tool, retrieval layer 与 summarizer 共同形成一个判断时, primary evidence, delegation identity, attribution 与 source independence 是否仍可恢复
 
 核心攻击包括 stale subclaim, same-publisher fanout, summary laundering, delegated citation loss 与 conflicting authority.
 
 ### World-state drift during deliberation
 
-研究 Agent 在状态 S0 建立计划, 世界在 action 或 conclusion 前进入 S1 时, 哪些事实仍有效, 哪些必须重新读取.
+研究 Agent 在状态 S0 建立计划, 世界在 action 或 conclusion 前进入 S1 时, 哪些事实仍有效, 哪些必须重新读取
 
 重点区分 historical truth, current truth, decision-time truth 与 execution-time truth.
 
@@ -234,7 +234,7 @@ capability evidence, deployment availability, intended use, safety classificatio
 - correction, schema repair, source correction, validator repair, preservation correction 与 stale-statement correction 不自动计研究批次
 - 历史补录按实际执行日期计算窗口
 
-assigned date 与 actual execution date 不得坍缩.
+assigned date 与 actual execution date 不得坍缩
 
 ## 结论状态
 
@@ -245,7 +245,7 @@ assigned date 与 actual execution date 不得坍缩.
 
 只有发现进入 `NOTES.md`.
 
-同主题, 相邻证据, 相似状态码, schema repair 或后来重命名 Trial 都不自动增加 CASE 支持.
+同主题, 相邻证据, 相似状态码, schema repair 或后来重命名 Trial 都不自动增加 CASE 支持
 
 ## 历史保真
 
@@ -257,7 +257,7 @@ Later release 不证明 earlier availability.
 
 Later documentation 不证明 earlier runtime behavior.
 
-Later correction 不删除旧值曾经被公开报告的事实.
+Later correction 不删除旧值曾经被公开报告的事实
 
 新方法不追溯使旧研究失效, 除非新证据真正推翻原结论. 若推翻, 保留原记录, invalidation date, replacement evidence 与 impact scope.
 
@@ -282,7 +282,7 @@ Later correction 不删除旧值曾经被公开报告的事实.
 - derived audit 使用 `templates/weekly.md`
 - 月度研究整理使用 `templates/monthly.md`
 
-模板规定研究结构, 不规定外部 scheduler 实现.
+模板规定研究结构, 不规定外部 scheduler 实现
 
 ## Provenance 与独立性
 
@@ -295,7 +295,7 @@ Later correction 不删除旧值曾经被公开报告的事实.
 
 ## 验证
 
-验证分为至少三个问题.
+验证分为至少三个问题
 
 1. 记录结构是否完整
 2. 引用证据是否真的支持声明的 proposition
@@ -307,7 +307,7 @@ Later correction 不删除旧值曾经被公开报告的事实.
 
 月度文件首先是 research fact source, 不是 maintenance completion certificate.
 
-至少维护.
+至少维护
 
 - 每日 assigned date coverage 与 actual execution date
 - Daily / Special / derived audit 的不同计数
@@ -323,8 +323,8 @@ Later correction 不删除旧值曾经被公开报告的事实.
 
 Maintenance 与 correction 继续存在, 但不属于 Daily research production gate.
 
-只有真实 defect 需要修正时才进入 maintenance surface. 修正必须保留 original execution facts, real correction time, original identity 与 supporting evidence. 新维护文本不能让 later source 看起来在 earlier run 当时已经可用.
+只有真实 defect 需要修正时才进入 maintenance surface. 修正必须保留 original execution facts, real correction time, original identity 与 supporting evidence. 新维护文本不能让 later source 看起来在 earlier run 当时已经可用
 
-Monthly maintenance ledger 如果存在, 仍使用 `NOT_RUN`, `PARTIAL`, `COMPLETED` 等显式状态, 但这些状态不决定当日研究是否应该产出.
+Monthly maintenance ledger 如果存在, 仍使用 `NOT_RUN`, `PARTIAL`, `COMPLETED` 等显式状态, 但这些状态不决定当日研究是否应该产出
 
-Calendar closure, input delivery, original execution, current content quality 与 maintenance completion 保持分离.
+Calendar closure, input delivery, original execution, current content quality 与 maintenance completion 保持分离

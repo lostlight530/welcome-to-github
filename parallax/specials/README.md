@@ -1,6 +1,6 @@
 # 特殊专题
 
-特殊专题记录具有独立公共价值的事件核验.
+特殊专题记录具有独立公共价值的事件核验
 
 它们不替代 Daily, 不增加 assigned-date continuity, 也不因为事件重要或页面数量多就自动增加 CASE support 或 NOTES finding.
 
@@ -85,15 +85,15 @@ In particular, an incident publisher may establish its own incident chronology w
 
 ## Current research role
 
-Special 不再承担维护流水账角色.
+Special 不再承担维护流水账角色
 
-动态页面发生变化时, 后续研究应在新的 Daily 或新的 Special 中明确记录 current-state cut 与 relation, 而不是把一串维护日志无限追加在 index 文件里.
+动态页面发生变化时, 后续研究应在新的 Daily 或新的 Special 中明确记录 current-state cut 与 relation, 而不是把一串维护日志无限追加在 index 文件里
 
-历史 Special 正文继续作为 point-in-time evidence. 本索引只维护定位, identity 与当前研究关系.
+历史 Special 正文继续作为 point-in-time evidence. 本索引只维护定位, identity 与当前研究关系
 
 ## 下一阶段适用场景
 
-优先创建 Special 的情况包括.
+优先创建 Special 的情况包括
 
 - 突发公开 incident 暴露新的 evidence identity 或 current-state ambiguity
 - benchmark/evaluator 出现独立 correction, adjudication 或 version transition
@@ -112,4 +112,4 @@ Special 不再承担维护流水账角色.
 - Special 不自动升级 observation -> candidate -> finding
 - Special maintenance text 不计新的 batch 或 Trial
 
-长期 promotion 仍完全服从 `METHOD.md` 和 `CASES.md` 的真实证据门槛.
+长期 promotion 仍完全服从 `METHOD.md` 和 `CASES.md` 的真实证据门槛
