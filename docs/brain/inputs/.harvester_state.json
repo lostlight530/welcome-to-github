@@ -195,31 +195,31 @@
           "tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41"
         },
         "src/transformers/models/bert/modeling_bert.py": {
-          "blob_sha": "978469c39117218190fc8fe165cee10fd2e054ac",
-          "commit_sha": "a4609052430032ce013f16f13701d49009257660",
-          "content_hash": "98f1ea7d7cfb81557ae513db06287786dfd592cd4d064cea670aa28943b3b802",
+          "blob_sha": "d51df3862b21eaad7057b3bddf4bc2bb10b19cf3",
+          "commit_sha": "312d00aad03056da5ae56c1302b5db594b92e711",
+          "content_hash": "80504e1626988cebb6dfff682e894812a38eb94fb4b393079dfc89cf47ebb3a5",
           "entity_id": "external_doc_huggingface_transformers_src_transformers_models_bert_modeling_bert_py",
-          "observed_blob_sha": "978469c39117218190fc8fe165cee10fd2e054ac",
-          "observed_commit_sha": "a4609052430032ce013f16f13701d49009257660",
-          "observed_tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41",
-          "output": "current/transformer/huggingface_transformers/src__transformers__models__bert__modeling_bert.py__978469c39117__a46090524300.md",
-          "sha": "978469c39117218190fc8fe165cee10fd2e054ac",
-          "tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41"
+          "observed_blob_sha": "d51df3862b21eaad7057b3bddf4bc2bb10b19cf3",
+          "observed_commit_sha": "312d00aad03056da5ae56c1302b5db594b92e711",
+          "observed_tree_sha": "efca0d76967cb04dd0228c9cfc74c9a724fdf49a",
+          "output": "current/transformer/huggingface_transformers/src__transformers__models__bert__modeling_bert.py__d51df3862b21__312d00aad030.md",
+          "sha": "d51df3862b21eaad7057b3bddf4bc2bb10b19cf3",
+          "tree_sha": "efca0d76967cb04dd0228c9cfc74c9a724fdf49a"
         },
         "src/transformers/models/gpt2/modeling_gpt2.py": {
-          "blob_sha": "2479b04f47bd54f409bc8a605b517e29684a16cf",
-          "commit_sha": "a4609052430032ce013f16f13701d49009257660",
-          "content_hash": "301f098ae43b1aa30c731c8295bb152d69d3cb98dade1386cd8e5467816c6c29",
+          "blob_sha": "7db1523e3982f3ad4975d4afd58310882defd8b7",
+          "commit_sha": "312d00aad03056da5ae56c1302b5db594b92e711",
+          "content_hash": "44e9ba448d0e78a726b08e7e1f952175f28c7646772cfc855e7e43832c50122d",
           "entity_id": "external_doc_huggingface_transformers_src_transformers_models_gpt2_modeling_gpt2_py",
-          "observed_blob_sha": "2479b04f47bd54f409bc8a605b517e29684a16cf",
-          "observed_commit_sha": "a4609052430032ce013f16f13701d49009257660",
-          "observed_tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41",
-          "output": "current/transformer/huggingface_transformers/src__transformers__models__gpt2__modeling_gpt2.py__2479b04f47bd__a46090524300.md",
-          "sha": "2479b04f47bd54f409bc8a605b517e29684a16cf",
-          "tree_sha": "6e81879a3d71bbae49dce90312cd5fce41ea7b41"
+          "observed_blob_sha": "7db1523e3982f3ad4975d4afd58310882defd8b7",
+          "observed_commit_sha": "312d00aad03056da5ae56c1302b5db594b92e711",
+          "observed_tree_sha": "efca0d76967cb04dd0228c9cfc74c9a724fdf49a",
+          "output": "current/transformer/huggingface_transformers/src__transformers__models__gpt2__modeling_gpt2.py__7db1523e3982__312d00aad030.md",
+          "sha": "7db1523e3982f3ad4975d4afd58310882defd8b7",
+          "tree_sha": "efca0d76967cb04dd0228c9cfc74c9a724fdf49a"
         }
       },
-      "last_checked_at": "2026-12-28T08:55:56.276641+00:00"
+      "last_checked_at": "2026-12-30T02:28:40.067657+00:00"
     },
     "keras-team/keras-io": {
       "documents": {
@@ -354,52 +354,52 @@
           "tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5"
         },
         "doc/modules/ensemble.rst": {
-          "blob_sha": "6475a86fbdc773fef3b64e6bc41742325d4f5952",
-          "commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
-          "content_hash": "01fa26e465f23ace5198380051c730fc4dd4b717f77200fac3c57916e3494baf",
+          "blob_sha": "499a2ba9e1ebb8c64e586c91f7d49596f63836e1",
+          "commit_sha": "5339bb0965fddbb2d876ac25fd2688ac923c0417",
+          "content_hash": "415ac653162d0f892918d405011bc9ebca3045577cc6b527c16c3c40494ea560",
           "entity_id": "external_doc_scikit_learn_scikit_learn_doc_modules_ensemble_rst",
-          "observed_blob_sha": "6475a86fbdc773fef3b64e6bc41742325d4f5952",
-          "observed_commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
-          "observed_tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5",
-          "output": "current/machine-learning/scikit_learn_scikit_learn/doc__modules__ensemble.rst__6475a86fbdc7__d7914e80432c.md",
-          "sha": "6475a86fbdc773fef3b64e6bc41742325d4f5952",
-          "tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5"
+          "observed_blob_sha": "499a2ba9e1ebb8c64e586c91f7d49596f63836e1",
+          "observed_commit_sha": "5339bb0965fddbb2d876ac25fd2688ac923c0417",
+          "observed_tree_sha": "0d0ef0dbdfc1e243448619757cb9a8cd03fc817d",
+          "output": "current/machine-learning/scikit_learn_scikit_learn/doc__modules__ensemble.rst__499a2ba9e1eb__5339bb0965fd.md",
+          "sha": "499a2ba9e1ebb8c64e586c91f7d49596f63836e1",
+          "tree_sha": "0d0ef0dbdfc1e243448619757cb9a8cd03fc817d"
         },
         "doc/modules/linear_model.rst": {
-          "blob_sha": "edcc490fd5f250328164de80a2b774de94945711",
-          "commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
-          "content_hash": "ca9da8effa927346e7333ebcc08b284a7e05cf594add568acf31ed563a2a369b",
+          "blob_sha": "b78301f022cb6bea5507cc3dc85470fbf4475a4f",
+          "commit_sha": "5339bb0965fddbb2d876ac25fd2688ac923c0417",
+          "content_hash": "4e009b1c83306c0ebbd812d7c1f23645e56ba4c970ca9f6b5dc84c83cd1eebd7",
           "entity_id": "external_doc_scikit_learn_scikit_learn_doc_modules_linear_model_rst",
-          "observed_blob_sha": "edcc490fd5f250328164de80a2b774de94945711",
-          "observed_commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
-          "observed_tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5",
-          "output": "current/machine-learning/scikit_learn_scikit_learn/doc__modules__linear_model.rst__edcc490fd5f2__d7914e80432c.md",
-          "sha": "edcc490fd5f250328164de80a2b774de94945711",
-          "tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5"
+          "observed_blob_sha": "b78301f022cb6bea5507cc3dc85470fbf4475a4f",
+          "observed_commit_sha": "5339bb0965fddbb2d876ac25fd2688ac923c0417",
+          "observed_tree_sha": "0d0ef0dbdfc1e243448619757cb9a8cd03fc817d",
+          "output": "current/machine-learning/scikit_learn_scikit_learn/doc__modules__linear_model.rst__b78301f022cb__5339bb0965fd.md",
+          "sha": "b78301f022cb6bea5507cc3dc85470fbf4475a4f",
+          "tree_sha": "0d0ef0dbdfc1e243448619757cb9a8cd03fc817d"
         },
         "doc/modules/model_evaluation.rst": {
-          "blob_sha": "d3a0fce5d1f8345251e8c68bc75d088ae74c78e6",
-          "commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
-          "content_hash": "fd68b880c943a9db73933caf2818bc8d986b03331f8cd9de78af2d9c637f43f5",
+          "blob_sha": "742c3bf6413a51795d811635f3cd465688124967",
+          "commit_sha": "5339bb0965fddbb2d876ac25fd2688ac923c0417",
+          "content_hash": "bde500a2e5469a88f1e12ea554e75904c1390581aacd327671b31ece11e9ce1c",
           "entity_id": "external_doc_scikit_learn_scikit_learn_doc_modules_model_evaluation_rst",
-          "observed_blob_sha": "d3a0fce5d1f8345251e8c68bc75d088ae74c78e6",
-          "observed_commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
-          "observed_tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5",
-          "output": "current/machine-learning/scikit_learn_scikit_learn/doc__modules__model_evaluation.rst__d3a0fce5d1f8__d7914e80432c.md",
-          "sha": "d3a0fce5d1f8345251e8c68bc75d088ae74c78e6",
-          "tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5"
+          "observed_blob_sha": "742c3bf6413a51795d811635f3cd465688124967",
+          "observed_commit_sha": "5339bb0965fddbb2d876ac25fd2688ac923c0417",
+          "observed_tree_sha": "0d0ef0dbdfc1e243448619757cb9a8cd03fc817d",
+          "output": "current/machine-learning/scikit_learn_scikit_learn/doc__modules__model_evaluation.rst__742c3bf6413a__5339bb0965fd.md",
+          "sha": "742c3bf6413a51795d811635f3cd465688124967",
+          "tree_sha": "0d0ef0dbdfc1e243448619757cb9a8cd03fc817d"
         },
         "sklearn/ensemble/_forest.py": {
-          "blob_sha": "829053dc5fe3bd670e55eada3c62f02426f30fac",
-          "commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
-          "content_hash": "37915b70141c422d6674c6594e2764dc371cba9d61412d23339aca1080ff6c95",
+          "blob_sha": "44e38c146db7c88de0b3072fdd9edb924ef45d4b",
+          "commit_sha": "5339bb0965fddbb2d876ac25fd2688ac923c0417",
+          "content_hash": "cd489143688dd4c0efd325c8ae3864d3ed538219c1d108784399ded93597cd8b",
           "entity_id": "external_doc_scikit_learn_scikit_learn_sklearn_ensemble_forest_py",
-          "observed_blob_sha": "829053dc5fe3bd670e55eada3c62f02426f30fac",
-          "observed_commit_sha": "d7914e80432c3d0ae44911ab67b4aeb0e3c2d391",
-          "observed_tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5",
-          "output": "current/machine-learning/scikit_learn_scikit_learn/sklearn__ensemble___forest.py__829053dc5fe3__d7914e80432c.md",
-          "sha": "829053dc5fe3bd670e55eada3c62f02426f30fac",
-          "tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5"
+          "observed_blob_sha": "44e38c146db7c88de0b3072fdd9edb924ef45d4b",
+          "observed_commit_sha": "5339bb0965fddbb2d876ac25fd2688ac923c0417",
+          "observed_tree_sha": "0d0ef0dbdfc1e243448619757cb9a8cd03fc817d",
+          "output": "current/machine-learning/scikit_learn_scikit_learn/sklearn__ensemble___forest.py__44e38c146db7__5339bb0965fd.md",
+          "sha": "44e38c146db7c88de0b3072fdd9edb924ef45d4b",
+          "tree_sha": "0d0ef0dbdfc1e243448619757cb9a8cd03fc817d"
         },
         "sklearn/linear_model/_logistic.py": {
           "blob_sha": "3ce43a62b0341b9abeea255adcf1c87e3367851a",
@@ -414,7 +414,7 @@
           "tree_sha": "404f85cc91da07fe56c672bae7240ba99e5639b5"
         }
       },
-      "last_checked_at": "2026-12-28T08:55:53.520972+00:00"
+      "last_checked_at": "2026-12-30T02:28:36.428797+00:00"
     },
     "zai-org/GLM-5": {
       "documents": {
