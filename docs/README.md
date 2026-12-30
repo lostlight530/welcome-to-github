@@ -11,7 +11,7 @@ This directory contains distinct long-lived documentation surfaces, including cu
 - [Brain documentation](brain/README.md) — repository-native knowledge lifecycle, ledger/index separation, schema, and operational entry points. Treat current implementation and workflow files as the authority for executable behavior.
 
 - [Historical system-state report](../AGI/observation-history/phase-01/history/observations/system-state.md) — a preserved July 2026 report, not a current runtime status, trust measurement or live evidence.
-- [Historical graph snapshot](brain/knowledge/snapshot.json) — contains its own February 2026 timestamp; not the current canonical JSONL ledger or reconstructed SQLite index.
+- [Historical graph snapshot](../AGI/observation-history/phase-01/history/knowledge/snapshot.json) — contains the recorded timestamp `2026-02-23T03:24:01.075869` (Git Blob `7eeef5752c09bdf64d5bfbde5eb2bb5013d0ca8a` at the reviewed main); not the current canonical JSONL ledger or reconstructed SQLite index.
 
 ## Public Pages presentation evidence
 
