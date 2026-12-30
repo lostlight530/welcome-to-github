@@ -15,6 +15,7 @@ This directory contains distinct long-lived documentation surfaces, including cu
 
 ## Public Pages presentation evidence
 
+- [Current public-surface maintenance guide](public-surface/README.md) — distinguishes the root research portal from the Yearbook, identifies maintained source paths and deployment validation boundaries; the dated review below is historical evidence, not the current maintenance contract
 - [Welcome new/old public-page navigation reconciliation (2026-11-13)](public-surface/2026-11-13-welcome-navigation-evidence.md) — dated links, source boundaries, validation method and explicit unverified online behavior.
 
 ## Preserved project history
