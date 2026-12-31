@@ -73,4 +73,19 @@ The early months do not inherit the later formal cadence. October/November indep
 
 The February–November table above retains its original cut. The [December continuation](INDEX.md#december-navigation--2026-12-31-as_of) routes to the existing A1/A2 and D-series owners. Horizon retains 368 Daily, 52 Weekly (W27–W52) and 10 Monthly (July–November) dated paths; Parallax retains 164 dated Daily artifacts from July21 through December31. W53 and December monthly closure remain OPEN, not FINAL
 
-2026-12-31 retrospective local structural run of [the existing checker](../horizon-cortex/check.py) (last changed September 2, `846f448e`) across all 430 dated Horizon records, excluding samples: before this repair, 46/430 (148 diagnostics) failed. December30 documentary fields are clarified in place with original PR/blob references; the December set now passes 62/62. Historical unresolved structural diagnostics remain 45/430 (145 diagnostics): September 2 files / 2 diagnostics, October 19 / 48, November 13 / 53, and Weekly 11 / 42. The aggregate checker remains nonzero; the later readback does not establish which original checks ran or validate factual claims. No reconstructed execution or retroactive acceptance is inferred
+2026-12-31 retrospective local structural run of [the existing checker](../horizon-cortex/check.py) (last changed September 2, `846f448e`) across all 430 dated Horizon records, excluding samples: before this repair, 46/430 (148 diagnostics) failed. December30 documentary fields are clarified in place with original PR/blob references; the December Daily set now passes 62/62 and December Weekly W49–W52 separately passes 8/8. Historical unresolved structural diagnostics remain 45/430 (145 diagnostics): September 2 files / 2 diagnostics, October 19 / 48, November 13 / 53, and Weekly 11 / 42. The aggregate checker remains nonzero; the later readback does not establish which original checks ran or validate factual claims. No reconstructed execution or retroactive acceptance is inferred
+
+### Retained artifact inventory by logical month
+
+Counts below identify retained paths only. Weekly/derived period records are grouped once by ISO week or review-window end date, not by PR delivery date. The diagnostics pairs are failed files / checker messages after the December 30 clarification; they are not original execution results. Every dated Parallax record is referenced in its respective monthly index; derived audits need not be independent experiments. February–June applicable machine evidence remains in the earlier table; named research cadence had not started
+
+| Month | Native Daily paths | Native Weekly paths | Native Monthly paths | Parallax Daily / monthly index / special / derived audit | Independent A1/A2 dated paths | Daily diagnostics | Weekly diagnostics |
+| --- | ---: | ---: | ---: | --- | --- | --- | --- |
+| 07 | 62 | 8 | 2 | 11 / 1 / 6 / 1 | N/A | 0/0 | 0/0 |
+| 08 | 62 | 10 | 2 | 31 / 1 / 9 / 5 | N/A | 0/0 | 1/1 |
+| 09 | 60 | 8 | 2 | 30 / 1 / 6 / 1 | Monthly A1/A2 pair | 2/2 | 5/25 |
+| 10 | 62 | 8 | 2 | 31 / 1 / 5 / 1 | 10/9 | 19/48 | 4/14 |
+| 11 | 60 | 10 | 2 | 30 / 1 / 4 / 1 | 29/29 | 13/53 | 1/2 |
+| 12 | 62 | 8 | 0 (OPEN) | 31 / 1 / 0 / 1 | 31/31 | 0/0 | 0/0 |
+
+October dates lacking a separate retained canonical record (A1: 22 and 29; A2: 22, 29 and 30 within October20–31) are not proof of unexecuted reviews. See [October27 reconciliation](2026-10/2026-10-27-a1-a2-coverage-reconciliation.md) and [period receipt correction](01-corrections-and-errata/2026-11-30--periodic-delivery-and-cutoff--reconciliation.md) for original, successor and missing-receipt distinctions. November dated originals start Nov02; the Nov01 successor belongs to October31. December's D30 retained 60 original A1/A2 paths/blobs through Dec30, with the Dec31 original pair linked separately in the December continuation. Neither artifact count nor diagnostic clearance amounts to natural-month or scientific acceptance
