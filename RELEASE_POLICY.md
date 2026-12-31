@@ -22,11 +22,11 @@ For current repository truth, follow the repository's native implementation, evi
 
 The repository has a public Zenodo software publication dated **2026-09-16**.
 
-- DOI: `10.5281/zenodo.22790907`
-- DOI resolver: `https://doi.org/10.5281/zenodo.22790907`
+- Software-family concept DOI: `10.5281/zenodo.22790907`
+- Concept DOI resolver: `https://doi.org/10.5281/zenodo.22790907`
 - Code repository: `https://github.com/lostlight530/welcome-to-github`
 
-This DOI is an archival publication identifier, not a moving identifier for every later `main` revision. Later repository changes must not be represented as part of the archived publication unless a new archival release explicitly includes them.
+The concept DOI identifies this software family; the specific initial archive uses the version DOI listed in the lineage below. Neither is a moving identifier for every later `main` revision. Later repository changes must not be represented as part of the archived publication unless a new archival release explicitly includes them.
 
 A future archived release should preserve this record as point-in-time publication history and use its own confirmed release metadata. DOI presence, citation metadata, or archival availability does not by itself establish runtime execution, scientific validity, or reproduction.
 
@@ -79,3 +79,17 @@ The November 10 archived repository snapshot is `v2026.11-ten-day-evidence-check
 - Software-family concept DOI: [10.5281/zenodo.22790907](https://doi.org/10.5281/zenodo.22790907)
 
 The Zenodo version record identifies the exact GitHub tag as its source reference. This is an immutable 2026-11-10 snapshot; subsequent changes on `main` are not part of this archive. The concept DOI remains the software-family identifier and is intentionally distinct from the version DOI.
+
+## Additional verified archived checkpoints — 2026-12-31 metadata readback
+
+The [DataCite family record](https://api.datacite.org/dois/10.5281/zenodo.22790907) lists ten `HasVersion` relationships as of this metadata readback. The five exact version DOIs already recorded above remain unchanged; these are the other five. Each additional DataCite version record reports `IsVersionOf` the concept DOI and an `IsSupplementTo` URL for the matching GitHub tag. The GitHub release date/time and direct tag commit were independently retrieved, and the DOI's issued date is listed separately from GitHub publication time.
+
+| GitHub release / tag | DataCite issued date | GitHub `published_at` (UTC) | Tagged source commit | Version DOI |
+| --- | --- | --- | --- | --- |
+| [`v2026.10-30-evidence-snapshot`](https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.10-30-evidence-snapshot) | 2026-10-30 | `2026-10-30T15:44:08Z` | [`28cfc63d48efea1422e2ec6ab2a973b3df46db9f`](https://github.com/lostlight530/welcome-to-github/commit/28cfc63d48efea1422e2ec6ab2a973b3df46db9f) | [`10.5281/zenodo.23811380`](https://doi.org/10.5281/zenodo.23811380) |
+| [`v2026.11-twenty-day-evidence-checkpoint`](https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.11-twenty-day-evidence-checkpoint) | 2026-11-20 | `2026-11-20T04:55:43Z` | [`e7de8e59c3bca4a80ec23e3826de50e444d1ea8c`](https://github.com/lostlight530/welcome-to-github/commit/e7de8e59c3bca4a80ec23e3826de50e444d1ea8c) | [`10.5281/zenodo.24387218`](https://doi.org/10.5281/zenodo.24387218) |
+| [`v2026.11-30-evidence-checkpoint`](https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.11-30-evidence-checkpoint) | 2026-11-30 | `2026-11-30T12:15:56Z` | [`3850c173773e297ec4c7f4353486b88b076cc395`](https://github.com/lostlight530/welcome-to-github/commit/3850c173773e297ec4c7f4353486b88b076cc395) | [`10.5281/zenodo.24683532`](https://doi.org/10.5281/zenodo.24683532) |
+| [`v2026.12-10-d10-as-of-evidence-checkpoint`](https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint) | 2026-12-10 | `2026-12-10T07:51:30Z` | [`6e4632c552d723acf612beb883de2347022caf89`](https://github.com/lostlight530/welcome-to-github/commit/6e4632c552d723acf612beb883de2347022caf89) | [`10.5281/zenodo.25039128`](https://doi.org/10.5281/zenodo.25039128) |
+| [`v2026.12-20-d20-as-of-evidence-checkpoint`](https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.12-20-d20-as-of-evidence-checkpoint) | 2026-12-20 | `2026-12-20T06:06:29Z` | [`b8b67fcb58b37d77750473489ce098e710f1e4bd`](https://github.com/lostlight530/welcome-to-github/commit/b8b67fcb58b37d77750473489ce098e710f1e4bd) | [`10.5281/zenodo.25440816`](https://doi.org/10.5281/zenodo.25440816) |
+
+This is a metadata/reference reconciliation of existing records, not a new publication, archive-byte checksum verification, runtime replay, natural-month or annual close. The last listed release is the December 20 as-of evidence checkpoint. `CITATION.cff` and CodeMeta continue to identify the family DOI and the original September 16 baseline date. Refer to the version DOI and its tagged source commit for the corresponding archived snapshot.
