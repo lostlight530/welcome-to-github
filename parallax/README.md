@@ -42,6 +42,12 @@ Parallax 是长期自主系统的 evidence identity、判断稳定性与反例�
 - The [December 2026 research view](records/2026-12.md) retains its own evidence baseline and original cutoff
 - January uses the [current month view](records/2027-01.md) and Special paths only when actual evidence permits; W53 keeps the full ISO week from Dec28 to Jan03 and its original as-of audit remains unchanged
 
+### Evidence retention / 证据保管路径
+
+- Daily records may retain the actual source locator, runnable control, selected machine-readable rows and original stdout in the dated Markdown body, or point to separately retained evidence and producer/verifier files when available. A directory is not an execution denominator.
+- The [Nov29 weak-validator JSON](evidence/2026-11-29-weak-validator.json) is a separately retained original output, with the [owning Daily](records/2026-11/2026-11-29.md) and [producer source](tools/research_weak_validator_2026_11_29.py). The separate evidence directory is not required to have a new file for every date.
+- The [Jan1 actual control](records/2027-01/2027-01-01.md) retains its code and raw machine rows in its own body; no duplicate JSON, replay, external occurrence, or independent-verifier credit is implied. Missing original bytes remain explicitly unknown.
+
 ## 当前入口
 
 - 当前 Daily：[2027-01-01｜文本排序规则等价不等于证据字节身份](records/2027-01/2027-01-01.md)
