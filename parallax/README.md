@@ -10,6 +10,7 @@ Parallax 是长期自主系统的 evidence identity、判断稳定性与反例�
 - 当前专题研究批次: 191
 - 当前专题独立执行日期窗口: 156
 - 最新每日归属日期: 2026-12-31
+- 周期审计: 11
 
 - [Latest Daily](records/2026-12/2026-12-31.md) — NULL 集合成员与否定谓词的证据边界
 - 31 dated December artifacts: 30 dated Daily units plus Dec27 reconstruction, original execution UNKNOWN; December OPEN; independent replication NOT_EXECUTED
@@ -20,6 +21,7 @@ Parallax 是长期自主系统的 evidence identity、判断稳定性与反例�
 
 - 当前 Daily：[2026-12-31｜NULL 集合成员与否定谓词的证据边界](records/2026-12/2026-12-31.md)
 - [12 月月度事实源](records/2026-12.md)：31 份日期化记录，30 个 Daily 研究主题加一份 12/27 RECONSTRUCTION，原执行 UNKNOWN，月份 OPEN，独立窗口另行核验
+- [W53 2026 年内派生审查](audits/2026-W53.md)：4/7自然周，Jan01–03 NOT_DUE，不增加实验或独立窗口
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
 当前指向只表示回读基线中留存，与原文执行和结论分开；其他依据见以下保留的历史入口与计数快照
@@ -204,7 +206,7 @@ These are structural artifact/date counts, not independent scientific replicatio
 - 当前观察案例: 0
 - 当前候选案例: 0
 - 当前长期结论: 5
-- 周期审计: 10
+- 原截点周期审计: 10
 - 最新周期审计: [2026-W49 · 2026-11-30 至 2026-12-06](audits/2026-W49.md)；W44 的历史 as-of 仍见[周期审计索引](audits/README.md)
 - 历史保留快照 / 月度事实源（截至 2026-12-09）: [2026-12，12/01–09 日期化记录，月份 OPEN](https://github.com/lostlight530/welcome-to-github/blob/e136274094220bb0a88f6e810f05ae1595186695/parallax/records/2026-12.md)
 
