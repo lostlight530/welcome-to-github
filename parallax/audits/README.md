@@ -6,6 +6,10 @@
 
 从当前研究合同开始, `audit exists` 与 `research is valid` 明确分离.
 
+## 2026-12-31 AS_OF
+
+[W53 2026 segment](2026-W53.md): four arrived days, 4/7 full natural week; January NOT_DUE, Dec31 partial; 11 actual derived audit files; no retroactive W50–52 audit or research credit
+
 ## 已有审计索引
 
 | 周期 | 审计日期 | 每日专题 | 特殊专题 | 研究批次 | 执行窗口 | 审计 |
