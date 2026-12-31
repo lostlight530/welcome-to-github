@@ -11,6 +11,7 @@ Record Provenance: HUMAN_AUTHORIZED_SUBSTITUTE
 Task Status: BOUNDED_ORIENTATION_COMPLETE
 Current Path Status: REVIEW_CANDIDATE
 Source Identity: accepted same-day upstream observation and CPython 3.12.16
+Source Authority For Claim: fixed implementation and direct local bounded behavior only
 Evidence Class: DOCUMENTED_IMPLEMENTATION_AND_BOUNDED_SYNTHETIC_FIXTURE
 Independent Verification: NOT_EXECUTED_AS_INDEPENDENT_THIRD_PARTY
 Host Applicability: RESEARCH_ONLY_NOT_TESTED_ON_HOST
@@ -21,7 +22,11 @@ Source main: 79afa61f74a09348e95ab35e4e31d78e7eea2b70
 Source tree: 89bcad9ed05ecdb8ff10b2fd52e32199e8d5c7a4
 
 ## INPUT_RECORD
+Input: [2026-12-30-H1-signal-observe.md](https://github.com/lostlight530/welcome-to-github/blob/79afa61f74a09348e95ab35e4e31d78e7eea2b70/horizon-cortex/2026-12-30-H1-signal-observe.md)
 [Accepted original #1303](https://github.com/lostlight530/welcome-to-github/pull/1303); exact head `e4cba522bbab1db9fc249ee1d21a329af8ba76d6`, merge and readback main `79afa61f74a09348e95ab35e4e31d78e7eea2b70`, upstream source blob `e3abe7b26b2535234229f5022ef6d09e61d81dc2`, actual readback 2026-12-29T16:04:41.247Z, exact body matched. Downstream control executed only after readback.
+
+## SIGNAL_CLASSIFICATION
+Context binding and shared mutable-object behavior in a bounded local control; not host isolation evidence
 
 ## ORIENTATION_NOTES
 Copied bindings can still reference the same mutable list; the child mutates the inherited object first and then rebinds its ContextVar.
@@ -58,3 +63,7 @@ Identify real effect identity and independent state or receipt authority before 
 ## BOUNDARY_CHECK
 Boundary Violation: NO
 Local CPython control only. No production task, external effect, authority or scientific acceptance established
+
+## Forward structural clarification — 2026-12-31
+
+The originally merged body ([PR #1304](https://github.com/lostlight530/welcome-to-github/pull/1304), head `70d37f33b159f5cdc56759b0082daabbf56e5938`, [original record](https://github.com/lostlight530/welcome-to-github/blob/b83de36c507cb25556bacbbf8091327a38ef351a/horizon-cortex/2026-12-30-H2-horizon-orient.md) at blob `e29c3ecff37e7ea1999e9fbb61da72c5c3816c35`) retains its original execution and readback identity. This 2026-12-31 UTC / 2026-12-31 Asia/Shanghai maintenance clarification makes existing evidence fields explicit for the structural checker; no new experiment, original acceptance or changed runtime result is claimed. Historical consumers citing the original blob continue to refer to that version.
