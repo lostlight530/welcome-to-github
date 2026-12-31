@@ -8,10 +8,11 @@ Special 的作用是把真实公共事件映射成可证伪研究问题, 并保�
 
 ## 当前计数
 
-- 特殊专题: 30
-- 当前最新特殊专题事件日期: 2026-11-25
-- 2026-07 through 2026-11-27 event-month inventory: July 6, August 9, September 6, October 5, November 4; total 30
-- 13 retrospective Specials added in the current proposal, all actually verified 2026-11-27 Asia/Shanghai and sharing the November 27 Daily execution window
+- 特殊专题: 35
+- 当前最新特殊专题事件日期: 2026-12-30（第二项关联公告延至 12/31 UTC）
+- 2026-07 through 2026-12-31 current event-month inventory: July 6, August 9, September 6, October 5, November 4, December 5; total 35
+- December 5 retrospective public-source Specials verified on 2026-12-31, sharing the existing Daily window; six official incident pages from three publishers, not six independent dossiers or new Trials
+- Historical November 27 proposal: 13 retrospective Specials added, all actually verified 2026-11-27 Asia/Shanghai and sharing the November 27 Daily execution window
 - 2026-09-01 至 2026-09-20: 4 个新 Special
 - 4 个 September Special 均在 2026-09-20 完成实际核验, 与当日 Daily 共享 execution window
 - September Special 只增加 reality-mapping research batches, 不承担 Daily continuity, 不自动增加 CASE support
@@ -51,6 +52,11 @@ Special 的作用是把真实公共事件映射成可证伪研究问题, 并保�
 | 2026-11-19 | PX-S-20261119-P04 | P-04 | 2026-11-27 | retrospective source mapping, zero CASE support | [GitHub 会话续期缺陷与授权状态漂移](2026-11/2026-11-19-github-session-renewal.md) |
 | 2026-11-25 | PX-S-20261125-P04 | P-04 | 2026-11-27 | retrospective source mapping, zero CASE support | [Git LFS 自动重试与对象完整性](2026-11/2026-11-25-github-lfs-retry-object.md) |
 
+| 2026-12-04 | PX-S-20261204-P04 | P-04 | 2026-12-31 | retrospective Codex Cloud task ID / start attempt / resume attempt / task state, zero CASE support | [Codex Cloud 启动与恢复的任务身份](2026-12/2026-12-04-openai-codex-cloud-start-resume.md) |
+| 2026-12-15 | PX-S-20261215-P03 | P-03 | 2026-12-31 | retrospective installed skill ID / instruction revision / load event / effective context, zero CASE support | [私有 Skills 安装与指令实际加载的证据](2026-12/2026-12-15-openai-private-skill-load.md) |
+| 2026-12-18 | PX-S-20261218-P04 | P-04 | 2026-12-31 | retrospective event ID / delivery attempt / event visibility / receipt watermark / derived review, zero CASE support | [跨产品事件延迟与时间水位的证据身份](2026-12/2026-12-18-openai-delayed-event-delivery.md) |
+| 2026-12-27 | PX-S-20261227-P04 | P-04 | 2026-12-31 | retrospective cloud session ID / project thread / file path / object digest / custody revision, zero CASE support | [Claude 云会话恢复与文件保管身份](2026-12/2026-12-27-claude-cloud-session-file-custody.md) |
+| 2026-12-30 | PX-S-20261230-P04 | P-04 | 2026-12-31 | retrospective runner group config revision / backfill / update event / queue partition / job assignment, zero CASE support | [Runner group 回填与后续运行排队的证据谱系](2026-12/2026-12-30-github-runner-backfill-queue.md) |
 
 ## Corpus reading guide / 历史专题证据谱系（2026-12-30）
 
