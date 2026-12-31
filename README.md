@@ -1,9 +1,8 @@
-# lostlight530 | GitHub Repository
+# lostlight530 | Agent Systems Research Software
 
-> **Current bilingual reading guide / 当前双语阅读指引（2026-11-13）**  
-> **中文**：当前主页与独立 Yearbook 页面是两种展示入口，旧系统记录属于考古史料；每项能力依当前代码和来源核对；这是一项根目录说明校准，不代表执行新任务或更改私有生产者 SOP  
-> **English**: The current landing page and separate Yearbook are distinct presentation surfaces; legacy history belongs to archaeology and each capability must be checked against current code and sources. This root-document calibration does not execute a new task or publish private producer SOPs
+本仓是 lostlight530 的公开研究入口，连接 Agent 系统、知识生命周期、科研基础设施与长期技术观测。当前研究依据各独立仓库的实现和证据；较早的 Edge AI 技术探索涵盖 Python、Google Vertex AI、MediaPipe 和 Huawei Ascend，保留在年度回顾和数字考古中
 
+This is lostlight530's public research entry point for agent systems, knowledge lifecycles, research infrastructure, and long-horizon technical observation. Earlier edge-AI exploration included Python, Google Vertex AI, MediaPipe, and Huawei Ascend, and remains part of the Yearbook and digital archaeology
 
 This repository is the current GitHub entry point. The earlier presentation remains available as an attached yearbook.
 
@@ -15,9 +14,7 @@ This repository is the current GitHub entry point. The earlier presentation rema
 
 > **"Small and Stable; Quiet and Pragmatic."**
 
-Welcome to the digital portal of lostlight, an Edge AI practitioner focusing on Python, Google Vertex AI, MediaPipe, and the Huawei Ascend ecosystems.
-
-My current public work connects edge-first engineering, agent systems, scientific evidence, research infrastructure, and long-horizon technical observation. The repositories below are maintained as independent projects: each keeps its own implementation, evidence boundaries, documentation, and publication identity.
+I am a student developer working across agent systems, reproducible AI evaluation, and open data. The projects below retain their own implementation, evidence, documentation, and publication identities
 
 ## 2025–2026 Yearbook
 
@@ -27,13 +24,13 @@ The earlier presentation surface remains available at:
 
 The GitHub repository remains the current entry point. The yearbook is an attached presentation surface, while repository workflows and research systems continue to run separately.
 
-### Research portfolio identities / 研究体系的不同身份
+## Research portfolio identities / 研究体系的不同身份
 
-**中文**：下表只列原始十仓科研／软件体系及各自归档身份；另有独立的 [Research Software Identity Audit](https://github.com/lostlight530/research-software-identity-audit)（冻结 RS01–RS10 研究合同的控制仓，不是 RS11）和 [Life Science Ecosystem Lab](https://github.com/lostlight530/life-science-ecosystem-lab)（独立生科软件资产及实验性 Framework）；它们不能加入原始十仓统计分母，也不能把各自版本 DOI 合并成一个归档对象
+**中文**：下表只列原始十仓科研／软件体系及各自归档身份；另有独立的 [Research Software Identity Audit](https://github.com/lostlight530/research-software-identity-audit)（冻结 RS01–RS10 研究合同的控制仓，不是 RS11）、[Life Science Ecosystem Lab](https://github.com/lostlight530/life-science-ecosystem-lab)（独立生科软件资产及实验性 Framework）、[Assets Knowhere](https://github.com/lostlight530/assets-knowwhere)（知识资产基础设施与 Knowhere 专项研究）和 [Orbis Organizations](https://github.com/lostlight530/orbis-organizations)（软件生态演化与 Agent 执行溯源、运行时验证）；四仓均不加入原始十仓统计分母
 
-**English**: The table covers the original ten independent software/research repositories. Two separate projects, [Research Software Identity Audit](https://github.com/lostlight530/research-software-identity-audit) (the fixed RS01–RS10 study's control repository, not RS11) and [Life Science Ecosystem Lab](https://github.com/lostlight530/life-science-ecosystem-lab) (independent life-science assets and an experimental framework), are not additional samples in the original ten-object denominator. Their DOIs retain independent publication identities
+**English**: The table covers the original ten independent software/research repositories. Four separate projects, [Research Software Identity Audit](https://github.com/lostlight530/research-software-identity-audit) (the fixed RS01–RS10 study's control repository, not RS11), [Life Science Ecosystem Lab](https://github.com/lostlight530/life-science-ecosystem-lab) (independent life-science assets and an experimental framework), [Assets Knowhere](https://github.com/lostlight530/assets-knowwhere) (knowledge asset infrastructure and Knowhere research), and [Orbis Organizations](https://github.com/lostlight530/orbis-organizations) (software ecosystem evolution and agent execution provenance and runtime verification), are not additional samples in the original ten-object denominator
 
-## Public Research and Software Map
+## Original Ten-Repository Research and Software Map
 
 | Repository | Public role | Software-family concept DOI | Archived GitHub release / recorded version DOI |
 |---|---|---|---|
@@ -48,7 +45,7 @@ The GitHub repository remains the current entry point. The yearbook is an attach
 | [agentic-frontier-observatory](https://github.com/lostlight530/agentic-frontier-observatory) | Global agentic-systems observatory covering protocols, runtimes, evaluation, safety, governance, and ecosystems | [10.5281/zenodo.22791334](https://doi.org/10.5281/zenodo.22791334) | [v2026.11-ten-day-evidence-checkpoint](https://github.com/lostlight530/agentic-frontier-observatory/releases/tag/v2026.11-ten-day-evidence-checkpoint) · [Version DOI](https://doi.org/10.5281/zenodo.24112468) |
 | [china-agentic-observatory](https://github.com/lostlight530/china-agentic-observatory) | China-focused observatory covering policy, standards, infrastructure, industry, evaluation, and lifecycle governance | [10.5281/zenodo.22791309](https://doi.org/10.5281/zenodo.22791309) | [v2026.11-ten-day-evidence-checkpoint](https://github.com/lostlight530/china-agentic-observatory/releases/tag/v2026.11-ten-day-evidence-checkpoint) · [Version DOI](https://doi.org/10.5281/zenodo.24112469) |
 
-The concept DOI identifies each software family; the version DOI identifies the exact archived checkpoint. Neither replaces the evolving state of the repository's current `main` branch.
+The table links the software-family concept DOI and a recorded November checkpoint for each repository. For this repository's complete verified version lineage, see [Release and Archival Policy](RELEASE_POLICY.md).
 
 ## 2026 Public Milestones
 
@@ -62,19 +59,17 @@ The current public repository record supports a few durable portfolio-level mile
 
 These are statements about public repository and publication records. They are not claims of universal scientific validation, product certification, or external adoption.
 
-## Repository-Native Guides
+## Repository-Native Guides / 本仓原生入口
 
-- [Documentation index](./docs/README.md) — current knowledge-lifecycle documentation and preserved-history navigation.
-- [Welcome public Pages navigation evidence (2026-11-13)](./docs/public-surface/2026-11-13-welcome-navigation-evidence.md) — P1–P3 route corrections, offline verification and unresolved external checks.
-The repository itself has several public layers with different roles:
+| Area / 区域 | Guide / 入口 |
+| --- | --- |
+| Public presentation / 前端展示 | [Public Pages maintenance](docs/public-surface/README.md) · [Dated navigation evidence](docs/public-surface/2026-11-13-welcome-navigation-evidence.md) |
+| GitHub infrastructure / 基础维护 | [Governance](governance/README.md) · [Security](SECURITY.md) · [Native lifecycle workflow](.github/workflows/nexus-life-cycle.yml) |
+| Open research / 开放科研 | [Open Research](OPEN_RESEARCH.md) · [Research Template](RESEARCH_TEMPLATE.md) · [Citation](CITATION.cff) · [Release Policy](RELEASE_POLICY.md) |
+| Native knowledge and research / 原生知识与科研 | [Documentation](docs/README.md) · [Brain lifecycle](docs/brain/README.md) · [Horizon](horizon-cortex/README.md) · [Horizon evidence policy](horizon-cortex/EVIDENCE_POLICY.md) · [Parallax](parallax/README.md) |
+| Historical research and audits / 历史与审计 | [Historical audits](historical-audits/INDEX.md) · [Research and maintenance history](historical-audits/RESEARCH_MAINTENANCE_HISTORY_INDEX.md) · [Digital archaeology](docs/archaeology/ARCHAEOLOGY_INDEX.md) |
 
-- [`horizon-cortex/README.md`](./horizon-cortex/README.md) — durable guide to the Horizon external-signal/evidence research surface and its boundary from NEXUS, Parallax, and maintenance.
-- [`horizon-cortex/EVIDENCE_POLICY.md`](./horizon-cortex/EVIDENCE_POLICY.md) — current Horizon evidence semantics and claim/source boundaries.
-- [`docs/archaeology/ARCHAEOLOGY_INDEX.md`](./docs/archaeology/ARCHAEOLOGY_INDEX.md) — living index over preserved development history and project phases.
-- [`SECURITY.md`](./SECURITY.md) — private vulnerability-reporting boundary.
-- [`RELEASE_POLICY.md`](./RELEASE_POLICY.md) — software publication/release identity and archival boundaries.
-
-The internal `docs/brain/**` knowledge-lifecycle implementation remains a separate host subsystem and is not summarized here as if it were the same thing as Horizon research or digital archaeology.
+Brain maintains the repository knowledge lifecycle; Horizon studies external signals and evidence; Parallax records its own independent periodic research
 
 ## Engineering and Research Principles
 
@@ -89,12 +84,12 @@ Across the public repositories, a few principles remain deliberately stable:
 
 ## Engineering Standards and Architecture
 
-This repository remains the entry point for an edge-first research system and a deterministic knowledge lifecycle.
+The repository maintains a public research portal and a deterministic knowledge lifecycle.
 
 - **Bilingual Accessibility**: Chinese navigation and English technical content remain readable without requiring a specialized client.
 - **Standard-Library Core**: The Python lifecycle uses the standard library. Explicitly declared browser assets may be delivered separately by the presentation layer.
 - **Append-Only Evidence**: Historical evidence is retained under the archive policy while active indexes remain reproducible from canonical ledgers.
-- **Validation Boundary**: Untrusted observations are accepted only after provenance, format, lifecycle, and human-review checks. This is a repository policy boundary, not a public network security service.
+- **Validation Boundary**: External input admission follows the configured source profiles and harvester checks; generated artifacts follow lifecycle guards. See the [current ingestion contract](docs/brain/inputs/ARCHIVE_AND_HARVESTER.md).
 - **Continuous System Pulse**: Scheduled and change-triggered checks keep the current repository state testable and auditable.
 
 ## Citation and Reuse

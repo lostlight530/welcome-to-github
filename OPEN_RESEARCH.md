@@ -1,8 +1,9 @@
 # Open Research / 开放科研
 
 > **Current bilingual reading guide / 当前双语阅读指引（2026-11-13）**  
-> **中文**：研究判断必须附来源、日期和验证边界，公开门户显示不等于后端执行；这是一项根目录说明校准，不代表执行新任务或更改私有生产者 SOP  
-> **English**: Research conclusions need sources, dates, and validation limits; public portal display is not backend execution. This root-document calibration does not execute a new task or publish private producer SOPs
+> **中文**：研究判断必须附来源、日期和验证边界，公开门户显示不等于后端执行
+>
+> **English**: Research conclusions need sources, dates, and validation limits; public portal display is not backend execution
 
 
 Status: durable open-research production guide
