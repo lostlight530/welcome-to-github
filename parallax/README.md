@@ -7,8 +7,10 @@ Parallax 是长期自主系统的 evidence identity、判断稳定性与反例�
 ## Current structural view — 2026-12-31 AS_OF
 
 - 每日专题: 161
-- 当前专题研究批次: 191
+- 特殊专题: 35
+- 当前专题研究批次: 196
 - 当前专题独立执行日期窗口: 156
+- 12月新增五个 [Special](specials/README.md)，实际核验 2026-12-31，共享已存在 Daily 日期窗口；不新增 Trial、CASE support 或 NOTES finding
 - 最新每日归属日期: 2026-12-31
 - 周期审计: 11
 
@@ -200,7 +202,7 @@ These are structural artifact/date counts, not independent scientific replicatio
 - 历史保留快照 / 最新每日归属日期: 2026-12-09
 - 最新每日研究: [本轮拒绝与跨轮历史](records/2026-12/2026-12-09.md), authored model only; delivery separately verified
 - 历史保留快照 / 每日专题: 140
-- 特殊专题: 30
+- 历史保留快照 / 特殊专题: 30
 - 历史保留快照 / 当前专题研究批次: 170
 - 历史保留快照 / 当前专题独立执行日期窗口: 135
 - 当前观察案例: 0

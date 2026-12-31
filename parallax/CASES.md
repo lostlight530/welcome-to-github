@@ -99,3 +99,13 @@ METR GPT-5.6 Sol 评估与 Anthropic 事故第三方复核属于不同对象和�
 - PX-S-20261030-P04: [GitHub 重试风暴与队列排空](specials/2026-10/2026-10-30-github-retry-storm-queue-drain.md), actual verification 2026-11-27; event mapping only, no CASE support increment.
 - PX-S-20261119-P04: [GitHub 会话续期缺陷与授权状态漂移](specials/2026-11/2026-11-19-github-session-renewal.md), actual verification 2026-11-27; event mapping only, no CASE support increment.
 - PX-S-20261125-P04: [Git LFS 自动重试与对象完整性](specials/2026-11/2026-11-25-github-lfs-retry-object.md), actual verification 2026-11-27; event mapping only, no CASE support increment.
+
+## 2026-12-31 December Special navigation (zero support credit)
+
+- P-04 / PX-S-20261204-P04 — [Codex Cloud 启动与恢复的任务身份](specials/2026-12/2026-12-04-openai-codex-cloud-start-resume.md)
+- P-03 / PX-S-20261215-P03 — [私有 Skills 安装与指令实际加载的证据](specials/2026-12/2026-12-15-openai-private-skill-load.md)
+- P-04 / PX-S-20261218-P04 — [跨产品事件延迟与时间水位的证据身份](specials/2026-12/2026-12-18-openai-delayed-event-delivery.md)
+- P-04 / PX-S-20261227-P04 — [Claude 云会话恢复与文件保管身份](specials/2026-12/2026-12-27-claude-cloud-session-file-custody.md)
+- P-04 / PX-S-20261230-P04 — [Runner group 回填与后续运行排队的证据谱系](specials/2026-12/2026-12-30-github-runner-backfill-queue.md)
+
+五项仅导航，未执行新的受控 Trial 或独立生产复现，不调整既有案例状态、支持数量、结论或 NOTES
