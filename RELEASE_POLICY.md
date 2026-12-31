@@ -94,3 +94,13 @@ The [DataCite family record](https://api.datacite.org/dois/10.5281/zenodo.227909
 | [`v2026.12-20-d20-as-of-evidence-checkpoint`](https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.12-20-d20-as-of-evidence-checkpoint) | 2026-12-20 | `2026-12-20T06:06:29Z` | [`b8b67fcb58b37d77750473489ce098e710f1e4bd`](https://github.com/lostlight530/welcome-to-github/commit/b8b67fcb58b37d77750473489ce098e710f1e4bd) | [`10.5281/zenodo.25440816`](https://doi.org/10.5281/zenodo.25440816) |
 
 This is a metadata/reference reconciliation of existing records, not a new publication, archive-byte checksum verification, runtime replay, natural-month or annual close. The last listed release is the December 20 as-of evidence checkpoint. `CITATION.cff` and CodeMeta continue to identify the family DOI and the original September 16 baseline date. Refer to the version DOI and its tagged source commit for the corresponding archived snapshot.
+
+## Current archival pointer — 2027-01-01 metadata readback
+
+The ten-version table above retains its earlier observation boundary. The later eleventh archival release is now linked below; the [exact DataCite version record](https://api.datacite.org/dois/10.5281/zenodo.25826812) returns HTTP 200, Issued 2026-12-31, findable Software, `IsVersionOf` concept DOI `10.5281/zenodo.22790907` and `IsSupplementTo` the matching GitHub tag source URL. GitHub release publication time and direct tag commit were separately read.
+
+| GitHub release / tag | DataCite issued date | GitHub `published_at` (UTC) | Tagged source commit | Version DOI |
+| --- | --- | --- | --- | --- |
+| [`v2026.12-31-evidence-snapshot`](https://github.com/lostlight530/welcome-to-github/releases/tag/v2026.12-31-evidence-snapshot) | 2026-12-31 | `2026-12-31T08:10:55Z` | [`751fb88fd418fd4b0d86c43ecc8a031090dee71d`](https://github.com/lostlight530/welcome-to-github/commit/751fb88fd418fd4b0d86c43ecc8a031090dee71d) | [`10.5281/zenodo.25826812`](https://doi.org/10.5281/zenodo.25826812) |
+
+This forward metadata pointer does not revise the prior ten-version cutoff, verify archive bytes, create another release or change the family DOI or original CFF/CodeMeta publication date.
