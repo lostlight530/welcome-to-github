@@ -4,32 +4,50 @@ Parallax 是长期自主系统的 evidence identity、判断稳定性与反例�
 
 它研究同一判断在 publisher、object、time、execution/harness、source independence、current state 与 correction relation 变化时是否仍然成立, 不以 benchmark 排名或模型名称替代真实运行证据, 也不宣称已经实现 AGI
 
-## Current structural view — 2026-12-31 AS_OF
+## Current structural view — 2027-01-01 AS_OF
 
-- 每日专题: 161
+- 每日专题: 162
 - 特殊专题: 35
-- 当前专题研究批次: 196
-- 当前专题独立执行日期窗口: 156
-- 12月新增五个 [Special](specials/README.md)，实际核验 2026-12-31，共享已存在 Daily 日期窗口；不新增 Trial、CASE support 或 NOTES finding
-- 最新每日归属日期: 2026-12-31
+- 当前专题研究批次: 197
+- 当前专题独立执行日期窗口: 157
+- 最新每日归属日期: 2027-01-01
 - 周期审计: 11
+
+- [Latest Daily](records/2027-01/2027-01-01.md) — 文本排序规则等价不等于证据字节身份，actual SUBSTITUTE; January OPEN, independent replication NOT_EXECUTED
+- [January partial research view](records/2027-01.md) — one actual Daily and four bounded comparisons
+
+<details>
+<summary>2026-12-31 retained snapshot</summary>
+
+### Prior structural view — 2026-12-31 AS_OF
+
+- 原截点每日专题: 161
+- 原截点特殊专题: 35
+- 原截点研究批次: 196
+- 原截点独立执行日期窗口: 156
+- 12月新增五个 [Special](specials/README.md)，实际核验 2026-12-31，共享已存在 Daily 日期窗口；不新增 Trial、CASE support 或 NOTES finding
+- 原截点最新每日归属日期: 2026-12-31
+- 原截点周期审计: 11
 
 - [Latest Daily](records/2026-12/2026-12-31.md) — NULL 集合成员与否定谓词的证据边界
 - 31 dated December artifacts: 30 dated Daily units plus Dec27 reconstruction, original execution UNKNOWN; December OPEN; independent replication NOT_EXECUTED
 
 - [12/27 历史重建](records/2026-12/2026-12-27.md) — original execution UNKNOWN
 
+</details>
+
 ## 2027 January navigation / 2027 年 1 月接续
 
 - [January 2027 Daily directory](records/2027-01/) — follows the existing date-based method; only actual dated Daily artifacts count toward research production
-- The [December 2026 research view](records/2026-12.md) and latest Daily above remain the retained evidence baseline, not upgraded by navigation
-- January uses the existing monthly view and Special paths only when actual evidence permits; W53 keeps the full ISO week from Dec28 to Jan03 and its original as-of audit remains unchanged
+- The [December 2026 research view](records/2026-12.md) retains its own evidence baseline and original cutoff
+- January uses the [current month view](records/2027-01.md) and Special paths only when actual evidence permits; W53 keeps the full ISO week from Dec28 to Jan03 and its original as-of audit remains unchanged
 
 ## 当前入口
 
-- 当前 Daily：[2026-12-31｜NULL 集合成员与否定谓词的证据边界](records/2026-12/2026-12-31.md)
+- 当前 Daily：[2027-01-01｜文本排序规则等价不等于证据字节身份](records/2027-01/2027-01-01.md)
+- [1 月月度事实源](records/2027-01.md)：实际开年单日部分截点
 - [12 月月度事实源](records/2026-12.md)：31 份日期化记录，30 个 Daily 研究主题加一份 12/27 RECONSTRUCTION，原执行 UNKNOWN，月份 OPEN，独立窗口另行核验
-- [W53 2026 年内派生审查](audits/2026-W53.md)：4/7自然周，Jan01–03 NOT_DUE，不增加实验或独立窗口
+- [W53 2026 年内派生审查](audits/2026-W53.md)：原截点 4/7 自然周，Jan01–03 在该历史观察时点 NOT_DUE，不增加实验或独立窗口
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
 当前指向只表示回读基线中留存，与原文执行和结论分开；其他依据见以下保留的历史入口与计数快照
