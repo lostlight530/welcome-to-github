@@ -4,6 +4,19 @@ This directory archives historical External Independent GPT audit, correction, r
 
 - [Research and Maintenance History Index / 科研与维护历史索引](RESEARCH_MAINTENANCE_HISTORY_INDEX.md) — February–November 2026 historical navigation
 
+## December navigation — 2026-12-31 AS_OF
+
+The [December dated directory](2026-12/) retains independent A1/A2 and periodic D-series records. This continuation links the four subsequent retained owners; the [Dec24 predecessor navigation](#december-2026-periodic-audit-navigation--2026-12-24-as_of) retains the earlier D7/D10/D14/D20 pointers and original cutoffs. Exact Git blobs below were observed at [main `334faf3d54e2`](https://github.com/lostlight530/welcome-to-github/commit/334faf3d54e282e1c8c88213307969c88384b911).
+
+| Retained record | Git blob at inspected main | Original time / coverage |
+| --- | --- | --- |
+| [D28 · Dec28](2026-12/2026-12-28-d28-periodic-as-of.md) | `ff09f242559146e2e3d60026ea4e60899425e0f4` | UTC readback/compilation 2026-12-28T13:51Z–13:55Z; supplemental AS_OF |
+| [D30 · Dec30](2026-12/2026-12-30-d30-periodic-as-of.md) | `141658c2a04acbdbae4d6f1e644f47d330e0278a` | Evidence cutoff `2026-12-29T16:15:46.690Z`; registered D30 AS_OF, not natural-month final |
+| [A1 · Dec31](2026-12/2026-12-31-a1-source-content-review.md) | `efef1de8d36e33e7372d8456c9c54314c24bdd5b` | Actual AS_OF `2026-12-30T16:33:52.206Z`; logical Dec01–30 source window; [#1316](https://github.com/lostlight530/welcome-to-github/pull/1316) merged (242 additions), 219 registry rows |
+| [A2 · Dec31](2026-12/2026-12-31-a2-month-content-review.md) | `f4d414e86b1bf980fe64e057d7673aeb52e48b02` | Actual AS_OF `2026-12-30T16:35:39.867Z`; logical Dec01–31 relation window; [#1317](https://github.com/lostlight530/welcome-to-github/pull/1317) merged (249 additions), 223 relation rows |
+
+Logical dates use Asia/Shanghai; actual timestamps are kept in their recorded timezone and are not inferred from PR times. D20 and D28 are supplemental; D30 is a separate as-of audit. Dec31 A2 records acquisition after A1 accepted readback; its original relation count is not the number of independent scientific findings. W53 and December remain OPEN at the original Dec31 cut. This index records navigation only, not new executions, line credit, or month-final acceptance.
+
 ## Scope boundaries
 
 Not archived here:
