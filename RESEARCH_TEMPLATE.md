@@ -1,8 +1,9 @@
 # Research Template / 科研记录模板
 
 > **Current bilingual reading guide / 当前双语阅读指引（2026-11-13）**  
-> **中文**：科研模板服务未来可复核记录，不为历史任务补写执行成功；这是一项根目录说明校准，不代表执行新任务或更改私有生产者 SOP  
-> **English**: The research template supports prospective reproducible records, not retroactive claims that historical tasks succeeded. This root-document calibration does not execute a new task or publish private producer SOPs
+> **中文**：科研模板服务未来可复核记录，不为历史任务补写执行成功
+>
+> **English**: The research template supports prospective reproducible records, not retroactive claims that historical tasks succeeded
 
 
 Status: prospective research-record template
