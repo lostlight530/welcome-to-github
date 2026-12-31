@@ -17,6 +17,10 @@ The [December dated directory](2026-12/) retains independent A1/A2 and periodic 
 
 Logical dates use Asia/Shanghai; actual timestamps are kept in their recorded timezone and are not inferred from PR times. D20 and D28 are supplemental; D30 is a separate as-of audit. Dec31 A2 records acquisition after A1 accepted readback; its original relation count is not the number of independent scientific findings. W53 and December remain OPEN at the original Dec31 cut. This index records navigation only, not new executions, line credit, or month-final acceptance.
 
+## 2027 navigation — January handoff
+
+[January 2027 dated directory](2027-01/) is the next monthly storage location for independent A1/A2 and D-series records. Its README is navigation only; no new audit result or period closure is asserted. December 2026 records and original cutoffs above stay unchanged, including their partial W53 and December states
+
 ## Scope boundaries
 
 Not archived here:

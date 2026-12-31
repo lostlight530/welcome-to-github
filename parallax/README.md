@@ -19,6 +19,12 @@ Parallax 是长期自主系统的 evidence identity、判断稳定性与反例�
 
 - [12/27 历史重建](records/2026-12/2026-12-27.md) — original execution UNKNOWN
 
+## 2027 January navigation / 2027 年 1 月接续
+
+- [January 2027 Daily directory](records/2027-01/) — follows the existing date-based method; only actual dated Daily artifacts count toward research production
+- The [December 2026 research view](records/2026-12.md) and latest Daily above remain the retained evidence baseline, not upgraded by navigation
+- January uses the existing monthly view and Special paths only when actual evidence permits; W53 keeps the full ISO week from Dec28 to Jan03 and its original as-of audit remains unchanged
+
 ## 当前入口
 
 - 当前 Daily：[2026-12-31｜NULL 集合成员与否定谓词的证据边界](records/2026-12/2026-12-31.md)

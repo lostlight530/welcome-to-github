@@ -16,6 +16,12 @@ Dated H1/H2 and week/month H3–H6 artifacts record what was observed, interpret
 
 A later file, correction, merge, or stronger source can change current interpretation without changing what an earlier run actually observed or produced.
 
+### 2027 calendar handoff / 2027 年目录接续
+
+Keep the current flat filenames under this directory: `YYYY-MM-DD-H1-signal-observe.md`, `YYYY-MM-DD-H2-horizon-orient.md`, `YYYY-Www-H3-position-decide.md`, `YYYY-Www-H4-narrative-act.md`, `YYYY-MM-H5-signal-reflect.md` and `YYYY-MM-H6-horizon-memorize.md`. The current checker interprets ISO week and calendar-month identity; no new year subdirectory or duplicate filename series is introduced
+
+[2026-W53 H3](2026-W53-H3-position-decide.md) and [H4](2026-W53-H4-narrative-act.md) retain their original cutoffs and full Dec28–Jan03 week identity; January's first three days still belong to this week. Subsequent records require actual observations under the existing [policy](EVIDENCE_POLICY.md), not a new year label or a new scheduler
+
 ### Structural checker
 
 `check.py` defines structural checks for Horizon artifacts. Checker presence is not checker execution; a structural pass is not external factual validation or proof of source independence.
