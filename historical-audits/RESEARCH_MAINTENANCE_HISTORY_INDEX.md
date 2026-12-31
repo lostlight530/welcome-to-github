@@ -68,3 +68,24 @@ The early months do not inherit the later formal cadence. October/November indep
 | --- | --- |
 | Google Labs tasks used Google Cloud task-level VMs with a user-authorized repository / Google Cloud任务级VM · [Official environment and example](https://blog.google/innovation-and-ai/models-and-research/google-labs/jules/) | Oct21 H1 recorded source-access degradation and H2 recorded missing-input blockage; Oct22 ChatGPT continuation produced separate research outputs rather than reusing the October21 result / 10月21日H1来源获取降级且H2缺输入受阻，22日接续产生独立产物 |
 | OpenAI-hosted ChatGPT conversations/tasks and Codex Web isolated project workspaces with selected repositories; Dot's hosted cloud computer and authorized connections / OpenAI托管会话、任务与项目工作区，Dot云端电脑 · [Codex Cloud](https://help.openai.com/en/articles/20001545-using-codex-cloud) | Portfolio cloud-task timeouts constrained execution windows; repository connection interruptions affected delivery/readback. Specific provider cause and historical workspace state remain unknown / 组合云端任务超时影响执行窗口，GitHub连接异常影响交付回读，具体原因与历史工作区状态未确认 |
+
+## December 31 continuation and structural readback / 12月31日后验导航
+
+The February–November table above retains its original cut. The [December continuation](INDEX.md#december-navigation--2026-12-31-as_of) routes to the existing A1/A2 and D-series owners. Horizon retains 368 Daily, 52 Weekly (W27–W52) and 10 Monthly (July–November) dated paths; Parallax retains 164 dated Daily artifacts from July21 through December31. W53 and December monthly closure remain OPEN, not FINAL
+
+On 2026-12-31 the current [structural checker](../horizon-cortex/check.py) (last changed September 2, `846f448e`) was run over 430 retained dated Horizon records. Before the December30 field clarification, 46/430 files returned 148 diagnostics; after it, 45/430 files returned 145 diagnostics. December Daily passes 62/62 and W49–W52 Weekly passes 8/8. These are current retrospective checker results, not the original delivery verdicts
+
+### Retained artifact inventory by logical month
+
+Counts are retained paths, with weekly and derived records grouped once by their ISO week or review-window end date. Diagnostic pairs show files with messages / messages from the 2026-12-31 checker run. All Parallax dated records appear in their monthly indexes. The February–June machine evidence remains in the earlier table
+
+| Month | Native Daily paths | Native Weekly paths | Native Monthly paths | Parallax Daily / monthly index / special / derived audit | Independent A1/A2 dated paths | Daily diagnostics | Weekly diagnostics |
+| --- | ---: | ---: | ---: | --- | --- | --- | --- |
+| 07 | 62 | 8 | 2 | 11 / 1 / 6 / 1 | N/A | 0/0 | 0/0 |
+| 08 | 62 | 10 | 2 | 31 / 1 / 9 / 5 | N/A | 0/0 | 1/1 |
+| 09 | 60 | 8 | 2 | 30 / 1 / 6 / 1 | Monthly A1/A2 pair | 2/2 | 5/25 |
+| 10 | 62 | 8 | 2 | 31 / 1 / 5 / 1 | 10/9 | 19/48 | 4/14 |
+| 11 | 60 | 10 | 2 | 30 / 1 / 4 / 1 | 29/29 | 13/53 | 1/2 |
+| 12 | 62 | 8 | 0 (OPEN) | 31 / 1 / 0 / 1 | 31/31 | 0/0 | 0/0 |
+
+The [October27 reconciliation](2026-10/2026-10-27-a1-a2-coverage-reconciliation.md) and [period receipt correction](01-corrections-and-errata/2026-11-30--periodic-delivery-and-cutoff--reconciliation.md) distinguish original and later deliveries. November dated originals start Nov02; the Nov01 successor belongs to October31. December D30 retains 60 original A1/A2 paths/blobs through Dec30; the Dec31 pair is linked in the December continuation
