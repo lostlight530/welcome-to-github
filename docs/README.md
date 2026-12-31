@@ -15,7 +15,8 @@ This directory contains distinct long-lived documentation surfaces, including cu
 
 ## Public Pages presentation evidence
 
-- [Current public-surface maintenance guide](public-surface/README.md) — distinguishes the root research portal from the Yearbook, identifies maintained source paths and deployment validation boundaries; the dated review below is historical evidence, not the current maintenance contract
+- [Current public-surface maintenance guide](public-surface/README.md) — two distinct maintained routes: [research portal source](../index.html) is built as the Pages root, while [Yearbook source](../public/yearbook/index.html) is built at `/welcome-to-github/yearbook/`
+- [Public Pages workflow](../.github/workflows/verify-welcome-pages.yml) builds the configured base path and runs the [artifact route checker](../tools/verify-welcome-public-surface.mjs) against both built pages; its offline validation does not establish live HTTP reachability or browser behavior. The dated review below remains historical presentation evidence
 - [Welcome new/old public-page navigation reconciliation (2026-11-13)](public-surface/2026-11-13-welcome-navigation-evidence.md) — dated links, source boundaries, validation method and explicit unverified online behavior.
 
 ## Preserved project history
