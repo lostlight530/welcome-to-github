@@ -4,17 +4,34 @@ Parallax 是长期自主系统的 evidence identity、判断稳定性与反例�
 
 它研究同一判断在 publisher、object、time、execution/harness、source independence、current state 与 correction relation 变化时是否仍然成立, 不以 benchmark 排名或模型名称替代真实运行证据, 也不宣称已经实现 AGI
 
-## Current structural view — 2027-01-01 AS_OF
+## Current structural view — 2027-01-02 AS_OF
 
-- 每日专题: 162
+- 每日专题: 163
 - 特殊专题: 35
-- 当前专题研究批次: 197
-- 当前专题独立执行日期窗口: 157
-- 最新每日归属日期: 2027-01-01
+- 当前专题研究批次: 198
+- 当前专题独立执行日期窗口: 158
+- 最新每日归属日期: 2027-01-02
 - 周期审计: 11
+
+- [Latest Daily](records/2027-01/2027-01-02.md) — 投影去重不等于原始证据对象去重; actual SUBSTITUTE; January OPEN, independent replication NOT_EXECUTED
+- [January partial research view](records/2027-01.md) — two actual Daily units and two actual execution-date windows
+
+<details>
+<summary>2027-01-01 retained snapshot</summary>
+
+### Prior structural view — 2027-01-01 AS_OF
+
+- 原截点每日专题: 162
+- 原截点特殊专题: 35
+- 原截点当前专题研究批次: 197
+- 原截点当前专题独立执行日期窗口: 157
+- 原截点最新每日归属日期: 2027-01-01
+- 原截点周期审计: 11
 
 - [Latest Daily](records/2027-01/2027-01-01.md) — 文本排序规则等价不等于证据字节身份，actual SUBSTITUTE; January OPEN, independent replication NOT_EXECUTED
 - [January partial research view](records/2027-01.md) — one actual Daily and four bounded comparisons
+
+</details>
 
 <details>
 <summary>2026-12-31 retained snapshot</summary>
