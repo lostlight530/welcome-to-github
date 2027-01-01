@@ -19,7 +19,7 @@ Logical dates use Asia/Shanghai; actual timestamps are kept in their recorded ti
 
 ## 2027 navigation — January handoff
 
-[January 2027 dated directory](2027-01/) is the next monthly storage location for independent A1/A2 and D-series records. Its README is navigation only; no new audit result or period closure is asserted. December 2026 records and original cutoffs above stay unchanged, including their partial W53 and December states
+[January 2027 dated directory](2027-01/) is the current monthly storage location. The [January 1 A1](2027-01/2027-01-01-a1-source-content-review.md) (original [#1332](https://github.com/lostlight530/welcome-to-github/pull/1332)) and [January 1 A2](2027-01/2027-01-01-a2-month-content-review.md) (original [#1333](https://github.com/lostlight530/welcome-to-github/pull/1333)) are retained. January primary preceding-day window is zero; December predecessor context is separate. No additional review or period acceptance is claimed here. December originals and their AS_OF status remain fixed; see the subsequent [documentary settlement](../parallax/records/2026-12.md#january-1-post-period-documentary-settlement). W53 remains open.
 
 ## Scope boundaries
 

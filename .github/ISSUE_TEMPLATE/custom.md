@@ -27,8 +27,8 @@ Identify the owning file(s) and direct synchronized projections. Do not manufact
 ## Verification
 List checks actually executed and their observed results. Mark relevant unrun checks `NOT_EXECUTED`; document inspection is not `horizon-cortex/check.py` or `parallax/tools/check.py` execution.
 
-## Privacy / Jules boundary
-Do not paste private Jules prompts, repository memory, hidden reasoning, credentials, or unrelated operator context into this issue.
+## Privacy / collaborator boundary
+Do not paste private collaborator prompts (including historical Jules material), repository memory, hidden reasoning, credentials, or unrelated operator context into this issue.
 
 ## Review and rollback
 State explicit non-goals, unresolved evidence, and the smallest safe rollback. Final doctrine and merge authority remains with the maintainer.

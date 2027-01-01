@@ -21,6 +21,8 @@ This directory contains distinct long-lived documentation surfaces, including cu
 
 ## Preserved project history
 
+- [ChatGPT fourth-anniversary reflection](../CHATGPT_4TH_ANNIVERSARY.md) — one-time dated commemorative research, not a current task
+- [Historical workflow lineage](../AGI/workflows/README.md) — historical source custody, not current runtime instructions
 - [Digital archaeology index](archaeology/ARCHAEOLOGY_INDEX.md) — a living navigation index over preserved project history, phases, milestone records, corrections, and legacy traces.
 
 The archaeology index is a navigation layer, not a replacement for historical source files. Its entries retain their original time boundaries; a later correction or current implementation must not be backdated into an earlier record.
