@@ -14,6 +14,8 @@ The Yearbook is **not** a disposable transition file; avoid importing its histor
 
 The Brain origin section uses fixed February 2026 source objects and the current Brain documentation; full dual-host workflow presentation remains on Zero, not as a parallel diagram in Welcome. Core standard-library implementation, permission boundaries and privacy scope are distinct from hosted infrastructure or security certification.
 
+The current root first screen draws five independent repository marks, with native keyboard-selectable controls and the corresponding GitHub links; the Brain plate selects its two pinned historical source objects and current guide on an equal-height source timeline. Each reading panel remains present in the initial HTML and usable without JavaScript. The diagrams represent research roles and source navigation rather than measured trends, integrated execution or governance relationships.
+
 ## Invariants
 
 - Keep each page's Chinese visible text free of the full-stop glyph `U+3002`, without changing numeric decimal points, URLs or archival evidence

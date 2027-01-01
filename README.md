@@ -8,6 +8,10 @@ This repository is the current GitHub entry point. The earlier presentation rema
 
 [Current five-core research portal / 当前五核心研究门户](https://lostlight530.github.io/welcome-to-github/)
 
+The portal offers a selectable five-core research map (`#system`) and three Brain source-reading entries (`#brain`): two pinned historical Git objects and the current Brain guide. Select a number or graph mark to read the associated repository or source; all content and links remain available without JavaScript. These are independent research responsibilities and reading links, not a shared runtime or execution hierarchy
+
+主页的五核心研究地图（`#system`）与 Brain 三处源码阅读入口（`#brain`）可通过编号或图形选择，分别定位各仓职责、两处固定历史 Git 对象及现行 Brain 指南；无 JavaScript 时保留全部内容与链接，不表示统一运行时或控制层级
+
 [2025–2026 Yearbook / 2025–2026 年度回顾](https://lostlight530.github.io/welcome-to-github/yearbook/)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22790907.svg)](https://doi.org/10.5281/zenodo.22790907)
