@@ -57,6 +57,8 @@ __pycache__/
 
 # Brain runtime state #
 docs/brain/*.db
+# Canonical harvester state remains intentionally tracked for lifecycle continuity;
+# this rule applies only to an untracked path, not the canonical tracked file.
 docs/brain/inputs/.harvester_state.json
 docs/brain/inputs/.raw_cache/
 

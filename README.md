@@ -1,6 +1,6 @@
 # lostlight530 | Agent Systems Research Software
 
-本仓是 lostlight530 的公开研究入口，连接 Agent 系统、知识生命周期、科研基础设施与长期技术观测。当前研究依据各独立仓库的实现和证据；较早的 Edge AI 技术探索涵盖 Python、Google Vertex AI、MediaPipe 和 Huawei Ascend，保留在年度回顾和数字考古中
+本仓是 lostlight530 的公开研究入口，连接 Agent 系统、知识生命周期、科研基础设施与长期技术观测；当前研究依据各独立仓库的实现和证据；较早的 Edge AI 技术探索涵盖 Python、Google Vertex AI、MediaPipe 和 Huawei Ascend，保留在年度回顾和数字考古中
 
 This is lostlight530's public research entry point for agent systems, knowledge lifecycles, research infrastructure, and long-horizon technical observation. Earlier edge-AI exploration included Python, Google Vertex AI, MediaPipe, and Huawei Ascend, and remains part of the Yearbook and digital archaeology
 
