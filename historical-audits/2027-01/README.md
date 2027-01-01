@@ -10,6 +10,8 @@ This is the navigation entry for the existing monthly directory convention, not 
 
 - [January 1 independent A1](2027-01-01-a1-source-content-review.md) — preceding-day primary window 0; December predecessor context retained separately, original accepted PR #1332
 - [January 1 independent A2](2027-01-01-a2-month-content-review.md) — current partial-day relationship review after original A1 acceptance, original PR #1333
+- [January 2 independent A1](2027-01-02-a1-source-content-review.md) — preceding-day January 1 source body/custody review, original accepted PR #1342
+- [January 2 independent A2](2027-01-02-a2-month-content-review.md) — partial-day current MonthStart..N relation review following original A1 accepted readback; distinct from a native run
 
 January A1/A2 and D-series artifacts follow their established filenames and actual observation windows, with original logical dates and execution cutoffs recorded separately. A late review of a December artifact does not change its historical identity; a new audit records its own actual date and explicitly identifies the original object
 
