@@ -161,8 +161,24 @@ const publicGuide = read('docs/public-surface/README.md');
 for (const doc of [readme, publicGuide]) for (const anchor of ['#system','#brain']) assert(doc.includes(anchor),'Reading navigation must be documented: '+anchor);
 assert.equal(yearbook,read('public/yearbook/index.html'),'Vite public Yearbook artifact must preserve its separate source');
 // The candidate HTML is input data, never executable code in this gate.
-const inlineScript=portal.match(/<script>([\s\S]*?)<\/script>/)?.[1]?.replace(/\s+/g,'');
-assert(inlineScript,'Missing maintained inline portal code');
+// The maintained portal has exactly one plain inline script. ASCII folding
+// finds the fixed tag boundaries case-insensitively without shifting offsets;
+// this is a source-shape check, not HTML sanitization or script execution.
+function readInlinePortalScript(html){
+  const foldedPortal=Array.from(html,c=>c>='A'&&c<='Z'?c.toLowerCase():c).join('');
+  const scriptStart=foldedPortal.indexOf('<script>');
+  const scriptEnd=foldedPortal.indexOf('</script>',scriptStart+8);
+  assert(scriptStart>=0&&scriptEnd>scriptStart,'Missing maintained inline portal code');
+  assert.equal(foldedPortal.indexOf('<script'),scriptStart,'Unexpected preceding script tag');
+  assert.equal(foldedPortal.indexOf('<script',scriptStart+8),-1,'Unexpected additional script tag');
+  assert.equal(foldedPortal.indexOf('</script'),scriptEnd,'Unexpected preceding closing script tag');
+  assert.equal(foldedPortal.indexOf('</script',scriptEnd+9),-1,'Unexpected additional closing script tag');
+  return html.slice(scriptStart+8,scriptEnd).replace(/\s+/g,'');
+}
+const inlineScript=readInlinePortalScript(portal);
+assert.equal(readInlinePortalScript('<SCRIPT>x</SCRIPT>'),'x','Uppercase script fixture');
+assert.equal(readInlinePortalScript('<ScRiPt>x</sCrIpT>'),'x','Mixed-case script fixture');
+assert.throws(()=>readInlinePortalScript('<script>x</script><SCRIPT>y</SCRIPT>'),/additional script tag/,'Reject extra uppercase script');
 for (const marker of [
   "document.querySelectorAll('[data-selector]')",
   "root.querySelectorAll('[data-pick]')",
