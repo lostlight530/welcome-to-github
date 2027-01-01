@@ -33,3 +33,13 @@ The archaeology index is a navigation layer, not a replacement for historical so
 - Current knowledge-lifecycle documentation: brain/
 - Preserved project history: archaeology/
 - Current code, machine-readable contracts, tests, and workflows determine implemented behavior; documentation navigation does not certify execution or semantic correctness.
+
+## Directory ownership and navigation / 目录职责与例外
+
+- [AGI 历史入口](../AGI/README.md) · [原生实现](brain/README.md) · [历史审计](../historical-audits/INDEX.md) · [测试入口](../tests/README.md) · [GitHub 配置](../.github/README.md)
+- [实际输入]( brain/inputs/README.md)、知识账本和报告的叶级机器分区不重复写 README；特别是 current 的递归 Markdown 数量属于生命周期检查对象
+- Phase 01 的固定 MANIFEST 库存、工作流 backups 与 revisions/snapshots 保留原件和既定目录，不进入子层新增说明；真实历史导航由对应 [Phase 01](../AGI/observation-history/phase-01/README.md) 、[工作流](../AGI/workflows/README.md) 及备份与修订入口承载
+- [公开展示维护](public-surface/README.md) 管理实际部署资源，public/yearbook 及其 JS/CSS/翻译资源保持页面原样和部署路径，不把新 README 复制到站点
+- 旧 brain/intelligence 仅占位、archaeology/legacy_traces 属历史永久保管，见 [Brain](brain/README.md) 和 [archaeology](archaeology/ARCHAEOLOGY_INDEX.md)
+
+本轮新增目录说明均为维护导航，不计作新的科研执行或历史证据

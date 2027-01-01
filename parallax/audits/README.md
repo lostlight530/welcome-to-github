@@ -106,3 +106,9 @@ Pre-production pinned main had 60/60 arrived Daily paths through November 29 and
 ## 2026-12-09 existing audit navigation correction
 
 [PA-2026-W49](2026-W49.md) is the existing Dec07 derived review of Nov30–Dec06. Added missing navigation only; no new audit, batch, Trial, window or finding.
+
+## Current archive entry / 现行目录职责
+
+这里的 11 份日期化派生周审计均保留各自原始实际审查时点；[W49](2026-W49.md) 与 [W53](2026-W53.md) 是末期两个已存在的审查，跨年 W53 尚未闭合，不因一月已有日报提前封账
+
+原先固定每周审计已转为按需派生审查；仅在实际需要复核已存在的研究证据时追加，老记录状态不因 README 更新而改变，见 [修证](../corrections/README.md)、[月度事实源](../records/README.md) 与 [模板](../templates/README.md)
