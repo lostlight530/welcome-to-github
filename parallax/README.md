@@ -667,3 +667,9 @@ The current structural window total recognizes the already-recorded Dec07 date a
 - December OPEN; twelve dated Daily paths do not mean twelve independent semantic replications. CASE/NOTES promotion NONE
 
 </details>
+
+## Directory-local navigation / 各目录自身说明
+
+[Derived audits](audits/README.md) · [Corrections](corrections/README.md) · [Retained evidence](evidence/README.md) · [Daily and Monthly records](records/README.md) · [Public-event studies](specials/README.md) · [Templates](templates/README.md) · [Research tools](tools/README.md)
+
+旧月份的日报与专题目录有其直接说明与原月索引入口，新增说明不增加研究计数或改变历史原件

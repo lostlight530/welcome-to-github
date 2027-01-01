@@ -128,3 +128,9 @@ python docs/brain/nexus.py rebuild
 ## First observation phase / 第一代观测历史
 
 [Phase 01 accumulated research results and original evidence](../../AGI/observation-history/phase-01/README.md)
+
+## Direct data navigation / 原生资料目录
+
+[输入职责](inputs/README.md) · [知识账本职责](knowledge/README.md) · [报告与记忆职责](memories/README.md)
+
+输入 current 及其子目录参与机器递归 Markdown 计数，旧 source-notices 与 archive、knowledge 账本叶级路径保持机器对象身份，不加入说明文件；intelligence 仅保留历史占位，原始归档入口已在上文说明
