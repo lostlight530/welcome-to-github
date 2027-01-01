@@ -3,6 +3,7 @@
 This directory follows the existing [Parallax method](../../METHOD.md) and date-based Daily layout
 
 - [January 1 actual Daily](2027-01-01.md) — bounded SQLite collation and exact-byte identity; one actual SUBSTITUTE unit, January OPEN
+- [January 2 actual Daily](2027-01-02.md) — bounded DISTINCT projection, type and source identity; actual SUBSTITUTE, January OPEN
 - Previous month: [2026-12 research view](../2026-12.md) and [December 31 Daily](../2026-12/2026-12-31.md)
 - Record Daily artifacts only after actual research: `parallax/records/2027-01/YYYY-MM-DD.md`
 - January monthly research view uses `parallax/records/2027-01.md` once its actual evidence is available
