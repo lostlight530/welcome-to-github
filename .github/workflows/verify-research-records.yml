@@ -1,0 +1,89 @@
+name: Verify research records
+
+on:
+  pull_request:
+    paths:
+      - 'horizon-cortex/**'
+      - 'parallax/**'
+      - '.github/workflows/verify-research-records.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  research-records:
+    name: Read-only research record validation
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout candidate revision
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.13'
+      - name: Validate affected research records
+        run: |
+          python -B - <<'PY'
+          import os
+          from pathlib import Path
+          import runpy
+          import subprocess
+          import sys
+          
+          # The default pull_request checkout is GitHub's merge commit.
+          # Compare the candidate tree to its first parent, not a mutable branch name.
+          changed = {
+              Path(os.fsdecode(name))
+              for name in subprocess.check_output(
+                  ["git", "diff", "--name-only", "-z", "--no-renames", "HEAD^1", "HEAD", "--"]
+              ).split(b"\0")
+              if name
+          }
+          before = subprocess.check_output(["git", "status", "--porcelain=v1", "-z"])
+          cortex = Path("horizon-cortex")
+          owner = Path("parallax")
+          checker = cortex / "check.py"
+          workflow = Path(".github/workflows/verify-research-records.yml")
+          
+          if workflow in changed or any(cortex in path.parents for path in changed):
+              contract = runpy.run_path(str(checker))
+              classify = contract["classify"]
+              selected = {
+                  path for path in changed
+                  if path.parent == cortex and path.is_file() and classify(path) is not None
+              }
+              if checker in changed or workflow in changed:
+                  # Exercise the latest available record of each established task.
+                  # Do not require absent categories or reopen unchanged historical records.
+                  latest = {}
+                  for path in cortex.iterdir():
+                      if not path.is_file():
+                          continue
+                      identity = classify(path)
+                      if identity is None:
+                          continue
+                      task, period = identity
+                      if not contract["task_validation_required"](task, period):
+                          continue
+                      if task not in latest or path.name > latest[task].name:
+                          latest[task] = path
+                  selected.update(latest.values())
+              if selected:
+                  subprocess.run(
+                      [sys.executable, "-B", str(checker), *map(str, sorted(selected))],
+                      check=True,
+                  )
+              else:
+                  print("No applicable changed Cortex record")
+          
+          if workflow in changed or any(owner in path.parents for path in changed):
+              subprocess.run([sys.executable, "-B", str(owner / "tools/check.py")], check=True)
+          
+          after = subprocess.check_output(["git", "status", "--porcelain=v1", "-z"])
+          if before != after:
+              raise SystemExit("Research validation changed the checkout")
+          PY
