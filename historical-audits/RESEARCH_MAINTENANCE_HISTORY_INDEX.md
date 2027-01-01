@@ -89,3 +89,19 @@ Counts are retained paths, with weekly and derived records grouped once by their
 | 12 | 62 | 8 | 0 (OPEN) | 31 / 1 / 0 / 1 | 31/31 | 0/0 | 0/0 |
 
 The [October27 reconciliation](2026-10/2026-10-27-a1-a2-coverage-reconciliation.md) and [period receipt correction](01-corrections-and-errata/2026-11-30--periodic-delivery-and-cutoff--reconciliation.md) distinguish original and later deliveries. November dated originals start Nov02; the Nov01 successor belongs to October31. December D30 retains 60 original A1/A2 paths/blobs through Dec30; the Dec31 pair is linked in the December continuation
+
+## January 1 calendar inventory and retained 2026 periods / 年度季度后验清单
+
+Fixed source: [main 61b183a47a68](https://github.com/lostlight530/welcome-to-github/commit/61b183a47a68e60fda6bd3e5398e34d6a5c6030c). Counts are retained named paths, not execution counts or retrospective new tasks. This is a documentary calendar inventory of the established H/A research series, not a newly imposed quarterly/annual native cadence.
+
+| Logical period | Native Daily paths | Native Monthly paths | Parallax dated Daily paths |
+| --- | ---: | ---: | ---: |
+| 2026 Q1 / Q2 | N/A | N/A | N/A |
+| 2026 Q3 | 184 (92 pairs) | 6 | 72 |
+| 2026 Q4 | 184 (92 pairs) | 6 (including two December AS_OF) | 92 |
+| 2026 calendar year | 368 (184 pairs) | 12 | 164 |
+| 2027 Jan1 AS_OF | 2 (one pair) | 0 | 1 |
+
+The previous December monthly count of zero was the then-closed inventory and excluded the two retained AS_OF files: [horizon-cortex December stage 5](../horizon-cortex/2026-12-H5-signal-reflect.md) and [stage 6](../horizon-cortex/2026-12-H6-horizon-memorize.md). The 52 paired weekly paths W27–W52 and two W53 partial paths remain separate. Five later December Specials are now retained; the earlier zero reflected its original cutoff. [December documentary settlement](../parallax/records/2026-12.md#january-1-post-period-documentary-settlement) and [January research](../parallax/records/2027-01.md) are current entry points. No original AS_OF status, execution result or scientific acceptance is promoted.
+
+这是一份实际文件的年季分组清单，不新增原生季度或年度任务，二三阶段边界和历史执行限制保持原样；跨年 W53 尚未结束

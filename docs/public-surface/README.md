@@ -24,3 +24,7 @@ The Brain origin section uses fixed February 2026 source objects and the current
 - Older pages remain recoverable through Git history; new visual changes belong in the current source files and reviewed PRs, not a second live homepage copy
 
 Prior frontend update: [PR #976](https://github.com/lostlight530/welcome-to-github/pull/976)
+
+## Retained predecessor asset
+
+The [old root translation module](../../src/scripts/translations.js) is retained with its [historical homepage reference](https://github.com/lostlight530/welcome-to-github/blob/c66a34537832f91d93f5efc82e15813397943b9c/index.html#L483). Current root translations are inline; only the separate [Yearbook translation module](../../public/yearbook/src/scripts/translations.js) is the current external translation asset. The older root module is historical, not a current build dependency or a deletion instruction.

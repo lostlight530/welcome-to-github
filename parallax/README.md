@@ -39,12 +39,12 @@ Parallax 是长期自主系统的 evidence identity、判断稳定性与反例�
 ## 2027 January navigation / 2027 年 1 月接续
 
 - [January 2027 Daily directory](records/2027-01/) — follows the existing date-based method; only actual dated Daily artifacts count toward research production
-- The [December 2026 research view](records/2026-12.md) retains its own evidence baseline and original cutoff
+- The [December 2026 research view](records/2026-12.md) retains its original AS_OF synthesis and a separate [post-period documentary settlement](records/2026-12.md#january-1-post-period-documentary-settlement)
 - January uses the [current month view](records/2027-01.md) and Special paths only when actual evidence permits; W53 keeps the full ISO week from Dec28 to Jan03 and its original as-of audit remains unchanged
 
 ### Evidence retention / 证据保管路径
 
-- Daily records may retain the actual source locator, runnable control, selected machine-readable rows and original stdout in the dated Markdown body, or point to separately retained evidence and producer/verifier files when available. A directory is not an execution denominator.
+- Daily records may retain the actual source locator, runnable control, selected machine-readable rows and original stdout in the dated Markdown body, or point to separately retained evidence and producer/verifier files when available. A directory is not an execution denominator. Retained evidence may be original output, selected captured fields, a verifier receipt, or a bounded counterexample/replay; the owning Daily or correction establishes its class. Producer and verifier scripts under [tools](tools/) are retained when used or needed for a recorded replay/checker change, not as a daily file quota.
 - The [Nov29 weak-validator JSON](evidence/2026-11-29-weak-validator.json) is a separately retained original output, with the [owning Daily](records/2026-11/2026-11-29.md) and [producer source](tools/research_weak_validator_2026_11_29.py). The separate evidence directory is not required to have a new file for every date.
 - The [Jan1 actual control](records/2027-01/2027-01-01.md) retains its code and raw machine rows in its own body; no duplicate JSON, replay, external occurrence, or independent-verifier credit is implied. Missing original bytes remain explicitly unknown.
 
@@ -52,7 +52,7 @@ Parallax 是长期自主系统的 evidence identity、判断稳定性与反例�
 
 - 当前 Daily：[2027-01-01｜文本排序规则等价不等于证据字节身份](records/2027-01/2027-01-01.md)
 - [1 月月度事实源](records/2027-01.md)：实际开年单日部分截点
-- [12 月月度事实源](records/2026-12.md)：31 份日期化记录，30 个 Daily 研究主题加一份 12/27 RECONSTRUCTION，原执行 UNKNOWN，月份 OPEN，独立窗口另行核验
+- [12 月月度事实源](records/2026-12.md)：31 份日期化记录，30 个 Daily 研究主题加一份 12/27 RECONSTRUCTION，原执行 UNKNOWN，原 AS_OF 保留，后验月度文档结算已录入，独立复验未执行
 - [W53 2026 年内派生审查](audits/2026-W53.md)：原截点 4/7 自然周，Jan01–03 在该历史观察时点 NOT_DUE，不增加实验或独立窗口
 - [W49 派生审查](audits/2026-W49.md)：11/30–12/06 的日期分母，不计入新实验或独立复验
 
@@ -63,6 +63,7 @@ Parallax 是长期自主系统的 evidence identity、判断稳定性与反例�
 - 当前方法: [METHOD.md](METHOD.md)
 - 控制案例: [CASES.md](CASES.md)
 - 长期发现: [NOTES.md](NOTES.md)
+- 触发式修证: [2026-12-09 structural contract correction](corrections/2026-12-09-structural-contract-round1.md)；旧记录原身份与更正时间分开，不计入新科研批次
 - 当前日记录模板: [templates/daily.md](templates/daily.md)
 - 当前周期整理模板: [templates/monthly.md](templates/monthly.md)
 - 特殊专题入口: [specials/README.md](specials/README.md)
