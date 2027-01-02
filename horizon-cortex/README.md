@@ -23,6 +23,7 @@ Keep the current flat filenames under this directory: `YYYY-MM-DD-H1-signal-obse
 [2026-W53 H3](2026-W53-H3-position-decide.md) and [H4](2026-W53-H4-narrative-act.md) retain their original cutoffs and full Dec28–Jan03 week identity; January's first three days still belong to this week. Subsequent records require actual observations under the existing [policy](EVIDENCE_POLICY.md), not a new year label or a new scheduler
 
 - January 1 accepted dated research delivery: [H1](2027-01-01-H1-signal-observe.md) and [H2](2027-01-01-H2-horizon-orient.md) — bounded human-authorized substitutes; downstream source and original predecessor acceptance remain identified in the dated record. Not the independent A-series or a scheduled lifecycle run
+- January 2 dated research delivery: [H1](2027-01-02-H1-signal-observe.md) and [H2](2027-01-02-H2-horizon-orient.md) — bounded human-authorized substitutes; same-day source identity and accepted upstream readback are in the dated records
 
 ### Structural checker
 
