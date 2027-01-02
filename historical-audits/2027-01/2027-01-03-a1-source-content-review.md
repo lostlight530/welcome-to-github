@@ -1,0 +1,283 @@
+# Independent A1 — welcome-to-github — 2027-01-03
+
+## Scope and source authority
+
+- Logical Asia/Shanghai 2027-01-03. Prior days Jan1–2, actual retrieval cut 2027-01-02T16:04:13.923Z.
+- Current fixed main `8897cefc65a911ad9f9440bc6df8cf84d3bc9457`, 1895 tracked blobs, untruncated. Prior Jan2 A2 source cut `fc7173003ff1d4f0d6acb4ba0b07e8b59083ce65`; its report now exists in main and was fully read.
+- Six primary/native/manual records fully read, all distinct actual bounded substitutes. Native scheduler state and independent audit are separate. No rerun or new scientific result.
+- Natural ISO W53 remains OPEN until Jan4 00:00 Shanghai; January OPEN.
+
+## Prior-day primary records
+
+- [horizon-cortex/2027-01-02-H1-signal-observe.md](https://github.com/lostlight530/welcome-to-github/blob/8897cefc65a911ad9f9440bc6df8cf84d3bc9457/horizon-cortex/2027-01-02-H1-signal-observe.md) — `77263e6928d66d7213999355a80f038392a15620` 4537 bytes; full body read; H1 — 2027-01-02 / Copied context identity versus mutable referent. Actual bounded substitute; not scheduler or externally independent validation.
+- [horizon-cortex/2027-01-02-H2-horizon-orient.md](https://github.com/lostlight530/welcome-to-github/blob/8897cefc65a911ad9f9440bc6df8cf84d3bc9457/horizon-cortex/2027-01-02-H2-horizon-orient.md) — `e74839a7da70a39a904790223379c515c47cba4a` 4500 bytes; full body read; H2 — 2027-01-02 / Rebinding isolates a mapping entry; reset restores the shared referent. Actual bounded substitute; not scheduler or externally independent validation.
+- [parallax/records/2027-01/2027-01-02.md](https://github.com/lostlight530/welcome-to-github/blob/8897cefc65a911ad9f9440bc6df8cf84d3bc9457/parallax/records/2027-01/2027-01-02.md) — `9c43cbe6e122960c8fea155ba310c7353e0da951` 8565 bytes; full body read; 2027-01-02｜投影去重不等于原始证据对象去重. Actual bounded substitute; not scheduler or externally independent validation.
+- [horizon-cortex/2027-01-01-H1-signal-observe.md](https://github.com/lostlight530/welcome-to-github/blob/8897cefc65a911ad9f9440bc6df8cf84d3bc9457/horizon-cortex/2027-01-01-H1-signal-observe.md) — `ea556b8a2dc453603854ea04f17aa5b254ef21a9` 4214 bytes; full body read; H1 — 2027-01-01 / ContextVar fallback and explicit binding identity. Actual bounded substitute; not scheduler or externally independent validation.
+- [horizon-cortex/2027-01-01-H2-horizon-orient.md](https://github.com/lostlight530/welcome-to-github/blob/8897cefc65a911ad9f9440bc6df8cf84d3bc9457/horizon-cortex/2027-01-01-H2-horizon-orient.md) — `9ecd33e325ad08524c2bea911b7c9b5526e8a7af` 4329 bytes; full body read; H2 — 2027-01-01 / Reset restores absence versus explicit binding. Actual bounded substitute; not scheduler or externally independent validation.
+- [parallax/records/2027-01/2027-01-01.md](https://github.com/lostlight530/welcome-to-github/blob/8897cefc65a911ad9f9440bc6df8cf84d3bc9457/parallax/records/2027-01/2027-01-01.md) — `408c0f0186bad95da331f20395ac28766cadc28c` 6803 bytes; full body read; 2027-01-01｜文本排序规则等价不等于证据字节身份. Actual bounded substitute; not scheduler or externally independent validation.
+
+## Post-Jan2 A2 fixed-tree changes
+
+- `.github/workflows/verify-research-records.yml` — new `dfcb9c87a4610ef016b86593c1748591eefe8845`; workflow infrastructure.
+- `docs/brain/inputs/archive/2027/01/README.md` — new `71ebbdc2103fb61739f8c7a08a2ebe158c1359d1`; maintenance/source-state identity, not new independent experiment.
+- `docs/brain/memories/20270102-quantitative-dashboard.md` — new `95b921a8effc691a59d43b5c36af7881b5cc51b0`; native lifecycle observation.
+- `historical-audits/2027-01/2027-01-02-a2-month-content-review.md` — new `295c69816ed2d8e3e2a9c7de42566f0df484aee1`; audit or navigation.
+- `horizon-cortex/2027-01-02-H1-signal-observe.md` — new `77263e6928d66d7213999355a80f038392a15620`; native dated primary record.
+- `horizon-cortex/2027-01-02-H2-horizon-orient.md` — new `e74839a7da70a39a904790223379c515c47cba4a`; native dated primary record.
+- `tests/test_evolution_input_navigation.py` — new `3c37782ca3571c2210b37edf259a49921ba9b880`; maintenance/source-state identity, not new independent experiment.
+- `.github/INDEX.md` — `9daecfcf4921b4f945f91dd13d6199ebf0002382` → `7033600aeb9126e004e10ea8d4c13e21affe1c78`; maintenance/source-state identity, not new independent experiment.
+- `.github/workflows/deploy.yml` — `45a60ce424ff1c7aeef35518b5aad5cd94c8880b` → `7c0ea53876a92e2ada6d4e3aa7118e768f026652`; workflow infrastructure.
+- `.github/workflows/verify-welcome-pages.yml` — `c0769fef2f5dc307068d4a30cb283301ae6c2c12` → `92cf2ea81a6ef6194b9935da338c877a8d9f4b43`; workflow infrastructure.
+- `docs/brain/evolution.py` — `82b9e430f61c24f4b4e5200b219c176a0e7ce8fd` → `0a563f9080cad710946e2aaaa3ffb61d328c202a`; maintenance/source-state identity, not new independent experiment.
+- `docs/brain/memories/QUANTITATIVE_LEDGER.md` — `7b759a7e77932e76b04eb82b8f6dc603def94a2e` → `729dbeaf0a3b225fc656a40b66361bc86a3ce03c`; native lifecycle observation.
+- `historical-audits/2027-01/README.md` — `f59e32393dfd687e595a2f6b421da55965dabb9c` → `26a49e83d63995d9dc49854803226aae8bb0849e`; audit or navigation.
+- `horizon-cortex/README.md` — `0496d8b06634fcff1307f010f4fc5beb8186eda8` → `93211d7aae8ad4e0c61049b31582b13d730b5f30`; maintenance/source-state identity, not new independent experiment.
+
+## Prior A2 custody register rechecked
+
+- `parallax/records/2027-01/2027-01-01.md` — `408c0f0186bad95da331f20395ac28766cadc28c`, 6803 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2027-01-01-H1-signal-observe.md` — `ea556b8a2dc453603854ea04f17aa5b254ef21a9`, 4214 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2027-01-01-H2-horizon-orient.md` — `9ecd33e325ad08524c2bea911b7c9b5526e8a7af`, 4329 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2027-01/2027-01-01-a1-source-content-review.md` — `788cbc2e4aede67831cd6e7cb11c4cf19f12ebe6`, 101220 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2027-01/README.md` — `f59e32393dfd687e595a2f6b421da55965dabb9c` → `26a49e83d63995d9dc49854803226aae8bb0849e`; both bodies read (1149/1487 characters). Current dated navigation update; no primary result.
+- `parallax/records/2027-01.md` — `a5b71cebbc8802bd632e95622efb58afef3af15e`, 2979 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2027-01/README.md` — `bea933785042529bcc46944c0b8396c94c3ff5a5`, 1617 bytes; unchanged prior identity, inherited interpretation.
+- `AGI/observation-history/phase-01/MANIFEST.json` — `906de64f6746b7a4227c7fa2710c329ab75a6438`, 434994 bytes; unchanged prior identity, inherited interpretation.
+- `AGI/observation-history/phase-01/README.md` — `c173c12af2170706ddf075f588124040926d4456`, 5548 bytes; unchanged prior identity, inherited interpretation.
+- `AGI/observation-history/phase-01/results/memory/daily-quantitative-dashboard.md` — `3236aaa7766f03c2fa09422e338005e78892201f`, 237640 bytes; unchanged prior identity, inherited interpretation.
+- `AGI/workflows/revisions/snapshots/nexus-life-cycle/2026-12-27-d69766b5a014/nexus-life-cycle.yml` — `210fb966a7666645bb5222bee136b3af773c28c5`, 12724 bytes; unchanged prior identity, inherited interpretation.
+- `docs/brain/memories/20261201-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261202-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261203-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261204-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261205-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261206-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261207-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261208-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261209-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261210-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261211-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261212-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261213-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261214-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261215-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261216-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261217-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261218-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261219-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261220-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261221-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261222-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261223-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261224-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261225-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261226-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261227-quantitative-dashboard.md` — Direct path absent at both cuts; prior archived custody relation retained as evidence of prior review, not newly expanded.
+- `docs/brain/memories/20261228-quantitative-dashboard.md` — `95b921a8effc691a59d43b5c36af7881b5cc51b0`, 2570 bytes; unchanged prior identity, inherited interpretation.
+- `docs/brain/source_profiles.json` — `29e54ae027c421e3d9bd4ebafdbc1ce0498d0cfb`, 4224 bytes; unchanged prior identity, inherited interpretation.
+- `governance/independent-gpt/README.md` — `23df329356aae7eaa06095a7b5870983f0d42dae`, 17046 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-01-a1-month-start-source-custody.md` — `f6053836fc65bf028ad93050e7a2bcaf3cc28c2c`, 86088 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-01-a2-month-start-relations-preview.md` — `d1633a97f359fe2a6e6b8010d92bbcbc1a3ce04d`, 15440 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-02-a1-source-content-review.md` — `13c0928f08f3d41b87a42b8671222a9d2d18a508`, 9618 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-02-a2-month-relations-preview.md` — `ce7703042f7db7e35c7864048fe02072ab50e1e9`, 11033 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-03-a1-source-content-review.md` — `673816b52e3124e9b59563f2ceaa43f5f11377d1`, 12046 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-03-a2-month-relations.md` — `e3788af91669f54aba2797f96fc4c8b5a8e5e9f1`, 15893 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-04-a1-source-content-review.md` — `76dd4608fa05863956c8c5e9ddcc31a737209de0`, 11968 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-04-a2-month-content-review.md` — `5766c5ecdc14f743d8d20671d67ea5b823406468`, 14917 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-05-a1-source-content-review.md` — `ffd1a1482a012fd807958dd4f7090ae9722de53f`, 17591 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-05-a2-month-content-review.md` — `0ca0a0adbc0110262eb504fea21b70a5d612f86a`, 25812 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-06-a1-source-content-review.md` — `9dfb5c730df3729dfb25c24a2237fca710ebced9`, 21424 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-06-a2-month-content-review.md` — `5ffae847aa3adfb87af3021049310536ac0dfaee`, 24446 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-07-a1-source-content-review.md` — `93fbd885f8290036d7c48c0fcedd158db490d2e6`, 21311 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-07-a2-month-content-review.md` — `a7009bfe1f7c1158be2236682e2bd9fe5e794bad`, 29679 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-07-d7-periodic-as-of.md` — `6b2b4d0fd17d082aa185eb72784622328cba395c`, 6438 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-08-a1-source-content-review.md` — `db679f316cbf558ddc698609adeb9a7ba888033f`, 29963 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-08-a2-month-content-review.md` — `d7e6092fa224e38d39c17d0d63bbd8d98fcd266a`, 25572 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-09-a1-source-content-review.md` — `969bcb4f27446e5aa55f595f3e4b202e982d0c94`, 26576 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-09-a2-month-content-review.md` — `addc4f27af0326f4f9c83a9478b6949d17d8ace9`, 34895 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-10-a1-source-content-review.md` — `a74a9d7a8ef76195a6f8018a6e417c2118bfc4b6`, 31357 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-10-a2-month-content-review.md` — `7fbf2bc5d81d147802904e2bb0be4a00069ae4c5`, 29518 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-10-d10-periodic-as-of.md` — `307035a52df2e58a2cf850a0b28306a933b31aec`, 10009 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-11-a1-source-content-review.md` — `7e4afb0a53cf503c52eae34a95c47bb22bf7c0eb`, 36890 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-11-a2-month-content-review.md` — `a02f08d903225abbf351d9315859d1e65a5d27f8`, 39276 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-12-a1-source-content-review.md` — `03e3454716a7df927eac32187ba1ea84c58a540d`, 37203 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-12-a2-month-content-review.md` — `dbec5d87f4e97773bcdd1a00b2dcd27b66db9e97`, 39604 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-13-a1-source-content-review.md` — `6665f5fbab4fc3cee8a94df9a363c6f0e239c72f`, 50398 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-13-a2-month-content-review.md` — `b7bad18a01d69a75b42b9f8306a3401cc3f3f0fa`, 56478 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-14-a1-source-content-review.md` — `3b4c76ffee9dc715b8a9be4ecf4160e06cb34f93`, 45539 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-14-a2-month-content-review.md` — `63f97d2dedaa790008b466d2f5aa590109547535`, 42199 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-15-a1-source-content-review.md` — `8e2808f923949a70091d8815cf441099bd85803e`, 52214 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-15-a2-month-content-review.md` — `621e4481f640ce5187da54beedd678b5b418796f`, 51152 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-15-d14-dec01-14-pattern-review.md` — `223804a752d4a9ac96560876d9345f969a4c42aa`, 10489 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-16-a1-source-content-review.md` — `7e0a7017871f6cf1adbdaf996080a54dad680b15`, 38113 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-16-a2-month-content-review.md` — `90358f5d3c8bca7016081b7e7424f9772c2a4b0b`, 40028 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-17-a1-source-content-review.md` — `3b601a33b09ec1a391d35e2266b723429d20bbaa`, 47190 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-17-a2-month-content-review.md` — `56dc0ddc9f6e626d4733d7f50f49085ca1f9aba4`, 46066 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-18-a1-source-content-review.md` — `af7d245e72a4cb20e79a7c64e4e5c874a5f61a11`, 47741 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-18-a2-month-content-review.md` — `5c7fa9d5ed5a72fda44a17717e74f085e15767cd`, 49328 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-19-a1-source-content-review.md` — `27472338374bd38f06a9e80c6a3a81dbf07173f4`, 55059 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-19-a2-month-content-review.md` — `959da87eb3e34e7da77d0e80404f64809e5a9209`, 58451 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-20-a1-source-content-review.md` — `1c5068aeb2869cd4730ff1b8d41a79b6bd197e0b`, 64154 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-20-a2-month-content-review.md` — `76c7c4a1a6ab34c4fa2915e7ff003de0cdec181a`, 64479 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-20-d20-periodic-as-of.md` — `6d7e3edb4588e6f7b8ded7a43eb059583b54b4d0`, 21406 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-21-a1-source-content-review.md` — `133555876e78ad137940f899d8b8ea9759239013`, 55341 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-21-a2-month-content-review.md` — `7876251d1ee0ee26c42314cf3a6512933c3a1b0d`, 70531 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-22-a1-source-content-review.md` — `c40bd6c1ddc86f402070a9219c37a020508380da`, 70166 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-22-a2-month-content-review.md` — `ff2066bb4636943a1c6d9f0d203d8ec6bd3177ab`, 82461 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-23-a1-source-content-review.md` — `839e41ebef34bf4cf7cbd081b887a8d407dffcdf`, 79692 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-23-a2-month-content-review.md` — `ddc0a4326013bb91b198b44e25bf87513a616499`, 94848 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-24-a1-source-content-review.md` — `6dcf7c42932eb46c02e72a1e4756f3a9928fe9f1`, 82988 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-24-a2-month-content-review.md` — `725b9de8d840a96a90b2665f34c2f2c6dd7a6932`, 95213 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-25-a1-source-content-review.md` — `3301ad685a22aeb783cb05ac21683225a17c7d07`, 67504 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-25-a2-month-content-review.md` — `5f0fc2204e892d25a56edbf16d973fb01a923983`, 101887 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-26-a1-source-content-review.md` — `ec7fee77b1e8937f4418b4dba7312a4402ad1ded`, 67701 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-26-a2-month-content-review.md` — `3e1d07b7ea36a046298b63aecf027cb464b8e897`, 107399 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-27-a1-source-content-review.md` — `d0495bb3d0e8ffadd977fc9fe42937f6e05907dc`, 74486 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-27-a2-month-content-review.md` — `f35093753804bae091ec280ce311a572b2db7e99`, 75562 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-28-a1-source-content-review.md` — `9509381d5833eec0a2d4f18770027f9e9e9786d6`, 82131 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-28-a2-month-content-review.md` — `6a6a4b65a62b082d40fdaf83311a676ae266e808`, 63306 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-28-d28-periodic-as-of.md` — `ff09f242559146e2e3d60026ea4e60899425e0f4`, 41941 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-29-a1-source-content-review.md` — `ca60a6a83c7a70860e8c6cb59efdb9849f24ef9b`, 103826 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-11-H5-signal-reflect.md` — `f5ba3b5ca0833629abf7158aabb48c746550bc32`, 26563 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-11-H6-horizon-memorize.md` — `39a5a2a0d4793c11baab89e5c580c47e447700dc`, 3894 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-01-H1-signal-observe.md` — `a7e541d3a1c02a8f6c03a227575fffe30bf44f6b`, 5086 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-01-H2-horizon-orient.md` — `5c20ffa66ab14a590790b9fdd088570f462e4eed`, 4462 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-02-H1-signal-observe.md` — `2eb68a8a337b8d58df9089ccb36255851abf73c9`, 5085 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-02-H2-horizon-orient.md` — `59b226041ab15b4d1b02edb344339e20725fed6e`, 5354 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-03-H1-signal-observe.md` — `f09a12380452cb843e071ab83fda9890f5c642c0`, 4799 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-03-H2-horizon-orient.md` — `c24e26fc387d5da03dfe53aa88ecb79dbc9de1fe`, 5289 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-04-H1-signal-observe.md` — `a914dfe79f1a5dfec26a3b1eae2657bebda4bb63`, 4779 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-04-H2-horizon-orient.md` — `67a344cda3894726c717046aacaff6337e028eb2`, 4786 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-05-H1-signal-observe.md` — `432df5097d60f0615dfe0f0854622bb6972b290a`, 5628 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-05-H2-horizon-orient.md` — `df41887cd3255dee3bcb009cae5852487f88308f`, 9580 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-06-H1-signal-observe.md` — `abdd84b0d43932905d7eaa925d94d8a7d303381f`, 5367 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-06-H2-horizon-orient.md` — `91c78d509d79f5dee80101b4ef9c490e4189d7bb`, 5141 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-07-H1-signal-observe.md` — `f59fd6801c3e241e26607e0754cca589df4f4b8c`, 5427 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-07-H2-horizon-orient.md` — `a13a12382d8968b75247b110bb21bbb355fe458e`, 4960 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-08-H1-signal-observe.md` — `115e21eb9ae2a94984aaf34dab7971d0d4a6a621`, 5739 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-08-H2-horizon-orient.md` — `783972294aaf71bad8a0b2594c22eaff43637a9d`, 5564 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-09-H1-signal-observe.md` — `0b439752fe686a7f9a65d6f9f90e79a9b192d659`, 4814 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-09-H2-horizon-orient.md` — `dfc5789729d37f32f462ca1de87929f405716245`, 5975 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-10-H1-signal-observe.md` — `091306950b791b962b700251186311b9f219573f`, 4981 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-10-H2-horizon-orient.md` — `6ff54db72394b99fafd5f7a5bcfd5ca8f14b5118`, 5716 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-11-H1-signal-observe.md` — `90922c1988108a3bf84f5aaa749c6fb0f27f739f`, 6679 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-11-H2-horizon-orient.md` — `62869b58122d36dbe82efb1483931e5f3c0ab8c5`, 5577 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-12-H1-signal-observe.md` — `ab720ab998b70410bf95207425c126d5428ac8f6`, 6149 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-12-H2-horizon-orient.md` — `4ace7026f58fcf922704aab6598e13a69a36952f`, 5256 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-13-H1-signal-observe.md` — `1a934ec0e9ba5ca52d32be724070335e15d75587`, 3793 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-13-H2-horizon-orient.md` — `b85efe6f2e724f0c307795311dfcf359d53abda1`, 4239 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-14-H1-signal-observe.md` — `38879ce38ea74eb457f1294345293d1f02f43f30`, 4124 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-14-H2-horizon-orient.md` — `290a5fa17f4b5e3abd988d6ab628fb8bc966e03a`, 3303 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-15-H1-signal-observe.md` — `093bb2361ded0c7c11fa3ffe1ab085ed99cd5c3e`, 5687 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-15-H2-horizon-orient.md` — `ba042e6c3dd2eabf6ac6e420f28bc5501f2e4dda`, 5883 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-16-H1-signal-observe.md` — `3c01cdbc0f74e3000da0fa812d91b85065db3527`, 3368 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-16-H2-horizon-orient.md` — `535a056851523d110938a01983d5294d923dd80b`, 3337 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-17-H1-signal-observe.md` — `ac30ee9e52ec00118856bab0dd046d8f1aafd947`, 4250 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-17-H2-horizon-orient.md` — `118c839ee82d4db4602dc84f1a7cddef18a7cb31`, 4219 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-18-H1-signal-observe.md` — `60ff9f8afc621cee80237798186dc1bdc5542e1f`, 4992 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-18-H2-horizon-orient.md` — `482b2ee3cb2af4d33689ecba73e66b1b68ef0e55`, 5099 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-19-H1-signal-observe.md` — `e5ee440819407fe8b70d88c611f21672feb315d9`, 3499 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-19-H2-horizon-orient.md` — `31bd9d73316cb2d558107d072b702f70462fca97`, 4724 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-20-H1-signal-observe.md` — `4f6b50d4c3806c3b6daadfbb206941236671a3c4`, 2988 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-20-H2-horizon-orient.md` — `21dada8602ae211f37d91d9ede4466f4ac537c00`, 4190 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-21-H1-signal-observe.md` — `12834ae684dc91c067983fc3f66d6ef51b301aca`, 2972 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-21-H2-horizon-orient.md` — `458501f73a8496172c25b208d886a1516ea905b2`, 3137 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-22-H1-signal-observe.md` — `f1b7553c9edc3e3a1628841d847a7585ce74b35a`, 2668 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-22-H2-horizon-orient.md` — `4da8d288a5dd9f8dab1c5b945596b8731b960ea1`, 2733 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-23-H1-signal-observe.md` — `b0b0f197e277accb0a449c3161a4403594ca7be1`, 3379 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-23-H2-horizon-orient.md` — `7cb03be3ebfee5a1f1eecb8dbe2cdbb218b25eda`, 3309 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-24-H1-signal-observe.md` — `db9508d39ca16485f0ce7dc4e3c3cb98e8b59080`, 2843 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-24-H2-horizon-orient.md` — `bd99f82109dc41e8db9b16c426ec0983aa8067ab`, 2805 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-25-H1-signal-observe.md` — `d2a1670f082a1a5c11129a9feeb295935f7e9a85`, 2868 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-25-H2-horizon-orient.md` — `535f6fa5ebc6f06568ce0ebf23a02e8fea5bb168`, 2866 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-26-H1-signal-observe.md` — `b5ccfd0149bb863fc49c451b5a5190465edd77a5`, 2823 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-26-H2-horizon-orient.md` — `06691b21369edf1a7c98c89c312d7ed9e6b472ae`, 2965 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-27-H1-signal-observe.md` — `e7528af46a254ba2285a3f1d5bfc4f363d7ac149`, 4450 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-27-H2-horizon-orient.md` — `69d8aa2a62458a5430da783a971073efbab38854`, 4189 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-28-H1-signal-observe.md` — `19a58a2367ab92336b471360a82ad1c30024cc00`, 5372 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-28-H2-horizon-orient.md` — `2e483829c0879dff210b92a0ba9c2b0b18eb98db`, 4769 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-29-H1-signal-observe.md` — `e07b05f1291d7f034e0d5454103cb8f634ecf634`, 4936 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-29-H2-horizon-orient.md` — `966fa1001c8bb70227391f4484d29406c67fff32`, 5003 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-W49-H3-position-decide.md` — `a8d00b3faaf367e22384a440c40ca9de6e0f43bb`, 8544 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-W49-H4-narrative-act.md` — `89b7ece4dac54ac6f2cc38e22acfb85ed8c5f71a`, 3266 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-W50-H3-position-decide.md` — `d0e6bb932c5aeac729d3ce9b0b063c3f73dfe5f4`, 11760 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-W50-H4-narrative-act.md` — `213bc62e5a6d88ea86cad55dcfeab2f1e75aa79b`, 4412 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-W51-H3-position-decide.md` — `481b782ca7226b7a25868d53c1095e4970dc74a5`, 7120 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-W51-H4-narrative-act.md` — `3d5fe644dc8dad19f46538237c88bb37c1058340`, 3349 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-W52-H3-position-decide.md` — `5b200c27c1af1a8d5ea052068fa5794a2c76a390`, 8930 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-W52-H4-narrative-act.md` — `7b6641513dfb504c0feb5c0defb09f8dfa7c8e69`, 4766 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/EVIDENCE_POLICY.md` — `f9ba4ab4cfe0f7c4d8a14c883678b7fea12f6b8b`, 15063 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/README.md` — `0496d8b06634fcff1307f010f4fc5beb8186eda8` → `93211d7aae8ad4e0c61049b31582b13d730b5f30`; both bodies read (4601/4839 characters). Current dated navigation update; no primary result.
+- `OPEN_RESEARCH.md` — `c89af7f7694de2e384c686b0822d3f54bbcebb1e`, 11676 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/audits/2026-W49.md` — `3f22bc14c90cf722876f1959f9040ba95f6349bd`, 4565 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/CASES.md` — `214fdb6c16e36cd7d3cb0b8619e84f1c5117dfb9`, 43625 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/corrections/2026-12-09-structural-contract-round1.md` — `1f303fc9ff40731f63f70bf7102346a2df9efeaa`, 2763 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/METHOD.md` — `897b45030c330ae689b684418aac4bdcdf36ded3`, 13616 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/NOTES.md` — `7fc0bf029f021c23cadcadbb09738cfd873e71fd`, 28785 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/README.md` — `d76b3e4710be22dad81f87d8ee41505d3c4823a5`, 56643 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12.md` — `45d1af1369182d4db80ba2aa8fbaa3c9d7e82644`, 33751 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-01.md` — `c9186662412110402d6cbb0f9acb11e85d3459fd`, 7861 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-02.md` — `91ca16ad115b2251398d85d2fa3a346f5bd401f3`, 5230 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-03.md` — `a7330379a461665ef4280f48499c7daf0a2ee3ba`, 4008 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-04.md` — `0f7d362dfb165c6a3a2b29eb9b49980530863cf7`, 4304 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-05.md` — `6ab9019c4a60c1f72697ead2f0daa50fd805ed4f`, 7496 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-06.md` — `85be7d0a66583dd4d9bc42a8cbc8050ce1a5a832`, 4400 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-07.md` — `f0cd0a048cc7ab6ffc5a7ee3ebfd29d459e076ef`, 5563 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-08.md` — `6754ba0ef4745a8fa4eae7b98eef9b2bbc4b51ea`, 6100 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-09.md` — `887261334daffb4e76ff79ea4f5a1825a16036be`, 5481 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-10.md` — `401763d8a8a38feb7265f8ba28fd2af48353fcb0`, 7088 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-11.md` — `e069bfcb4453ad5b3393ef954f3a59f54556842c`, 8959 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-12.md` — `144ee9f14968e165f7b6c96ccead78f71757e7bc`, 9655 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-13.md` — `b6f5e15454a846bffdf4410277cfb199ea77bed5`, 8294 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-14.md` — `a21eb080cd4a2f4d83906c84bdd71642d219fa5f`, 4626 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-15.md` — `5e4b2d343b3846f81795ad58d836d74974920bc8`, 4496 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-16.md` — `4304a2dc41012477990961cea57b48e14ea7b4da`, 6588 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-17.md` — `bb33e48845dc6685681405b0d1c21f982f48bdc4`, 4506 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-18.md` — `5d38cc77f06804e48945f4234bff6f38a398cd8d`, 4899 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-19.md` — `e83ca3089232e4c1a091269a32a61bc1b1a83d76`, 5046 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-20.md` — `027a03b3875183596000523d2d10eaa74514d75e`, 4149 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-21.md` — `107123455eede816fc51cbc62fa65503e3a9c427`, 3644 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-22.md` — `ffaac8c4846ca169a796f3ddb1427d0e8d61529c`, 4803 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-23.md` — `8e834bd96c9c81cb28294806b0b3c74b0eda7089`, 6879 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-24.md` — `192b8316bbd319d2542f97c9050ee808963d1114`, 4302 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-25.md` — `cfe3d50cbbcf92a8daedc29f4e3b63830d4aecf3`, 4527 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-26.md` — `64c1e97635541371f44f4c211b196d902a92a19a`, 3459 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-27.md` — `2a799f8a61312ae3866cfd4665540590b71fd7b1`, 5345 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-28.md` — `0b6f273340ca328eedb65ce978e5f3833673e612`, 5704 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-29.md` — `b11608c346370ac973a425b6d411c7982b6a9311`, 7239 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/tools/blocked_approval_controls_2026_12_10.py` — `45fa2eaefce39b67938e8f04ba867971d2b12082`, 1826 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/tools/cancellation_controls_2026_12_11.py` — `1ef715dda1202b1bf206adb7da24846d7b8db393`, 1532 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/tools/path_identity_controls_2026_12_12.py` — `e1634bf6f0c563841cd9068c7ea780e2570a2705`, 1224 bytes; unchanged prior identity, inherited interpretation.
+- `README.md` — `3d2e67f7370e8f5ddc8606c54d9b386372ec0e2f`, 16196 bytes; unchanged prior identity, inherited interpretation.
+- `RELEASE_POLICY.md` — `36597971403d23dcf13f5ec0d968b21cfde0f075`, 12331 bytes; unchanged prior identity, inherited interpretation.
+- `RESEARCH_TEMPLATE.md` — `c2d3ae6ee09866aa275620f7848e6995a7592200`, 9184 bytes; unchanged prior identity, inherited interpretation.
+- `docs/brain/memories/20261229-quantitative-dashboard.md` — `95b921a8effc691a59d43b5c36af7881b5cc51b0`, 2570 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-29-a2-month-content-review.md` — `4caee17d00a573bea837d23d0f72e014723e1a02`, 89824 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/RESEARCH_MAINTENANCE_HISTORY_INDEX.md` — `84e4ee758df2eed82a8cec884596875a0a098c68`, 21241 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-30-H1-signal-observe.md` — `e3abe7b26b2535234229f5022ef6d09e61d81dc2`, 3101 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-30-H2-horizon-orient.md` — `3bc6b0e34fcbd454bdfca85410eab64d58f31af4`, 4068 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-30.md` — `fd08769bb4489d25bb0955fde3efde66b760400c`, 4441 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-30-a1-source-content-review.md` — `a53e90f1f186a4ace1f0694fc67542a0c368a32f`, 94072 bytes; unchanged prior identity, inherited interpretation.
+- `docs/brain/memories/20261230-quantitative-dashboard.md` — `95b921a8effc691a59d43b5c36af7881b5cc51b0`, 2570 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-30-a2-month-content-review.md` — `c2c45ead748fa13cdf1f003d0d55273f8ed6a3ae`, 93462 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-30-d30-periodic-as-of.md` — `141658c2a04acbdbae4d6f1e644f47d330e0278a`, 33298 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-31-H1-signal-observe.md` — `e3095d35419ce87507be1d868bbe5375a6224aee`, 3205 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-31-H2-horizon-orient.md` — `99c1630d068c1d8a742ae5e3fea189e0565086ab`, 3135 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/records/2026-12/2026-12-31.md` — `8ebea6090ea2fa9dcdcbe0376bd4e52130cf53a2`, 4505 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-31-a1-source-content-review.md` — `efef1de8d36e33e7372d8456c9c54314c24bdd5b`, 88142 bytes; unchanged prior identity, inherited interpretation.
+- `historical-audits/2026-12/2026-12-31-a2-month-content-review.md` — `f4d414e86b1bf980fe64e057d7673aeb52e48b02`, 95002 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-H5-signal-reflect.md` — `b3c54a650442fb72034529ccde958c4cb32c8471`, 32649 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-12-H6-horizon-memorize.md` — `c9f821df1e283a76f12502a422033af421570427`, 3896 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-W53-H3-position-decide.md` — `ea1abadb1a4f6cec1d38a7b59b2eeee55ff2fc56`, 5694 bytes; unchanged prior identity, inherited interpretation.
+- `horizon-cortex/2026-W53-H4-narrative-act.md` — `7298246783cd8f58d773a0afa991c9848df4e978`, 2988 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/audits/2026-W53.md` — `ead9107295845ea4d61311e4ae740641d09950bf`, 2887 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/specials/2026-12/2026-12-04-openai-codex-cloud-start-resume.md` — `9300989e3db1cf2aef11dc874b9767e28806ce6e`, 6407 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/specials/2026-12/2026-12-15-openai-private-skill-load.md` — `945d5e7d24d9830adb6d679d4c66ea9715bffe91`, 6470 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/specials/2026-12/2026-12-18-openai-delayed-event-delivery.md` — `663917255a5ec8a9f59f9533a9c5c9401297ed95`, 6631 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/specials/2026-12/2026-12-27-claude-cloud-session-file-custody.md` — `485510d611c62fbbe47882451885aa27c18df391`, 6694 bytes; unchanged prior identity, inherited interpretation.
+- `parallax/specials/2026-12/2026-12-30-github-runner-backfill-queue.md` — `2bcdfe00f8192d30cb34c6793844ecf4957aa361`, 7511 bytes; unchanged prior identity, inherited interpretation.
+
+## Acceptance boundary
+
+- 241 prior paths individually reconciled; direct absent retained only as inherited custody. No new archive expansion.
+- A2 requires actual accepted A1 and fresh main before comparison of Jan3 production. No scientific acceptance or duplicate primary credit.
