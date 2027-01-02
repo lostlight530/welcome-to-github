@@ -25,6 +25,8 @@ Keep the current flat filenames under this directory: `YYYY-MM-DD-H1-signal-obse
 - January 1 accepted dated research delivery: [H1](2027-01-01-H1-signal-observe.md) and [H2](2027-01-01-H2-horizon-orient.md) — bounded human-authorized substitutes; downstream source and original predecessor acceptance remain identified in the dated record. Not the independent A-series or a scheduled lifecycle run
 - January 2 dated research delivery: [H1](2027-01-02-H1-signal-observe.md) and [H2](2027-01-02-H2-horizon-orient.md) — bounded human-authorized substitutes; same-day source identity and accepted upstream readback are in the dated records
 
+- January 3 dated research: [H1](2027-01-03-H1-signal-observe.md) and [H2](2027-01-03-H2-horizon-orient.md) — bounded human-authorized substitutes, actual upstream readback before downstream execution.
+
 ### Structural checker
 
 `check.py` defines structural checks for Horizon artifacts. Checker presence is not checker execution; a structural pass is not external factual validation or proof of source independence.
