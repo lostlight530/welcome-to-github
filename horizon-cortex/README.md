@@ -80,3 +80,10 @@ Do not infer:
 The host repository has its own software DOI and publication metadata at the repository root. That publication identity is **not** an external source for Horizon claims and does not add independent corroboration to Horizon research.
 
 For the current repository-wide public map, see [`../README.md`](../README.md). For current Horizon evidence semantics, start with [`EVIDENCE_POLICY.md`](./EVIDENCE_POLICY.md).
+
+
+## 2027-01-03 post-period documentary settlement / 12 月后验文档对账
+
+The December Shanghai calendar elapsed at 2027-01-01T00:00:00+08:00; calendar status is CLOSED. The original [H5](2026-12-H5-signal-reflect.md) and [H6](2026-12-H6-horizon-memorize.md) remain unchanged at their original December 31 AS_OF cutoff: OPEN and maintenance PARTIAL. Current documentary readback on January 3 Shanghai compares their retained matrix with fixed [main `a2d6a220f7e1bfe849661a8ba786701323314720`](https://github.com/lostlight530/welcome-to-github/commit/a2d6a220f7e1bfe849661a8ba786701323314720): 62/62 December dated Daily path/blob identities and 10/10 intersecting W49–W53 Weekly identities match the original reflection. The original reflection blob is `b3c54a650442fb72034529ccde958c4cb32c8471`; the memory blob is `c9f821df1e283a76f12502a422033af421570427`. This is inventory identity reconciliation, not new source execution or a complete quality re-evaluation.
+
+Monthly maintenance remains PARTIAL; Dec21 H2 dependency not met, W50 DEGRADED, original no-decision and unresolved authorization/effect/independent verification are preserved. W53 retains the full Dec28–Jan03 week and remains OPEN at this actual January 3 partial-day read; no claim of weekly closure, new durable promotion, or host memory/contract change. The January 3 ContextVar token fixtures revisit related historical questions and do not add independent publisher or scientific replication credit. No missing historical observation is backfilled.
