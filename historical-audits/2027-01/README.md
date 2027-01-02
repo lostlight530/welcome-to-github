@@ -16,3 +16,6 @@ This is the navigation entry for the existing monthly directory convention, not 
 January A1/A2 and D-series artifacts follow their established filenames and actual observation windows, with original logical dates and execution cutoffs recorded separately. A late review of a December artifact does not change its historical identity; a new audit records its own actual date and explicitly identifies the original object
 
 本索引提供 2027-01 既有月度路径与已登记的 A1/A2 原件导航，索引变更自身不构成新增审计、运行或周期验收；2026 年原件、校验值及原时点状态保持不变，后续按实际证据增补
+
+- [2027-01-03 independent A1](2027-01-03-a1-source-content-review.md) — Jan1–2 actual source scope
+- [2027-01-03 independent A2](2027-01-03-a2-month-content-review.md) — accepted-A1-dependent, Jan1–3 actual partial scope
